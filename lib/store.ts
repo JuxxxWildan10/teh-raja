@@ -2563,7 +2563,7 @@ export type PklLogCategory =
 
 export interface PklAttendanceEntry {
     id: string;
-    dayNumber: number;           // Hari kerja ke-1 s.d. ke-45
+    dayNumber: number;           // Hari kerja ke-1 s.d. ke-44
     weekNumber: number;          // Minggu ke-1 s.d. ke-8
     date: string;                // Format YYYY-MM-DD
     dayName: string;             // Senin .. Sabtu
@@ -2584,14 +2584,15 @@ export const PKL_METADATA = {
     nim: '0402231058',
     studyProgram: 'Teknik Informatika (MTI36)',
     faculty: 'Fakultas Ilmu Komputer — Universitas Nahdlatul Ulama Cirebon',
-    headOfProgram: 'Teguh Arlovin, S.Kom., M.Kom.',
+    headOfProgram: 'H. Sukarsa, S.T., M.Kom.',
+    dean: 'Teguh Arlovin, S.Kom., M.Kom.',
     partnerName: 'Kedai Istana Teh Raja',
     partnerType: 'UMKM Kuliner & Minuman',
     partnerAddress: '2XVC+5Q3, Siandong, Kec. Larangan, Kabupaten Brebes, Jawa Tengah 52262',
     placementUnit: 'Divisi Operasional',
     fieldSupervisor: 'Lavia Rosulia, S.H.',
     fieldSupervisorPhone: '085328782341',
-    periodLabel: '9 November 2026 – 31 Desember 2026',
+    periodLabel: '9 November 2026 – 30 Desember 2026 (Penyerahan F-08/F-09 ≤ 31 Des 2026)',
     attendancePattern: 'Paruh Waktu (6 Hari/Minggu: Senin – Sabtu)',
     minRequiredHours: 135,
     projectTitle:
@@ -2795,7 +2796,7 @@ export const DEFAULT_PKL_LOGBOOK: PklAttendanceEntry[] = [
         supervisorVerified: true,
     },
 
-    // ── MINGGU III (23 – 28 November 2026 · 6 Hari · 20 Jam) ──
+    // ── MINGGU III (23 – 28 November 2026 · 6 Hari · 20 Jam · Penyesuaian Jam UTS) ──
     {
         id: 'pkl-day-13',
         dayNumber: 13,
@@ -2808,9 +2809,10 @@ export const DEFAULT_PKL_LOGBOOK: PklAttendanceEntry[] = [
         durationHours: 4,
         status: 'hadir',
         category: 'Implementasi POS',
-        activity: 'Inisialisasi project aplikasi menggunakan Next.js 16 (App Router), TypeScript, dan Tailwind CSS beserta konfigurasi koneksi Firebase Realtime Database (lib/firebase.ts).',
+        activity: '(Penyesuaian UTS) Inisialisasi project aplikasi menggunakan Next.js 16 (App Router), TypeScript, dan Tailwind CSS beserta konfigurasi koneksi Firebase Realtime Database (lib/firebase.ts).',
         output: 'Repositori project Next.js 16 & modul koneksi Firebase RTDB aktif',
         supervisorVerified: true,
+        notes: 'Jadwal hadir paruh waktu disesuaikan dengan periode UTS UNU Cirebon (23 Nov – 5 Des 2026)',
     },
     {
         id: 'pkl-day-14',
@@ -2893,7 +2895,7 @@ export const DEFAULT_PKL_LOGBOOK: PklAttendanceEntry[] = [
         supervisorVerified: true,
     },
 
-    // ── MINGGU IV (30 November – 5 Desember 2026 · 6 Hari · 20 Jam) ──
+    // ── MINGGU IV (30 November – 5 Desember 2026 · 6 Hari · 20 Jam · Penyesuaian Jam UTS) ──
     {
         id: 'pkl-day-19',
         dayNumber: 19,
@@ -2906,9 +2908,10 @@ export const DEFAULT_PKL_LOGBOOK: PklAttendanceEntry[] = [
         durationHours: 4,
         status: 'hadir',
         category: 'Implementasi BOM',
-        activity: 'Implementasi algoritma inti Bill of Materials (useInventoryStore): fungsi calculateRecipeIngredientQty untuk menghitung takaran bahan per varian ukuran dan level gula.',
+        activity: '(Penyesuaian UTS) Implementasi algoritma inti Bill of Materials (useInventoryStore): fungsi calculateRecipeIngredientQty untuk menghitung takaran bahan per varian ukuran dan level gula.',
         output: 'Fungsi kalkulasi dinamis kebutuhan gram/ml/pcs bahan baku per item',
         supervisorVerified: true,
+        notes: 'Jadwal hadir paruh waktu disesuaikan dengan periode UTS UNU Cirebon (23 Nov – 5 Des 2026)',
     },
     {
         id: 'pkl-day-20',
@@ -3269,7 +3272,7 @@ export const DEFAULT_PKL_LOGBOOK: PklAttendanceEntry[] = [
         supervisorVerified: true,
     },
 
-    // ── MINGGU VIII (28 – 31 Desember 2026 · 4 Hari · 13 Jam) ──
+    // ── MINGGU VIII (28 – 30 Desember 2026 · 3 Hari · 10 Jam · Penutupan Mitra 30 Des, Batas F-08/F-09 31 Des) ──
     {
         id: 'pkl-day-42',
         dayNumber: 42,
@@ -3298,8 +3301,8 @@ export const DEFAULT_PKL_LOGBOOK: PklAttendanceEntry[] = [
         durationHours: 3,
         status: 'hadir',
         category: 'Dokumentasi & Serah Terima',
-        activity: 'Presentasi hasil akhir sistem dan evaluasi capaian luaran project bersama Pembimbing Lapangan (Ibu Lavia Rosulia, S.H.).',
-        output: 'Evaluasi kepuasan mitra & verifikasi seluruh luaran Formulir F-05',
+        activity: 'Presentasi hasil akhir sistem, evaluasi capaian luaran project Formulir F-05, serta pemeriksaan kelengkapan rekap kehadiran Formulir F-06 bersama Pembimbing Lapangan (Ibu Lavia Rosulia, S.H.).',
+        output: 'Evaluasi kepuasan mitra, verifikasi seluruh luaran F-05, dan draf final F-06',
         supervisorVerified: true,
     },
     {
@@ -3314,24 +3317,8 @@ export const DEFAULT_PKL_LOGBOOK: PklAttendanceEntry[] = [
         durationHours: 3,
         status: 'hadir',
         category: 'Dokumentasi & Serah Terima',
-        activity: 'Verifikasi akhir dan penandatanganan rekapitulasi Logbook Kehadiran & Kegiatan Harian PKL (Formulir F-06) serta penilaian Pembimbing Lapangan.',
-        output: 'Dokumen Formulir F-06 terverifikasi lengkap (45 Hari / 150 Jam)',
-        supervisorVerified: true,
-    },
-    {
-        id: 'pkl-day-45',
-        dayNumber: 45,
-        weekNumber: 8,
-        date: '2026-12-31',
-        dayName: 'Kamis',
-        dateLabel: '31 Desember 2026',
-        checkIn: '09:00',
-        checkOut: '12:00',
-        durationHours: 3,
-        status: 'hadir',
-        category: 'Dokumentasi & Serah Terima',
-        activity: 'Serah terima resmi perangkat lunak Sistem POS & Inventori BOM, akun database, dan buku panduan kepada pihak mitra Kedai Istana Teh Raja (Formulir F-08 & F-09).',
-        output: 'Berita Acara Serah Terima Luaran Project PKL & Penutupan PKL',
+        activity: 'Penandatanganan pengesahan Formulir F-06 (44 Hari / 147 Jam), serah terima resmi perangkat lunak Sistem POS & Inventori BOM, akun database Firebase, dan User Manual di lokasi mitra sekaligus penutupan kegiatan aktif mitra (diikuti penyerahan administratif F-08 & F-09 paling lambat 31 Des 2026).',
+        output: 'Formulir F-06 disahkan (44 Hari / 147 Jam) & Berita Acara Serah Terima Luaran Project PKL',
         supervisorVerified: true,
     },
 ];

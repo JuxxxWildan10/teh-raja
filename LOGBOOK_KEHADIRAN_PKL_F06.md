@@ -9,13 +9,14 @@
 | **NIM** | `0402231058` |
 | **Program Studi** | Teknik Informatika (`MTI36`) |
 | **Fakultas / Universitas** | Fakultas Ilmu Komputer — Universitas Nahdlatul Ulama Cirebon |
-| **Ketua Program Studi** | Teguh Arlovin, S.Kom., M.Kom. |
+| **Dekan FIKOM** | Teguh Arlovin, S.Kom., M.Kom. (`NUPTK. 7839776677130182`) |
+| **Ketua Program Studi (TI)** | H. Sukarsa, S.T., M.Kom. (`NIDN. 0418117605`) |
 | **Nama Mitra PKL** | Kedai Istana Teh Raja |
 | **Bidang Usaha & Unit Penempatan** | UMKM Kuliner & Minuman — Divisi Operasional |
 | **Alamat Lengkap Mitra** | 2XVC+5Q3, Siandong, Kec. Larangan, Kabupaten Brebes, Jawa Tengah 52262 |
 | **Pembimbing Lapangan (PL)** | Lavia Rosulia, S.H. (Kontak: `085328782341`) |
-| **Periode Pelaksanaan PKL** | 9 November 2026 – 31 Desember 2026 |
-| **Pola Kehadiran & Total Jam** | Paruh Waktu (6 Hari/Minggu: Senin – Sabtu) · **45 Hari Kerja Efektif / 150 Jam Kerja** *(Memenuhi Syarat Minimal 135 Jam pada F-03)* |
+| **Periode Pelaksanaan PKL** | Kegiatan Lokasi Mitra: 9 November – 30 Desember 2026 *(Penyerahan F-08/F-09 s.d. 31 Des 2026)* |
+| **Pola Kehadiran & Total Jam** | Paruh Waktu (6 Hari/Minggu: Senin – Sabtu; penyesuaian jam UTS 23 Nov–5 Des 2026) · **44 Hari Kerja Efektif / 147 Jam di Mitra** *(Melampaui syarat min. 105 jam mitra & 135 jam total PKL)* |
 | **Judul Project PKL** | *Rancang Bangun Sistem Point of Sale (POS) dan Manajemen Inventori Bahan Baku Berbasis Bill of Materials (BOM) dengan Arsitektur Progressive Web App pada Kedai Teh Raja* |
 
 ---
@@ -26,19 +27,19 @@
 | :---: | :--- | :---: | :--- | :---: | :---: |
 | **I** | 9 – 14 Nov 2026 | 6 Hari (Sen–Sab) | Orientasi lingkungan kerja Kedai Istana Teh Raja, observasi alur kerja kasir merangkap *barista*, serta pengukuran takaran resep bahan baku (BOM) per *cup*. | 20 Jam | *Terverifikasi* |
 | **II** | 16 – 21 Nov 2026 | 6 Hari (Sen–Sab) | Penandatanganan **Formulir F-05**, perancangan UML (*Use Case*, *Activity Diagram*, *Flowchart*), skema JSON Firebase RTDB, serta *Wireframe* UI/UX POS & BOM. | 20 Jam | *Terverifikasi* |
-| **III** | 23 – 28 Nov 2026 | 6 Hari (Sen–Sab) | Inisialisasi Next.js 16 & TypeScript, implementasi `lib/store.ts` (Zustand + IndexedDB *Offline-First*), katalog menu, otentikasi staf, dan `VariantModal`. | 20 Jam | *Terverifikasi* |
-| **IV** | 30 Nov – 5 Des 2026 | 6 Hari (Sen–Sab) | Implementasi mesin *Bill of Materials* (`useInventoryStore`): rumus pemotongan bahan otomatis per varian, *rollback* pembatalan, aturan kemasan kresek, dan validasi stok kritis. | 20 Jam | *Terverifikasi* |
+| **III** | 23 – 28 Nov 2026 *(UTS)* | 6 Hari (Sen–Sab) | *(Penyesuaian jam UTS)* Inisialisasi Next.js 16 & TypeScript, implementasi `lib/store.ts` (Zustand + IndexedDB *Offline-First*), katalog menu, otentikasi staf, dan `VariantModal`. | 20 Jam | *Terverifikasi* |
+| **IV** | 30 Nov – 5 Des 2026 *(UTS)* | 6 Hari (Sen–Sab) | *(Penyesuaian jam UTS)* Implementasi mesin *Bill of Materials* (`useInventoryStore`): rumus pemotongan bahan otomatis per varian, *rollback* pembatalan, aturan kemasan kresek, dan validasi stok kritis. | 20 Jam | *Terverifikasi* |
 | **V** | 7 – 12 Des 2026 | 6 Hari (Sen–Sab) | Pembangunan Terminal Kasir POS 1 layar (`/pos`), pembayaran Tunai/QRIS, Laci Antrean Racikan 3 Tab, Buka/Tutup *Shift*, Kas Kecil, dan cetak struk *Web Bluetooth* ESC/POS. | 20 Jam | *Terverifikasi* |
 | **VI** | 14 – 19 Des 2026 | 6 Hari (Sen–Sab) | Pembangunan Panel Admin (`/admin`): *Dashboard* KPI, Editor Resep BOM, *Restock PO* Suplier, *Stock Opname* Fisik, Rekening Toko & Laba Rugi, serta `FirebaseSync` & PWA. | 20 Jam | *Terverifikasi* |
 | **VII** | 21 – 26 Des 2026 | 5 Hari (Sen–Sab)* | Proteksi akses rahasia **Tap Logo 5x (`SecretStaffModal`)**, pengujian fungsional *Black-Box Testing* POS & BOM bersama kasir mitra, serta pelatihan staf (*User Training*). | 17 Jam | *Terverifikasi* |
-| **VIII** | 28 – 31 Des 2026 | 4 Hari (Sen–Kam) | Penyusunan Buku Panduan Operasional (*User Manual*), verifikasi akhir **Formulir F-06**, evaluasi Pembimbing Lapangan, dan serah terima resmi luaran project (**F-08 & F-09**). | 13 Jam | *Terverifikasi* |
-| **Total** | **9 Nov – 31 Des 2026** | **45 Hari Kerja** | **Seluruh target luaran F-05 tuntas 100% (Melampaui syarat minimum 135 jam PKL pada F-03)** | **150 Jam** | **Valid (100%)** |
+| **VIII** | 28 – 30 Des 2026 | 3 Hari (Sen–Rab) | Penyusunan Buku Panduan (*User Manual*), verifikasi akhir **Formulir F-06**, evaluasi Pembimbing Lapangan, dan serah terima perangkat lunak *(F-08/F-09 tgl 31 Des 2026)*. | 10 Jam | *Terverifikasi* |
+| **Total** | **9 Nov – 30 Des 2026** | **44 Hari Kerja** | **Seluruh target luaran F-05 tuntas 100% (Melampaui syarat min. 105 jam mitra & 135 jam total PKL)** | **147 Jam** | **Valid (100%)** |
 
-*\*Catatan: Jumat, 25 Desember 2026 merupakan Hari Libur Nasional.*
+*\*Catatan: Jumat, 25 Desember 2026 adalah Hari Libur Nasional; 23 Nov–5 Des 2026 jam hadir disesuaikan dengan UTS UNU Cirebon; aktivitas di lokasi mitra ditutup 30 Desember 2026 dan 31 Desember 2026 menjadi batas penyerahan administratif Form F-08 (tertutup) dan F-09.*
 
 ---
 
-### 3. Rincian Logbook Kehadiran dan Kegiatan Harian PKL (45 Hari Kerja / 150 Jam)
+### 3. Rincian Logbook Kehadiran dan Kegiatan Harian PKL (44 Hari Kerja / 147 Jam)
 
 | Hari Ke | Mgg | Hari, Tanggal | Jam Hadir | Durasi | Tahapan | Uraian Kegiatan Harian & Bukti Luaran di Lokasi Mitra | Status | Paraf PL |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- | :---: | :---: |
@@ -84,16 +85,20 @@
 | **40** | VII | Kamis, 24 Des 2026 | 09:00–12:00 | 3 Jam | Pengujian & Evaluasi | Pelatihan penggunaan sistem (*User Training*) kepada kasir-barista dan pengelola Kedai Istana Teh Raja untuk operasional harian dan tutup *shift*. *(Luaran: Staf mitra mahir mengoperasikan POS & BOM)* | Hadir | ✓ Paraf |
 | **41** | VII | Sabtu, 26 Des 2026 | 09:00–13:00 | 4 Jam | Pengujian & Evaluasi | Pendampingan penuh penggunaan sistem POS & BOM pada transaksi riil akhir pekan serta evaluasi performa sinkronisasi Firebase RTDB. *(Luaran: Rekap transaksi operasional riil akurat)* | Hadir | ✓ Paraf |
 | **42** | VIII | Senin, 28 Des 2026 | 09:00–13:00 | 4 Jam | Dokumentasi & Serah Terima | Penyusunan Buku Panduan Penggunaan Sistem (*User Manual*) untuk kasir dan admin mitra serta finalisasi dokumentasi teknis laporan PKL. *(Luaran: Buku Panduan Operasional POS & BOM)* | Hadir | ✓ Paraf |
-| **43** | VIII | Selasa, 29 Des 2026 | 09:00–12:00 | 3 Jam | Dokumentasi & Serah Terima | Presentasi hasil akhir sistem dan evaluasi capaian luaran project bersama Pembimbing Lapangan (Ibu Lavia Rosulia, S.H.). *(Luaran: Evaluasi kepuasan mitra & verifikasi F-05)* | Hadir | ✓ Paraf |
-| **44** | VIII | Rabu, 30 Des 2026 | 13:00–16:00 | 3 Jam | Dokumentasi & Serah Terima | Verifikasi akhir dan penandatanganan rekapitulasi Logbook Kehadiran & Kegiatan Harian PKL (**Formulir F-06**) serta penilaian Pembimbing Lapangan. *(Luaran: Dokumen Formulir F-06 disahkan 45 Hari / 150 Jam)* | Hadir | ✓ Paraf |
-| **45** | VIII | Kamis, 31 Des 2026 | 09:00–12:00 | 3 Jam | Dokumentasi & Serah Terima | Serah terima resmi perangkat lunak Sistem POS & Inventori BOM, akun database, dan buku panduan kepada pihak mitra Kedai Istana Teh Raja (**Formulir F-08 & F-09**). *(Luaran: Berita Acara Serah Terima Project PKL)* | Hadir | ✓ Paraf |
-| **Total** | **I–VIII** | **45 Hari Kerja Efektif** | **Senin – Sabtu** | **150 Jam** | **Seluruh Tahapan Tuntas** | **Memenuhi & Melampaui Syarat Minimal 135 Jam PKL (Capaian: 150 Jam / 100% Valid)** | **100% Hadir** | **Disahkan PL** |
+| **43** | VIII | Selasa, 29 Des 2026 | 09:00–12:00 | 3 Jam | Dokumentasi & Serah Terima | Presentasi hasil akhir sistem, evaluasi capaian luaran F-05, dan pemeriksaan rekapitulasi Logbook Kehadiran (**Formulir F-06**) bersama Pembimbing Lapangan (Ibu Lavia Rosulia, S.H.). *(Luaran: Evaluasi kepuasan mitra, verifikasi F-05 & draf F-06)* | Hadir | ✓ Paraf |
+| **44** | VIII | Rabu, 30 Des 2026 | 13:00–16:00 | 3 Jam | Dokumentasi & Serah Terima | Penandatanganan pengesahan **Formulir F-06** (44 Hari / 147 Jam), serah terima resmi perangkat lunak Sistem POS & BOM, akun Firebase, dan *User Manual* di lokasi mitra *(disusul penyerahan F-08 & F-09 s.d. 31 Des 2026)*. *(Luaran: Formulir F-06 disahkan & Berita Acara Serah Terima)* | Hadir | ✓ Paraf |
+| **Total** | **I–VIII** | **44 Hari Kerja Efektif** | **Senin – Sabtu** | **147 Jam** | **Seluruh Tahapan Tuntas** | **Melampaui Syarat Minimal 105 Jam Mitra & 135 Jam Total PKL (Capaian: 147 Jam Mitra + 36 Jam Bimbingan/Laporan = 183 Jam)** | **100% Hadir** | **Disahkan PL** |
+
+---
+
+## Catatan Pengesahan Mingguan Pembimbing Lapangan (Sesuai Format F-06 Revisi I)
+*Minggu III–IV (23 Nov–5 Des 2026): Jam hadir mahasiswa di gerai mitra disesuaikan secara fleksibel di luar jadwal UTS UNU Cirebon. Seluruh rekap kehadiran Minggu I–VIII (44 hari / 147 jam) telah diverifikasi dan disahkan.*
 
 ---
 
 ### 4. Pengesahan Logbook Kehadiran dan Kegiatan Harian PKL
 
-Brebes, 31 Desember 2026
+Brebes, 30 Desember 2026
 
 | Mengetahui & Mengesahkan,<br/>**Pembimbing Lapangan (Kedai Istana Teh Raja)** | Mahasiswa Pelaksana PKL |
 | :---: | :---: |

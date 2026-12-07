@@ -403,7 +403,7 @@ export default function PklLogbookPanel() {
                     Kontak: ${PKL_METADATA.fieldSupervisorPhone}
                 </td>
                 <td>
-                    Brebes, 31 Desember 2026<br/>
+                    Brebes, 30 Desember 2026<br/>
                     <strong>Mahasiswa Pelaksana PKL</strong>
                     <br/><br/><br/><br/><br/>
                     <strong>( ${PKL_METADATA.studentName} )</strong><br/>

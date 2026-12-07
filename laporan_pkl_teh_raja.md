@@ -1,29 +1,11 @@
-# DRAF LAPORAN PRAKTIK KERJA LAPANGAN (PKL) BERBASIS PROJECT
-## SESUAI JUKNIS FAKULTAS ILMU KOMPUTER — UNIVERSITAS NAHDLATUL ULAMA (UNU) CIREBON (TA 2026/2027)
-
-> **PANDUAN TATA TULIS RESMI (HALAMAN 24 BUKU PEDOMAN PKL UNU CIREBON):**
-> - **Kertas & Sampul:** A4 80 gram; *Soft cover* warna hijau khas UNU Cirebon, Logo UNU ukuran 6 × 6 cm, Judul ukuran 16 pt.
-> - **Margin:** Kiri 4 cm, Kanan 3 cm, Atas 4 cm, Bawah 3 cm.
-> - **Huruf (Font):** Isi laporan menggunakan **Times New Roman 12 pt**; potongan kode program menggunakan **Courier New 10 pt**.
-> - **Spasi:** 1,5 untuk isi laporan; 1,0 untuk Abstrak dan Daftar Pustaka.
-> - **Gaya Sitasi:** **IEEE Style** (`[1]`, `[2]`, dst.), dikelola menggunakan Mendeley atau Zotero.
-> - **Batas Kemiripan (Similarity):** Maksimal **25% keseluruhan**, dan maksimal **5% dari satu sumber tunggal**. Seluruh narasi pada draf ini telah diparafrasekan secara spesifik berbasis studi kasus empiris Kedai Teh Raja (kondisi operasional *kasir merangkap barista* dan pengelolaan bahan baku *Bill of Materials*) agar bebas dari kemiripan kalimat buku teks umum.
-> - **Penomoran Halaman:** Angka Romawi kecil (`i, ii, iii, ...`) untuk bagian awal; angka Arab (`1, 2, 3, ...`) mulai BAB I di bagian tengah bawah.
-> - **Tabel & Gambar:** Judul tabel diletakkan di **atas** tabel; judul gambar diletakkan di **bawah** gambar; penomoran mengikuti nomor bab (contoh: `Tabel 2.1`, `Gambar 3.1`).
-
----
-
 <div align="center">
 
-# LAPORAN PRAKTIK KERJA LAPANGAN BERBASIS PROJECT
+# LAPORAN PRAKTIK KERJA LAPANGAN
+# BERBASIS PROJECT
 
 ## RANCANG BANGUN SISTEM POINT OF SALE (POS) DAN MANAJEMEN INVENTORI BAHAN BAKU BERBASIS BILL OF MATERIALS (BOM) DENGAN ARSITEKTUR PROGRESSIVE WEB APP PADA KEDAI TEH RAJA
 
-<br/>
-
-*Diajukan untuk Memenuhi Salah Satu Syarat Kelulusan Mata Kuliah*
-*Praktik Kerja Lapangan Berbasis Project (MTI36 / MSI36 — 3 SKS)*
-*pada Semester VII Tahun Akademik 2026/2027*
+**di KEDAI ISTANA TEH RAJA**
 
 <br/>
 
@@ -31,13 +13,17 @@
 
 <br/>
 
-**Disusun Oleh:**
-**M. YARZUQ WILDANI**
-**NIM: 0402231058**
+*Disusun untuk memenuhi persyaratan mata kuliah Praktik Kerja Lapangan (MTI36)*
 
 <br/>
 
-**PROGRAM STUDI TEKNIK INFORMATIKA / SISTEM INFORMASI**
+**Disusun oleh:**
+**M. YARZUQ WILDANI**
+**NIM. 0402231058**
+
+<br/>
+
+**PROGRAM STUDI TEKNIK INFORMATIKA**
 **FAKULTAS ILMU KOMPUTER**
 **UNIVERSITAS NAHDLATUL ULAMA CIREBON**
 **2027**
@@ -46,7 +32,7 @@
 
 ---
 
-## HALAMAN PENGESAHAN
+## LEMBAR PERSETUJUAN
 
 | Komponen Identitas | Keterangan |
 | :--- | :--- |
@@ -56,47 +42,58 @@
 | **Program Studi** | Teknik Informatika (`MTI36`) |
 | **Mitra PKL** | Kedai Istana Teh Raja (2XVC+5Q3, Siandong, Kec. Larangan, Kab. Brebes, Jawa Tengah 52262) |
 | **Pembimbing Lapangan** | Lavia Rosulia, S.H. (Divisi Operasional · HP: 085328782341) |
-| **Periode Pelaksanaan** | 9 November 2026 – 31 Desember 2026 (45 Hari Kerja Efektif / 150 Jam Kerja — ≥ 135 Jam) |
+| **Periode Pelaksanaan** | 9 November – 30 Desember 2026 (44 Hari Kerja / 147 Jam di Mitra + 36 Jam Bimbingan & Laporan = 183 Jam ≥ 135 Jam; Batas F-08/F-09: 31 Desember 2026) |
 
-Laporan Praktik Kerja Lapangan Berbasis Project ini telah diperiksa, dievaluasi, dan disetujui untuk dipertahankan pada Seminar Hasil (Sidang PKL) Fakultas Ilmu Komputer Universitas Nahdlatul Ulama Cirebon.
+Laporan Praktik Kerja Lapangan Berbasis Project ini telah diperiksa dan disetujui untuk diajukan pada Seminar Hasil (Sidang PKL) Program Studi Teknik Informatika Fakultas Ilmu Komputer Universitas Nahdlatul Ulama Cirebon.
 
 Cirebon, Januari 2027
 
 | Pembimbing Lapangan (Mitra) | Dosen Pembimbing PKL |
 | :---: | :---: |
-| <br/><br/><br/>**( Lavia Rosulia, S.H. )**<br/>Jabatan: Pembimbing Lapangan Operasional | <br/><br/><br/>**( ___________________________ )**<br/>NIDN/NIP: ___________________ |
+| <br/><br/><br/>**( Lavia Rosulia, S.H. )**<br/>Divisi Operasional Kedai Istana Teh Raja | <br/><br/><br/>**( ___________________ )**<br/>NIDN/NUPTK: ___________ |
 
 Mengetahui,
-**Ketua Program Studi Fakultas Ilmu Komputer UNU Cirebon**
+**Ketua Program Studi Teknik Informatika**
 
 <br/><br/>
-**( Teguh Arlovin, S.Kom., M.Kom. )**
-NIDN/NIP: ___________________
+**( H. Sukarsa, S.T., M.Kom. )**
+NIDN. 0418117605
 
 ---
 
-## PERNYATAAN ORISINALITAS DAN PENGUNGKAPAN PENGGUNAAN KECERDASAN ARTIFISIAL (AI)
-*(Disusun sesuai Ketentuan Etika Halaman 29 Buku Pedoman PKL FIKOM UNU Cirebon)*
+## HALAMAN PENGESAHAN
+
+Laporan Praktik Kerja Lapangan Berbasis Project berjudul **"Rancang Bangun Sistem Point of Sale (POS) dan Manajemen Inventori Bahan Baku Berbasis Bill of Materials (BOM) dengan Arsitektur Progressive Web App pada Kedai Teh Raja"** yang disusun oleh **M. Yarzuq Wildani** (`NIM. 0402231058`) Program Studi **Teknik Informatika (`MTI36`)** telah dipertahankan dalam Seminar Hasil (Sidang PKL) dan disahkan pada:
+
+- **Tanggal Seminar:** 21 Januari 2027
+
+| Pembimbing Lapangan | Dosen Pembimbing PKL | Dosen Penguji |
+| :---: | :---: | :---: |
+| <br/><br/><br/>**( Lavia Rosulia, S.H. )**<br/>Divisi Operasional Mitra | <br/><br/><br/>**( ______________ )**<br/>NIDN: ____________ | <br/><br/><br/>**( ______________ )**<br/>NIDN: ____________ |
+
+| Mengetahui,<br/>**Dekan Fakultas Ilmu Komputer** | Menyetujui,<br/>**Ketua Program Studi Teknik Informatika** |
+| :---: | :---: |
+| <br/><br/><br/>**( Teguh Arlovin, S.Kom., M.Kom. )**<br/>NUPTK. 7839776677130182 | <br/><br/><br/>**( H. Sukarsa, S.T., M.Kom. )**<br/>NIDN. 0418117605 |
+
+---
+
+## PERNYATAAN ORISINALITAS
 
 Saya yang bertanda tangan di bawah ini:
-- **Nama Lengkap:** M. Yarzuq Wildani
+- **Nama:** M. Yarzuq Wildani
 - **NIM:** 0402231058
-- **Program Studi:** Teknik Informatika / Sistem Informasi — Fakultas Ilmu Komputer UNU Cirebon
+- **Program studi:** Teknik Informatika (`MTI36`)
 
-Menyatakan dengan sesungguhnya bahwa:
-1. Laporan Praktik Kerja Lapangan Berbasis Project ini beserta perangkat lunak luaran yang dihasilkan adalah benar-benar hasil karya, analisis, implementasi, dan pengujian saya sendiri selama melaksanakan PKL di mitra **Kedai Teh Raja** pada periode 9 November 2026 hingga 31 Desember 2026.
-2. Laporan ini bebas dari tindakan plagiarisme, pemalsuan data transaksi mitra, maupun penyalinan karya pihak lain tanpa sitasi yang sah sesuai standar IEEE. Seluruh data operasional mitra dijaga kerahasiaannya sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.
-3. **Pengungkapan Penggunaan Alat Kecerdasan Artifisial Generatif (AI Disclosure):**
-   Sesuai pedoman etika akademik Fakultas Ilmu Komputer UNU Cirebon, penulis mengungkapkan penggunaan alat bantu AI generatif secara bertanggung jawab pada aspek berikut:
-   - **Alat Bantu Pengembangan Kode (*Coding Assistant*):** Asisten pemrograman AI digunakan untuk membantu *debugging* sintaks TypeScript, penyusunan komponen antarmuka Tailwind CSS, serta validasi logika pemotongan stok *Bill of Materials* (BOM). Seluruh kode program, skema basis data, dan alur transaksi diperiksa, diuji, dan dipahami sepenuhnya oleh penulis.
-   - **Penyusunan Laporan:** Penataan tata bahasa dan pemeriksaan ejaan dibantu oleh pemeriksa bahasa, sedangkan seluruh analisis masalah mitra, perancangan sistem, evaluasi target F-05, serta kesimpulan disusun dan dipertanggungjawabkan sepenuhnya oleh penulis.
-
-Apabila di kemudian hari terbukti terdapat pelanggaran atas pernyataan ini, saya bersedia menerima sanksi akademik sesuai peraturan Universitas Nahdlatul Ulama Cirebon.
+menyatakan dengan sebenar-benarnya bahwa:
+1. Laporan PKL ini merupakan karya asli hasil pelaksanaan PKL Berbasis Project saya di **Kedai Istana Teh Raja** (periode 9 November – 30 Desember 2026) dan belum pernah diajukan untuk memperoleh gelar atau memenuhi persyaratan mata kuliah pada program studi atau perguruan tinggi lain.
+2. Semua kutipan, data, gambar, kode program, atau informasi dari sumber lain telah saya cantumkan rujukannya secara jelas sesuai kaidah penulisan ilmiah **IEEE Style**, serta seluruh data operasional mitra dilindungi kerahasiaannya sesuai ketentuan perundang-undangan yang berlaku.
+3. Dalam proses penulisan laporan dan/atau penyusunan kode pendukung, saya menggunakan alat bantu kecerdasan buatan berupa **Google Antigravity (AI Coding & Writing Assistant)** pada tahap penyusunan tata bahasa, pemeriksaan ejaan, serta bantuan *debugging* sintaks TypeScript/Tailwind CSS dan validasi logika *Bill of Materials*, dengan seluruh substansi, analisis, perancangan, implementasi, pengujian, dan interpretasi hasil tetap berada dalam penguasaan dan tanggung jawab penuh saya.
+4. Apabila di kemudian hari ditemukan ketidaksesuaian terhadap pernyataan ini atau pelanggaran integritas akademik, saya bersedia menerima sanksi sesuai peraturan yang berlaku di **Universitas Nahdlatul Ulama Cirebon**.
 
 Cirebon, Januari 2027
 Yang menyatakan,
 
-*(Meterai Rp10.000)*
+*(Materai Rp10.000)*
 
 **M. Yarzuq Wildani**
 NIM. 0402231058
@@ -109,27 +106,25 @@ NIM. 0402231058
 
 **RANCANG BANGUN SISTEM POINT OF SALE (POS) DAN MANAJEMEN INVENTORI BAHAN BAKU BERBASIS BILL OF MATERIALS (BOM) DENGAN ARSITEKTUR PROGRESSIVE WEB APP PADA KEDAI TEH RAJA**
 
-Operasional gerai minuman skala usaha mikro, kecil, dan menengah (UMKM) seperti Kedai Teh Raja memiliki karakteristik unik, di mana satu orang staf operasional bertugas ganda sebagai kasir penerima pembayaran sekaligus peracik minuman (*barista*). Kondisi peran ganda tersebut menimbulkan kendala nyata di lapangan, yaitu lambatnya pencatatan pesanan beserta kustomisasi varian saat jam ramai, tidak sempatnya staf mencatat pemakaian bahan baku dan kemasan per gelas (*teh, gula, susu, bubuk perasa, es, cup, sedotan, dan plastik kresek*), tercampurnya kas kecil maupun modal belanja bahan, serta terhentinya pencatatan apabila jaringan internet mengalami gangguan. Praktik Kerja Lapangan (PKL) berbasis project ini bertujuan merancang, mengimplementasikan, dan menguji aplikasi *Point of Sale* (POS) yang terintegrasi dengan manajemen inventori bahan baku berbasis *Bill of Materials* (BOM) pada Kedai Teh Raja. Metode pelaksanaan project mencakup tahapan identifikasi masalah lapangan, analisis kebutuhan fungsional dan non-fungsional, perancangan skema data dan antarmuka, implementasi menggunakan *framework* Next.js 16 dan TypeScript, hingga pengujian fungsional *Black-Box*. Sistem dirancang dengan arsitektur *Offline-First Progressive Web App* (PWA) yang memadukan penyimpanan lokal IndexedDB dan sinkronisasi penuh Firebase Realtime Database. Tiga modul inti yang dibangun meliputi: (1) Katalog Menu Digital, Kontrol Kunci Buka/Tutup Toko *Online*, dan Pelacakan Pesanan/Struk bagi Pelanggan (`/menu`), (2) Terminal Kasir Terpadu (`/pos`) yang memudahkan kasir merangkap *barista* dalam memproses transaksi (beserta penomoran harian `Customer 1, 2, 3...` dan promo paket otomatis), mengelola antrean racikan dan panduan kemasan kresek dalam satu layar, membukukan multi-*shift* serta kas keluar, dan mencetak struk via printer termal Bluetooth ESC/POS (`lib/printer.ts`), serta (3) Panel Admin, Inventori BOM & Keuangan (`/admin`) yang memotong saldo bahan baku dan plastik kresek secara otomatis sesuai takaran resep dinamis, mengelola **Rekening Toko Real-Time (Putaran Modal Restok)**, serta mengekspor laporan ke PDF dan Excel (`.xlsx`). Untuk menjaga keamanan pada perangkat operasional, akses menuju halaman Kasir dan Admin disembunyikan dari layar pembeli dan hanya dapat dibuka oleh staf melalui ketukan rahasia lima kali pada logo utama (*5x Tap Secret Trigger*). Hasil sepuluh skenario pengujian *Black-Box* membuktikan seluruh fitur berjalan 100% valid, transaksi tetap tersimpan utuh saat luring (*offline*) tanpa kehilangan pesanan ber-ID `nanoid`, dan pemotongan bahan baku berlangsung akurat sesuai komposisi resep.
+Di **Kedai Istana Teh Raja**, Siandong, Kecamatan Larangan, Brebes, seluruh pelayanan meja depan dikerjakan oleh kasir yang juga langsung meracik minuman pesanan pembeli. Selama ini catatan penjualan masih ditulis di nota kertas. Cara manual tersebut membuat staf kesulitan meladeni pembeli saat toko ramai, terutama ketika harus mengingat ukuran gelas (`M`/`L`), panas atau dingin, tingkat gula, dan es batu. Di sisi lain, bahan mentah yang terpakai tiap gelas tidak sempat ditulis satu per satu ke buku stok sehingga hitungan bahan di gudang sering meleset dan barang bisa habis tiba-tiba. Urusan uang modal laci, pengeluaran belanja harian, serta hitung laba kotor saat toko tutup juga memakan waktu dan rawan salah jumlah. Project PKL ini membangun sistem kasir dan kendali stok bahan baku berbasis *Bill of Materials* (BOM) dengan pola *Progressive Web App* (PWA) *Offline-First*. Pengembangannya dikerjakan bertahap dengan pendekatan *Agile* memakai Next.js 16 (App Router), TypeScript, Tailwind CSS, Zustand dengan IndexedDB (`idb-keyval`), Firebase Realtime Database, dan *Web Bluetooth API* (ESC/POS). Hasil utamanya berupa layar kasir (`/pos`) dan halaman admin BOM (`/admin`) untuk atur resep per gelas, potong stok bahan serta kantong kresek otomatis, *Stock Opname*, belanja suplier (*Restock PO*), Rekening Toko, dan laporan laba rugi. Dari sepuluh uji skenario *Black-Box Testing*, semua fitur berjalan baik 100%.
 
-**Kata Kunci:** *Point of Sale, Bill of Materials, Manajemen Bahan Baku, Progressive Web App, Offline-First, Kedai Teh Raja.*
+**Kata Kunci:** Kasir (*POS*); *Bill of Materials* (*BOM*); *Progressive Web App*; *Offline-First*; Stok Bahan Baku.
 
 ---
 
 ## KATA PENGANTAR
 
-Segala puji dan syukur penulis panjatkan ke hadirat Allah SWT karena atas limpahan rahmat, taufik, dan hidayah-Nya, penulis dapat menuntaskan kegiatan Praktik Kerja Lapangan (PKL) Berbasis Project beserta penyusunan laporan akhir yang berjudul **"Rancang Bangun Sistem Point of Sale (POS) dan Manajemen Inventori Bahan Baku Berbasis Bill of Materials (BOM) dengan Arsitektur Progressive Web App pada Kedai Teh Raja"** tepat pada waktunya.
+Puji syukur saya panjatkan ke hadirat Tuhan Yang Maha Esa atas rahmat-Nya sehingga kegiatan Praktik Kerja Lapangan (PKL) Berbasis Project beserta laporan berjudul **"Rancang Bangun Sistem Point of Sale (POS) dan Manajemen Inventori Bahan Baku Berbasis Bill of Materials (BOM) dengan Arsitektur Progressive Web App pada Kedai Teh Raja"** ini dapat dirampungkan. Laporan ini disusun guna memenuhi syarat kelulusan mata kuliah PKL (`MTI36`, 3 SKS) pada Program Studi Teknik Informatika, Fakultas Ilmu Komputer, Universitas Nahdlatul Ulama (UNU) Cirebon tahun akademik 2026/2027.
 
-Laporan ini disusun untuk memenuhi salah satu syarat kelulusan mata kuliah Praktik Kerja Lapangan Berbasis Project (`MTI36`/`MSI36`, bobot 3 SKS / 135 jam) pada Semester VII Tahun Akademik 2026/2027 di Fakultas Ilmu Komputer Universitas Nahdlatul Ulama (UNU) Cirebon.
+Banyak pihak telah membantu sejak persiapan hingga penulisan selesai. Terima kasih saya sampaikan kepada:
+1. Bapak Rektor beserta jajaran pimpinan Universitas Nahdlatul Ulama Cirebon.
+2. Bapak **Teguh Arlovin, S.Kom., M.Kom.**, Dekan Fakultas Ilmu Komputer UNU Cirebon.
+3. Bapak **H. Sukarsa, S.T., M.Kom.**, Ketua Program Studi Teknik Informatika (`MTI36`) UNU Cirebon.
+4. Bapak/Ibu Dosen Pembimbing PKL yang sabar membimbing perbaikan sistem dan sistematika penulisan laporan.
+5. Pimpinan **Kedai Istana Teh Raja** dan Ibu **Lavia Rosulia, S.H.** selaku Pembimbing Lapangan yang telah mengizinkan observasi langsung, membagikan data takaran resep, serta mendampingi selama 44 hari kerja (9 November–30 Desember 2026).
+6. Kedua orang tua, Bapak **M. Nadiri, S.Pd.**, keluarga, dan teman-teman Fakultas Ilmu Komputer UNU Cirebon angkatan 2023 atas dukungan serta doanya.
 
-Keberhasilan pelaksanaan project dan penyusunan laporan ini tidak lepas dari bimbingan, dukungan, serta kerja sama dari berbagai pihak. Oleh sebab itu, penulis menyampaikan rasa hormat dan terima kasih yang tulus kepada:
-1. Bapak Rektor Universitas Nahdlatul Ulama Cirebon beserta jajaran pimpinan universitas.
-2. Bapak Dekan Fakultas Ilmu Komputer Universitas Nahdlatul Ulama Cirebon.
-3. Bapak/Ibu Ketua Program Studi dan Koordinator PKL Fakultas Ilmu Komputer UNU Cirebon yang telah menyelenggarakan pembekalan serta memfasilitasi administrasi PKL.
-4. Bapak/Ibu Dosen Pembimbing PKL yang telah meluangkan waktu dalam sesi bimbingan intensif serta memberikan arahan akademis maupun teknis sejak tahap perencanaan hingga penulisan laporan akhir.
-5. Pimpinan dan Pembimbing Lapangan di mitra **Kedai Teh Raja** yang telah memberikan izin, kepercayaan, data komposisi resep bahan baku, serta pendampingan langsung selama 38 hari kerja di lokasi mitra.
-6. Kedua orang tua, keluarga, serta rekan-rekan mahasiswa Fakultas Ilmu Komputer UNU Cirebon angkatan 2023 atas doa dan dukungannya.
-
-Penulis menyadari bahwa laporan dan perangkat lunak yang dihasilkan masih membuka ruang bagi pengembangan lanjutan di masa mendatang, khususnya untuk penelitian Tugas Akhir (Skripsi). Semoga luaran project ini memberikan manfaat nyata bagi ketertiban operasional Kedai Teh Raja serta menjadi referensi yang berguna bagi sivitas akademika UNU Cirebon.
+Sistem dan laporan ini tentu masih memiliki kekurangan. Saran yang membangun sangat saya harapkan agar karya sederhana ini memberi manfaat bagi Kedai Istana Teh Raja maupun mahasiswa lain.
 
 Cirebon, Januari 2027
 
@@ -140,45 +135,47 @@ NIM. 0402231058
 
 ## DAFTAR ISI
 - **HALAMAN SAMPUL** (`i`)
-- **HALAMAN PENGESAHAN** (`ii`)
-- **PERNYATAAN ORISINALITAS DAN PENGUNGKAPAN PENGGUNAAN AI** (`iii`)
-- **ABSTRAK** (`iv`)
-- **KATA PENGANTAR** (`v`)
-- **DAFTAR ISI** (`vi`)
-- **DAFTAR TABEL** (`vii`)
-- **DAFTAR GAMBAR** (`viii`)
-- **DAFTAR LAMPIRAN** (`ix`)
+- **LEMBAR PERSETUJUAN** (`ii`)
+- **HALAMAN PENGESAHAN** (`iii`)
+- **PERNYATAAN ORISINALITAS** (`iv`)
+- **ABSTRAK** (`v`)
+- **KATA PENGANTAR** (`vi`)
+- **DAFTAR ISI** (`vii`)
+- **DAFTAR TABEL** (`viii`)
+- **DAFTAR GAMBAR** (`ix`)
+- **DAFTAR LAMPIRAN** (`x`)
 - **BAB I PENDAHULUAN** (`1`)
   - 1.1 Latar Belakang
   - 1.2 Rumusan Masalah
-  - 1.3 Tujuan Project PKL
-  - 1.4 Manfaat Project PKL
-  - 1.5 Ruang Lingkup Project
-  - 1.6 Metode Pelaksanaan Project
+  - 1.3 Tujuan
+  - 1.4 Manfaat
+  - 1.5 Ruang Lingkup dan Batasan
+  - 1.6 Metode Pelaksanaan
   - 1.7 Sistematika Penulisan
 - **BAB II GAMBARAN MITRA DAN LANDASAN KONSEPTUAL** (`7`)
-  - 2.1 Profil Mitra Kedai Teh Raja
-  - 2.2 Proses Bisnis Berjalan (*As-Is Process*) dan Identifikasi Masalah
-  - 2.3 Konsep dan Teknologi Pendukung
+  - 2.1 Profil Mitra
+  - 2.2 Proses Bisnis atau Kondisi Sistem Berjalan
+  - 2.3 Konsep, Standar, dan Teknologi Pendukung
   - 2.4 Kerangka Pemecahan Masalah
 - **BAB III PERENCANAAN DAN PELAKSANAAN PROJECT** (`15`)
-  - 3.1 Jalur, Lokasi, dan Distribusi Jam Kerja PKL
-  - 3.2 Analisis Kebutuhan Sistem
-  - 3.3 Rencana Kerja dan Jadwal Pelaksanaan
-  - 3.4 Perancangan Sistem dan Basis Data
-  - 3.5 Implementasi Sistem Project
-  - 3.6 Pengujian Sistem
-  - 3.7 Kendala Pelaksanaan dan Solusi
+  - 3.1 Jalur, Lokasi, dan Periode PKL
+  - 3.2 Analisis Kebutuhan
+  - 3.3 Rencana Kerja dan Jadwal
+  - 3.4 Pelaksanaan Project
+    - 3.4.1 Perancangan
+    - 3.4.2 Implementasi
+    - 3.4.3 Pengujian
+  - 3.5 Kendala dan Tindakan Perbaikan
 - **BAB IV HASIL, EVALUASI, DAN CAPAIAN PEMBELAJARAN** (`32`)
-  - 4.1 Hasil dan Luaran Project
-  - 4.2 Evaluasi Target terhadap Realisasi (Formulir F-05)
-  - 4.3 Manfaat bagi Mitra dan Keterbatasan Sistem
-  - 4.4 Refleksi Capaian Pembelajaran dan Kompetensi
+  - 4.1 Hasil Project dan Luaran
+  - 4.2 Evaluasi terhadap Target pada Lembar Kesepakatan Project
+  - 4.3 Manfaat bagi Mitra dan Keterbatasan
+  - 4.4 Refleksi Kompetensi dan Capaian Pembelajaran
 - **BAB V PENUTUP** (`40`)
   - 5.1 Kesimpulan
-  - 5.2 Saran dan Rencana Pengembangan Lanjutan (Skripsi)
+  - 5.2 Saran
 - **DAFTAR PUSTAKA** (`42`)
-- **LAMPIRAN** (`44`)
+- **LAMPIRAN (A – H)** (`44`)
 
 ---
 
@@ -186,461 +183,453 @@ NIM. 0402231058
 # PENDAHULUAN
 
 ## 1.1 Latar Belakang
-Pertumbuhan usaha mikro, kecil, dan menengah (UMKM) pada subsektor minuman olahan teh menuntut kecepatan layanan transaksi sekaligus ketertiban pengendalian stok bahan baku harian [1]. **Kedai Teh Raja** merupakan salah satu unit usaha kuliner minuman yang menyajikan aneka racikan teh melati autentik, *milk tea*, *matcha*, teh buah segar, serta camilan pendamping dengan harga terjangkau dan frekuensi transaksi harian yang padat. Dalam operasional kesehariannya, gerai Kedai Teh Raja dikelola dengan struktur sumber daya manusia yang ramping, di mana **staf kasir merangkap tugas secara langsung sebagai peracik minuman (*barista*)**.
+Aktivitas jual beli harian di usaha minuman menuntut keteraturan pencatatan kas supaya perputaran modal dan kondisi penjualan mudah dipantau [2]. Walau penting, masih banyak kedai mengandalkan nota kertas serta buku tulis biasa. Cara seperti ini memang mudah di awal, tetapi catatannya gampang terselip, rusak, keliru jumlah, dan melelahkan saat harus direkap satu per satu di malam hari [2], [5]. Kesulitan itu bertambah rumit pada toko minuman racikan karena barang yang dijual bukan kemasan jadi, melainkan campuran bahan baku mentah sesuai takaran resep [1].
 
-Berdasarkan observasi lapangan pada minggu orientasi PKL di Kedai Teh Raja, peran ganda antara fungsi kasir dan fungsi *barista* pada satu orang staf menimbulkan empat kendala operasional yang nyata. **Pertama**, ketika antrean pembeli sedang ramai, staf yang sedang sibuk meracik minuman di area belakang *booth* harus bolak-balik melayani pencatatan pesanan baru, menghitung uang kembalian, dan mencatat detail kustomisasi per gelas (ukuran *cup* `M`/`L`, suhu `Es`/`Panas`, takaran gula `0%`–`100%`, dan level es batu). **Kedua**, karena staf yang sama harus langsung meracik minuman sesaat setelah menerima pembayaran, pencatatan pemakaian bahan baku seperti konsentrat teh (ml), gula cair (ml), susu kental/cair, bubuk perasa (gram), dan kemasan *cup* (pcs) tidak mungkin dilakukan secara manual per transaksi. Akibatnya, pemilik kedai sering mengalami selisih stok bahan baku (*inventory discrepancy*) dan baru menyadari bahan baku habis saat jam operasional sedang berlangsung. **Ketiga**, pembukuan uang kas keluar untuk kebutuhan mendadak di gerai (seperti pembelian es batu tambahan atau air galon) sering tercampur dengan uang hasil penjualan harian di laci kasir. **Keempat**, aplikasi kasir berbasis web konvensional umumnya berhenti berfungsi ketika jaringan internet atau Wi-Fi di lokasi gerai mengalami gangguan [2].
+**Kedai Istana Teh Raja** (dikenal luas dengan nama **Kedai Teh Raja**) adalah gerai minuman kekinian dan kudapan ringan di Desa Siandong, Kecamatan Larangan, Kabupaten Brebes, Jawa Tengah 52262. Varian menu unggulannya meliputi olahan teh melati, teh susu (*milk tea*), *matcha*, teh buah segar, hingga camilan dengan perputaran pembeli yang cukup tinggi. Dari pengamatan langsung di konter dan obrolan bersama Pembimbing Lapangan, layanan harian dikelola satu petugas yang bekerja rangkap sebagai kasir sekaligus pembuat minuman (*single operator*), sementara seluruh nota order dan kas sebelum sistem ini hadir masih ditulis di kertas.
 
-Menjawab kebutuhan riil tersebut, dilaksanakan project Praktik Kerja Lapangan berupa pengembangan **Sistem Point of Sale (POS) dan Manajemen Inventori Bahan Baku Berbasis Bill of Materials (BOM)** dengan arsitektur *Progressive Web App* (PWA) pada Kedai Teh Raja. Berbeda dari sistem restoran besar yang memisahkan layar kasir dan layar dapur pada banyak perangkat, sistem POS Teh Raja dirancang secara spesifik dan ergonomis untuk mendukung alur kerja **kasir merangkap barista dalam satu layar terpadu (`/pos`)**, yang juga terhubung dengan katalog pemesanan mandiri serta pelacakan struk bagi pelanggan (`/menu`) dan panel manajemen inventori bahan baku bagi pemilik (`/admin`) [3].
+Selama mendampingi meja konter ketika ramai pembeli, ada tiga kendala lapangan sesuai dokumen **F-02**. Pertama, petugas tunggal kewalahan mencatat detail permintaan varian (ukuran gelas `M`/`L`, panas/dingin, kadar gula `0%`–`100%`, serta takaran es) sambil mengurus antrean racikan berikutnya. Kedua, bahan baku yang terpakai tiap menyeduh segelas minuman (*bubuk matcha, daun teh, susu, gula cair, sirup, es batu, cup, sedotan, maupun kantong kresek*) tidak sempat dicatat manual ke buku stok. Himawan dan Kusumadewi [1] mengingatkan bahwa catatan stok yang terputus dari pemakaian bahan mentah menyebabkan angka di buku sering berbeda dari kondisi gudang dan bahan bisa habis tiba-tiba. Ketiga, penghitungan kas awal laci, belanja harian kas kecil (*petty cash*), dan rekap laba kotor masih dihitung ulang manual di buku tulis saat toko tutup [2], [5].
 
-Inti inovasi dari sistem yang dibangun terletak pada penggabungan mesin transaksi *Offline-First* (menggunakan penyimpanan lokal **IndexedDB** dan sinkronisasi **Firebase Realtime Database**) dengan algoritma pemotongan bahan baku otomatis berbasis **Bill of Materials (BOM)** [4], [5]. Setiap kali satu gelas minuman terjual di kasir, sistem secara otomatis mengalkulasi dan memotong saldo masing-masing bahan baku penyusunnya di gudang sesuai takaran resep yang telah ditetapkan. Selain itu, guna melindungi halaman operasional staf agar tidak dapat dibuka oleh pembeli umum, diterapkan mekanisme isolasi antarmuka di mana pembeli hanya dapat melihat katalog menu serta melacak pesanan dan struk digital, sementara halaman Kasir POS dan Admin dikunci di balik autentikasi rahasia **ketukan lima kali pada logo utama (*5x Tap Logo Authentication*)**.
+Dari tiga kendala tersebut, project PKL ini mengambil judul **"Rancang Bangun Sistem Point of Sale (POS) dan Manajemen Inventori Bahan Baku Berbasis Bill of Materials (BOM) dengan Arsitektur Progressive Web App pada Kedai Teh Raja"**. Perangkat lunak kasir web dipakai untuk mempercepat transaksi di meja depan, mencetak struk, dan merangkum penjualan otomatis [4], [5]. Bagian stoknya memanfaatkan *Bill of Materials* (BOM) supaya tiap minuman terhubung langsung dengan daftar takaran bahan penyusunnya. Sistem turut menghitung batas porsi siap racik lewat *limiting factor analysis* serta langsung mengurangi saldo bahan mentah begitu pembayaran selesai [1].
+
+Karena toko sebelumnya bekerja penuh secara luring dengan kertas, peralihan ke aplikasi web perlu mengantisipasi saat sinyal internet melemah atau putus mendadak. Aplikasi dibangun memakai pola *Progressive Web App* (PWA) *Offline-First* [2], [3]. Melalui *Web App Manifest*, *Service Worker*, basis data lokal IndexedDB, dan sinkronisasi **Firebase Realtime Database**, aplikasi dapat dipasang di layar gawai atau tablet petugas layaknya aplikasi biasa [2], [3], [7]. Petugas tetap bisa melayani pembelian dan mencetak struk Bluetooth saat sinyal putus, lalu datanya otomatis dikirim begitu koneksi kembali tersambung.
 
 ## 1.2 Rumusan Masalah
-Berdasarkan identifikasi persoalan nyata pada operasional Kedai Teh Raja, rumusan masalah dalam project PKL ini ditetapkan sebagai berikut:
-1. Bagaimana merancang dan membangun sistem *Point of Sale* (POS) berbasis *Progressive Web App* (PWA) *Offline-First* yang efektif untuk mendukung peran ganda staf **kasir merangkap barista** dalam memproses transaksi, mengelola antrean racikan dalam satu layar, dan tetap beroperasi saat koneksi internet terputus?
-2. Bagaimana mengimplementasikan mekanisme manajemen inventori berbasis *Bill of Materials* (BOM) agar setiap transaksi penjualan di kasir secara otomatis memotong saldo bahan baku sesuai takaran resep per gelas serta memudahkan proses *stock opname* dan pencatatan kas keluar?
-3. Bagaimana menerapkan pembatasan hak akses antarmuka agar pengguna pembeli hanya dapat mengakses katalog menu, pelacakan status pesanan, dan struk digital, sedangkan akses menuju modul Kasir POS dan Admin terlindungi melalui autentikasi rahasia khusus staf?
+Mengacu pada tiga kendala mitra pada formulir F-02, project PKL ini menjawab tiga pertanyaan berikut:
+1. Bagaimana merancang modul kasir **Point of Sale (POS)** satu layar (`/pos`) supaya staf yang merangkap kasir dan *barista* lebih cepat mencatat order, kustomisasi varian, antrean racikan, pembayaran Tunai/QRIS, serta cetak struk termal Bluetooth?
+2. Bagaimana menyusun pengelolaan bahan baku **Bill of Materials (BOM)** (`/admin`) agar setiap penjualan langsung memotong kuantitas bahan mentah dan plastik kresek dengan tepat, mengecek kecukupan bahan kritis, serta memudahkan *Stock Opname* dan belanja stok (*Restock PO*)?
+3. Bagaimana mengotomatiskan pembukuan harian (buka/tutup *shift*, kas kecil, saldo Rekening Toko, dan laporan laba rugi) sekaligus menjaga kasir tetap jalan saat jaringan putus memakai PWA *Offline-First*?
 
-## 1.3 Tujuan Project PKL
-Tujuan yang hendak dicapai melalui pelaksanaan project PKL di Kedai Teh Raja meliputi:
-1. Menghasilkan aplikasi **Web POS Teh Raja** berbasis *Progressive Web App* (PWA) dengan arsitektur *Offline-First* (Next.js, TypeScript, IndexedDB, dan Firebase Realtime Database) yang menyatukan pencatatan transaksi kasir, pengelolaan antrean racikan *barista*, pembukuan *shift* kasir, dan cetak struk termal Bluetooth dalam satu alur kerja yang ringkas.
-2. Mengimplementasikan modul manajemen inventori berbasis *Bill of Materials* (BOM) yang memotong stok bahan baku secara otomatis saat transaksi selesai dan mengembalikan stok saat transaksi dibatalkan, lengkap dengan indikator peringatan stok menipis (*low-stock alert*) dan fitur *stock opname*.
-3. Menerapkan sistem isolasi tampilan pelanggan dan autentikasi rahasia staf berbasis *5x Tap Secret Trigger* pada logo utama, sehingga pembeli hanya dapat mengakses katalog menu serta fitur **Lacak Pesanan & Struk Digital** tanpa dapat memasuki halaman internal kasir maupun admin.
+## 1.3 Tujuan
+Pelaksanaan project PKL di Kedai Teh Raja bertujuan untuk:
+1. Membuat aplikasi kasir web PWA *Offline-First* yang dapat dipasang di perangkat operasional gerai dan tetap memproses penjualan secara luring saat koneksi internet terganggu [2], [3].
+2. Menyediakan ruang kasir satu layar (`/pos`) khusus petugas tunggal berisi daftar antrean racikan, pilihan varian minuman, kalkulator kembalian Tunai/QRIS, buka-tutup *shift* dan pengeluaran laci, serta cetak struk Bluetooth [4], [8].
+3. Membangun panel Admin dan Inventori BOM (`/admin`) untuk mengatur komposisi resep per gelas, memotong bahan baku otomatis saat bayar selesai, mendukung *Stock Opname*, merekam pembelian suplier (*Restock PO*), dan mencetak laporan laba rugi [1].
+4. Menyusun Buku Laporan PKL sesuai Pedoman Revisi I FIKOM UNU Cirebon beserta panduan pengoperasian bagi pengelola gerai.
 
-## 1.4 Manfaat Project PKL
-Pelaksanaan project ini memberikan manfaat bagi tiga pihak utama:
-1. **Bagi Mitra (Kedai Teh Raja):**
-   - Meringankan beban kerja staf kasir yang merangkap *barista* karena pesanan pelanggan dari meja maupun konter langsung tercatat rapi beserta detail ukuran *cup*, suhu, takaran gula, dan level es batu dalam satu layar kasir.
-   - Menghilangkan selisih perhitungan stok bahan baku harian berkat pemotongan otomatis berbasis resep *Bill of Materials* (BOM) setiap kali minuman terjual.
-   - Menjamin kelancaran pencatatan transaksi tanpa takut kehilangan data saat jaringan internet kedai terputus berkat teknologi penyimpanan luring IndexedDB.
-2. **Bagi Mahasiswa Pelaksana:**
-   - Memperoleh pengalaman langsung dalam merancang dan mengimplementasikan solusi perangkat lunak tepat guna yang sesuai dengan skala dan kondisi operasional mitra UMKM nyata.
-   - Mengasah kompetensi teknis rekayasa perangkat lunak modern (*Full-Stack TypeScript*, manajemen *state* *Offline-First*, pemodelan relasi resep BOM, dan integrasi *Web Bluetooth Thermal Printer*).
-3. **Bagi Fakultas Ilmu Komputer UNU Cirebon:**
-   - Menghasilkan luaran produk perangkat lunak terverifikasi yang memenuhi capaian pembelajaran Program Studi Teknik Informatika dan Sistem Informasi serta menjadi fondasi data empiris bagi penelitian lanjutan (Skripsi).
+## 1.4 Manfaat
+Pengerjaan project ini memberi manfaat nyata bagi tiga pihak. Bagi **Kedai Istana Teh Raja**, pekerjaan konter menjadi jauh lebih ringan karena petugas tunggal tidak lagi menulis varian pesanan di kertas dan cukup memantau antrean dalam satu layar [4], [5]. Stok daun teh, gula, susu, es batu, *cup*, sampai kresek langsung terpotong otomatis oleh rumus resep BOM sehingga selisih gudang maupun barang habis tiba-tiba bisa dicegah lebih awal [1], sementara laporan kas *shift* langsung jadi tanpa hitung manual di buku catatan [2], [5].
 
-## 1.5 Ruang Lingkup Project
-Agar pelaksanaan project fokus pada kebutuhan utama mitra (kasir merangkap *barista* dan pengelolaan bahan baku) serta selesai tepat waktu dalam 38 hari kerja PKL (9 November – 31 Desember 2026), ruang lingkup sistem dibatasi pada modul-modul inti berikut:
-1. **Modul Katalog Menu & Pelacakan Struk Pelanggan (`/` dan `/menu`):** Mencakup tampilan katalog menu interaktif dengan indikator ketersediaan stok bahan baku BOM secara *real-time*, pemilihan kustomisasi varian (ukuran *cup* `M`/`L`, suhu `Es`/`Panas`, level gula `0%`–`100%`, dan takaran es batu), keranjang pesanan, pemilihan pembayaran (QRIS atau Tunai di Kasir), serta fitur **Lacak Pesanan & Struk Digital**.
-2. **Modul Proteksi Akses Rahasia Staf (`SecretStaffModal`):** Penyembunyian seluruh tautan menuju halaman Kasir POS (`/pos`), Admin (`/admin`), dan dokumen presentasi dari layar pembeli. Dialog login staf hanya terbuka apabila logo **TEH RAJA** diketuk sebanyak 5 kali berturut-turut dalam waktu $< 2,5$ detik, dilengkapi penjaga rute (*route guard*) yang mengalihkan akses URL tanpa izin kembali ke `/menu`.
-3. **Modul Kasir POS Terpadu untuk Kasir Merangkap Barista (`/pos`):** Mencakup pembukaan dan penutupan *shift* kasir (rekonsiliasi kas laci), input transaksi cepat, panel laci **Antrean Pesanan & Racikan** dalam satu layar yang sama, fitur tunda pesanan (*Hold/Resume Order*), pencatatan pengeluaran kas laci (*Petty Cash*), pembayaran Tunai/QRIS/Transfer, serta pencetakan struk termal 58mm/80mm melalui peramban, WhatsApp, atau *Web Bluetooth API*.
-4. **Modul Admin, Manajemen Bahan Baku BOM & Keuangan (`/admin`):** Mencakup 6 tab manajemen inti untuk PKL:
-   - *Dashboard* Ringkasan Penjualan (dengan filter per hari & multi-*shift*) serta Ekspor Laporan (PDF/Excel `.xlsx`/CSV),
-   - Manajemen *Menu & Resep BOM* (pengaturan takaran bahan baku per produk),
-   - Manajemen *Bahan Baku & Suplier* (pemantauan stok bahan & plastik kresek otomatis, pencarian/urut *A–Z*, *Restock Purchase Order*, dan *Stock Opname*),
-   - Manajemen *Pesanan POS* (riwayat transaksi multi-*shift* & pengembalian stok otomatis saat pembatalan),
-   - Laporan *Laba Rugi & Kas* (*Profit & Loss*, **Rekening Toko Real-Time / Putaran Modal Restok**, & Backup/Restore JSON), serta
-   - Manajemen *Karyawan* (akun kasir dan admin) beserta **Kunci Buka/Tutup Toko Online (`storeConfig`)**.
-5. **Arsitektur Modular Siap Pengembangan (*Extensible Architecture*):** Sistem juga dilengkapi mekanisme penguncian fitur lanjutan (*feature lock*) sehingga modul-modul skala lanjut untuk pengembangan penelitian berikutnya (seperti peramalan stok *Time-Series Forecasting*, layar dapur terpisah, dan manajemen multi-cabang) dikunci pada mode operasional PKL dan dapat dibuka kapan saja ketika dibutuhkan untuk pengembangan tahap lanjut.
+Bagi **mahasiswa pelaksana**, kegiatan ini melatih kepekaan mengamati alur kerja UMKM secara langsung sekaligus membiasakan pengerjaan sistem bertahap dari lapangan [1], [4]. Keterampilan teknis di bidang web juga terasah lewat Next.js, TypeScript, simpanan luring Zustand dan IndexedDB, Firebase Realtime Database, sampai printer *Web Bluetooth API* [6], [7], [8]. Sedangkan bagi **Program Studi Teknik Informatika FIKOM UNU Cirebon**, karya ini menambah rujukan nyata proyek PKL yang mendukung digitalisasi usaha kuliner lokal.
 
-## 1.6 Metode Pelaksanaan Project
-Pelaksanaan project menerapkan siklus rekayasa perangkat lunak terstruktur melalui enam tahapan:
-1. **Identifikasi Masalah & Observasi Lapangan:** Mengamati secara langsung alur kerja staf kasir merangkap *barista* di Kedai Teh Raja, mendata daftar menu beserta takaran bahan baku per *cup*, serta menyepakati ruang lingkup pada **Formulir F-05**.
-2. **Analisis Kebutuhan Sistem:** Merumuskan kebutuhan fungsional untuk aktor Pelanggan, Kasir/Barista, dan Admin Pemilik, serta spesifikasi non-fungsional sistem.
-3. **Perancangan Sistem & Skema Basis Data:** Merancang arsitektur *Offline-First*, pemodelan struktur dokumen NoSQL pada Firebase Realtime Database, relasi resep *Bill of Materials* (BOM), dan tata letak antarmuka.
-4. **Implementasi Kode Program:** Membangun aplikasi menggunakan Next.js 16 (App Router), TypeScript, Tailwind CSS, Zustand + IndexedDB (`idb-keyval`), Firebase SDK, dan modul cetak *Web Bluetooth ESC/POS*.
-5. **Pengujian Sistem (*Black-Box Testing*):** Menguji seluruh fungsi transaksi POS, akurasi pemotongan dan pengembalian stok bahan baku BOM, ketahanan antrean transaksi saat *offline*, serta keamanan akses *5x Tap Logo*.
-6. **Serah Terima & Dokumentasi:** Melakukan uji pakai bersama staf Kedai Teh Raja, menyerahkan luaran project (**Formulir F-08 & F-09**), dan menyusun laporan akhir PKL.
+## 1.5 Ruang Lingkup dan Batasan
+Berpedoman pada usulan project (**Formulir F-02**) serta kesepakatan kerja (**Formulir F-05**), seluruh pengerjaan selama rentang aktivitas gerai **9 November – 30 Desember 2026** (penyerahan administratif F-08/F-09 paling lambat 31 Desember 2026) dibatasi pada komponen berikut:
+1. **Fondasi PWA *Offline-First*:** Pengaturan `manifest.json` dan *Service Worker* (`public/sw.js`) sebagai pengelola aset luring, dipadukan simpanan IndexedDB (`idb-keyval`) serta sinkronisasi Firebase Realtime Database [2], [3], [7].
+2. **Modul Kasir POS Terpadu (`/pos`):**
+   - Kontrol buka-tutup *shift* kasir beserta verifikasi kecocokan uang fisik laci dan input pengeluaran kas kecil (*petty cash*).
+   - Pemilihan menu disertai pengatur variasi (`VariantModal`: ukuran `M`/`L`, suhu dingin/panas, level gula `0%`–`100%`, level es), label antrean pelanggan otomatis (`Customer 1, 2, 3...`), tunda pesanan (*Hold/Resume*), dan petunjuk ukuran kantong kresek.
+   - Panel Laci Antrean Racikan dalam satu tampilan halaman (`Masuk`, `Sedang Diracik`, `Selesai`) guna mempermudah operator tunggal.
+   - Penyelesaian pembayaran Tunai (*Quick Cash* & hitung kembalian), QRIS, maupun Transfer Bank, dilanjutkan cetak struk termal Bluetooth (ESC/POS) atau cetak peramban [8].
+3. **Modul Admin & Inventori BOM (`/admin`):**
+   - Ringkasan *Dashboard* performa omzet harian, penyaring tanggal dan nomor *shift*, serta daftar bahan mendekati batas habis.
+   - Pengelolaan katalog produk berikut penyunting daftar komponen resep **Bill of Materials (BOM)** per porsi gelas.
+   - Pemangkasan bahan mentah dan plastik kresek secara otomatis tatkala transaksi selesai serta pemulihan saldo (*rollback*) bilamana order dibatalkan.
+   - Daftar bahan baku & pemasok, pencatatan belanja kulakan (*Restock PO*), audit *Stock Opname*, manajemen akun staf, Rekening Toko (*putar modal restok*), serta laporan Laba Rugi berformat unduhan PDF, Excel (`.xlsx`), dan CSV.
+4. **Batasan di Luar Cakupan (*Out of Scope*):** Tautan katalog publik (`/menu`) hanya berfungsi sebagai informasi opsional yang patuh pada status buka/tutup toko, sementara jalur kerja staf (`/pos` dan `/admin`) dikunci lewat ketukan rahasia logo 5x (`SecretStaffModal`) dan penjaga rute. Aplikasi **tidak menangani** integrasi konfirmasi otomatis *payment gateway webhook* QRIS perbankan ataupun pembukuan perpajakan badan usaha, serta menonaktifkan modul riset prediktif lanjutan (`isAdvancedUnlocked`) di luar ruang lingkup PKL.
+
+## 1.6 Metode Pelaksanaan
+Mengikuti rancangan F-02 serta pola penerapan BOM pada studi Himawan dan Kusumadewi [1], pengerjaan proyek memadukan pengamatan lapangan dengan metode **Agile / Iterative SDLC**. Langkah pertama dilakukan dengan mengamati rutinitas kasir sekaligus *barista* di Kedai Teh Raja, ikut menakar ukuran resep tiap gelas, serta berdiskusi bersama **Ibu Lavia Rosulia, S.H.** untuk memetakan sumber masalah di konter [4], [5]. Hasil temuan itu dirumuskan menjadi daftar layanan kasir, admin, dan kebutuhan penyimpanan luring [2], [4].
+
+Pada tahap desain, disusun diagram *Use Case*, alur proses transaksi, blok arsitektur, sketsa satu layar POS, sampai rancangan node JSON Firebase bersama relasi komposisi BOM [1], [2], [4]. Kode aplikasi ditulis bertahap memakai Next.js 16 (App Router), React, TypeScript, Tailwind CSS, Zustand dengan IndexedDB (`idb-keyval`), Firebase RTDB, *Service Worker* PWA, serta *Web Bluetooth API* [3], [6], [7], [8], lalu hasilnya diperlihatkan langsung ke pengelola kedai di setiap iterasi [1]. Pengujian fungsional memakai **Black-Box Testing** atas sepuluh skenario inti—dari login, *shift*, cetak struk, potong dan batal stok BOM, bahan habis, *opname*, hingga mode luring—tanpa membuka kode internal hingga hasilnya cocok 100% dengan hitungan manual [1], [2], [4], lalu ditutup dengan pelatihan staf, penyerahan **F-08 & F-09**, dan penulisan laporan.
 
 ## 1.7 Sistematika Penulisan
-Sesuai pedoman penulisan Laporan PKL Berbasis Project Fakultas Ilmu Komputer UNU Cirebon, laporan ini dibagi menjadi lima bab:
-- **BAB I PENDAHULUAN:** Menguraikan latar belakang masalah mitra, rumusan masalah, tujuan, manfaat, ruang lingkup project, metode pelaksanaan, dan sistematika penulisan.
-- **BAB II GAMBARAN MITRA DAN LANDASAN KONSEPTUAL:** Mendeskripsikan profil Kedai Teh Raja, analisis proses bisnis berjalan (*as-is*) pada peran kasir merangkap *barista*, landasan konseptual (POS, BOM, PWA *Offline-First*, Firebase RTDB, dan *Web Bluetooth*), serta kerangka pemecahan masalah.
-- **BAB III PERENCANAAN DAN PELAKSANAAN PROJECT:** Menjelaskan lokasi dan realisasi jam kerja PKL, analisis kebutuhan sistem, jadwal kerja, perancangan arsitektur dan basis data, implementasi teknis modul POS dan BOM, pengujian *Black-Box*, serta kendala dan solusi.
-- **BAB IV HASIL, EVALUASI, DAN CAPAIAN PEMBELAJARAN:** Menyajikan luaran project terverifikasi, evaluasi target terhadap realisasi berdasarkan Formulir F-05, manfaat dan keterbatasan sistem, serta refleksi capaian pembelajaran mahasiswa.
-- **BAB V PENUTUP:** Merangkum kesimpulan yang menjawab rumusan masalah serta memberikan saran bagi mitra, program studi, dan rencana pengembangan lanjutan untuk penelitian Skripsi.
+Laporan disusun menjadi lima bab berurutan mengikuti Pedoman PKL FIKOM UNU Cirebon. **Bab I Pendahuluan** memaparkan latar belakang kasus kedai, rumusan masalah, tujuan, manfaat, batasan lingkup F-02/F-05, metode kerja, dan alur bab. **Bab II Gambaran Mitra dan Landasan Konseptual** mengenalkan profil Kedai Istana Teh Raja, proses manual berjalan (*As-Is*), teori dari lima jurnal inti maupun dokumen teknis terkait, serta matriks solusi (*To-Be*). **Bab III Perencanaan dan Pelaksanaan Project** membahas lokasi dan periode kerja (termasuk penyesuaian jam UTS), kebutuhan sistem, jadwal dan *Gantt chart*, perancangan UML beserta skema JSON, implementasi POS dan BOM, hasil uji *Black-Box*, serta kendala lapangan dan perbaikannya. **Bab IV Hasil, Evaluasi, dan Capaian Pembelajaran** menguraikan hasil luaran jadi, pencocokan target Formulir F-05, manfaat serta batas sistem, dan refleksi pembelajaran mahasiswa. Terakhir, **Bab V Penutup** memuat kesimpulan jawaban rumusan masalah beserta saran bagi mitra, prodi, dan pengembangan selanjutnya.
 
 ---
 
 # BAB II
 # GAMBARAN MITRA DAN LANDASAN KONSEPTUAL
 
-## 2.1 Profil Mitra Kedai Teh Raja
-**Kedai Teh Raja** adalah pelaku usaha mikro, kecil, dan menengah (UMKM) di bidang kuliner minuman (*Food and Beverage*) yang berlokasi di Siandong, Kec. Larangan, Kab. Brebes, Jawa Tengah 52262, dengan fokus pada penyajian minuman teh melati racikan khusus (*signature* & *classic*), *milk tea*, *matcha*, aneka minuman serbuk/buah segar, serta camilan pendamping. Dengan rentang harga jual yang sangat terjangkau bagi kalangan pelajar dan masyarakat umum (Rp500 hingga Rp3.000 untuk aneka camilan serta Rp3.500 hingga Rp7.000 per *cup* untuk varian minuman, dilengkapi paket hemat *Imperial Jasmine* Size M 3 *cup* Rp10.000 / 6 *cup* Rp20.000), Kedai Teh Raja mengandalkan kecepatan penyajian serta konsistensi takaran rasa pada setiap gelas yang disajikan.
+## 2.1 Profil Mitra
+**Kedai Istana Teh Raja** (dikenal secara komersial dengan merek **Kedai Teh Raja**) merupakan pelaku usaha mikro, kecil, dan menengah (UMKM) yang bergerak di bidang penjualan minuman olahan teh dan camilan pendamping. Gerai mitra beralamat di **2XVC+5Q3, Siandong, Kec. Larangan, Kabupaten Brebes, Jawa Tengah 52262**. Secara historis, gerai ini dirintis sebagai usaha minuman kekinian lokal dengan fokus efisiensi layanan konter harian, kemudian berkembang memperluas variasi rasa minuman dan melayani pesanan reguler masyarakat sekitar.
+
+Layanan utama mitra berfokus pada peracikan minuman berbasis teh melati autentik, *milk tea*, *matcha latte*, teh buah, serta makanan ringan dengan segmen konsumen pelajar, pekerja, dan masyarakat sekitar. Penawaran harga produk berkisar antara Rp3.500 hingga Rp7.000 per *cup* untuk minuman (disertai paket hemat *Imperial Jasmine* Size M 3 *cup* Rp10.000) dan Rp15.000 hingga Rp20.000 untuk menu makanan/camilan, sehingga perputaran transaksi harian berlangsung cukup cepat.
 
 ### 2.1.1 Visi dan Misi Mitra
-- **Visi:** Menjadi gerai minuman teh lokal pilihan utama yang unggul dalam cita rasa autentik, kecepatan pelayanan, dan ketertiban pengelolaan bahan baku berbasis teknologi tepat guna.
+- **Visi:** Menjadi gerai minuman teh lokal yang unggul dalam kualitas cita rasa, kecepatan layanan konter, dan ketertiban pengelolaan stok serta keuangan usaha.
 - **Misi:**
-  1. Menyajikan produk minuman teh dan camilan pendamping dengan bahan baku berkualitas dan takaran resep yang konsisten.
-  2. Memberikan layanan pemesanan, pembayaran, dan penyerahan struk yang cepat serta transparan bagi pelanggan.
-  3. Menyelenggarakan pencatatan penjualan harian dan pengendalian stok bahan baku secara tertib, akurat, dan dapat dipertanggungjawabkan.
+  1. Menyajikan minuman racikan berkualitas dengan komposisi takaran bahan baku yang seragam di setiap gelas.
+  2. Memberikan pelayanan pemesanan dan pembayaran yang cepat, rapi, dan transparan melalui penyediaan bukti transaksi.
+  3. Mewujudkan pengendalian bahan baku dan pembukuan pendapatan harian yang akurat guna menjaga ketersediaan stok operasional.
 
-### 2.1.2 Struktur Organisasi dan Peran Operasional di Gerai
-Berbeda dengan restoran skala besar yang memiliki banyak divisi terpisah, pengelolaan operasional harian di gerai Kedai Teh Raja bersifat ramping dan efisien sebagaimana dirangkum pada **Tabel 2.1**.
+### 2.1.2 Struktur Organisasi dan Unit Kerja Tempat PKL
+Sesuai skala UMKM dan pembagian aktor pada sistem POS [4], mahasiswa ditempatkan pada **Divisi Operasional** di bawah bimbingan Pembimbing Lapangan Ibu **Lavia Rosulia, S.H.** Struktur peran dan unit kerja di lokasi mitra ditunjukkan pada **Tabel 2.1**.
 
-**Tabel 2.1** Struktur Peran dan Tanggung Jawab Operasional pada Mitra Kedai Teh Raja
+**Tabel 2.1** Struktur Organisasi dan Tanggung Jawab Unit Kerja pada Kedai Istana Teh Raja
 
-| No | Jabatan / Peran | Tanggung Jawab Nyata di Lokasi Mitra |
+| No | Jabatan / Unit Kerja | Tanggung Jawab Operasional di Lokasi Mitra |
 | :---: | :--- | :--- |
-| 1 | **Pemilik / Administrator (*Owner*)** | Menetapkan daftar menu dan harga jual, menentukan takaran resep bahan baku (*Bill of Materials*) per porsi, memeriksa laporan laba rugi dan sisa stok bahan baku, serta melakukan pembelian bahan ke suplier. |
-| 2 | **Pengelola Operasional (Pembimbing Lapangan)** | Mengawasi jalannya operasional gerai, memeriksa kecocokan uang kas tiap penutupan *shift*, serta melakukan pemeriksaan fisik stok bahan baku (*stock opname*) secara berkala. |
-| 3 | **Staf Kasir Merangkap Barista (*Single-Operator Booth*)** | Melayani pemesanan pembeli di konter, menerima pembayaran tunai maupun QRIS, langsung meracik minuman sesuai kustomisasi (ukuran `M`/`L`, suhu, kadar gula, dan level es), menyerahkan pesanan ke pelanggan, serta mencatat pengeluaran kas kecil gerai. |
+| 1 | **Pimpinan / Administrator (*Owner*)** | Menetapkan daftar menu dan harga jual, menentukan standar takaran resep (*Bill of Materials*) per *cup*, memantau sisa stok gudang, melakukan belanja ulang bahan baku ke suplier, serta memeriksa laporan keuangan dan laba rugi [4]. |
+| 2 | **Pembimbing Lapangan (Divisi Operasional)** | Mengawasi jalannya operasional gerai harian, membimbing pelaksanaan PKL mahasiswa (`Ibu Lavia Rosulia, S.H.`), memeriksa rekonsiliasi uang kas pada tutup *shift*, serta memverifikasi audit fisik stok bahan baku (*stock opname*). |
+| 3 | **Staf Kasir Merangkap Barista (Unit Operasional Konter)** | Melayani pemesanan pelanggan di konter, menerima pembayaran tunai/QRIS, langsung meracik minuman sesuai kustomisasi varian (`M`/`L`, suhu, kadar gula, level es), menyerahkan pesanan, serta mencatat pengeluaran kas kecil gerai. |
 
-## 2.2 Proses Bisnis Berjalan (*As-Is Process*) dan Identifikasi Masalah
-Hasil pengamatan langsung terhadap alur kerja staf kasir yang merangkap *barista* di Kedai Teh Raja sebelum adanya sistem menunjukkan empat permasalahan utama:
-1. **Hambatan Antrean Akibat Peran Ganda (Kasir = Barista):**
-   Ketika pembeli datang memesan beberapa varian minuman dengan kustomisasi berbeda, staf harus mencatat pesanan di kertas/kalkulator, menerima pembayaran, lalu berpindah ke meja peracikan untuk membuat minuman. Apabila saat sedang meracik datang pembeli berikutnya, pembeli baru harus menunggu hingga proses peracikan selesai karena pencatatan dan peracikan ditangani oleh orang yang sama.
-2. **Ketidakmampuan Mencatat Pemakaian Bahan Baku Secara Manual:**
-   Setiap gelas minuman membutuhkan kombinasi beberapa bahan baku sekaligus (contoh: *Royale Milk Tea* membutuhkan konsentrat teh melati, susu, gula cair, es batu, dan kemasan *cup*). Karena staf bekerja sendiri melayani transaksi sekaligus meracik minuman, staf tidak mungkin menulis buku mutasi pemakaian teh (ml) atau gula (ml) setiap kali satu gelas terjual.
-3. **Keterlambatan Deteksi Stok Bahan Menipis & Selisih Opname:**
-   Karena tidak ada pemotongan stok bahan baku secara otomatis dari transaksi penjualan, pemilik baru mengetahui suatu bahan baku habis ketika staf di gerai melapor secara mendadak. Selain itu, pemilik kesulitan menghitung berapa pemakaian bahan baku teoritis yang seharusnya habis dari total *cup* yang terjual.
-4. **Ketergantungan pada Koneksi Internet dan Pencatatan Kas Kecil yang Tercampur:**
-   Penggunaan uang tunai dari laci kasir untuk membeli kebutuhan mendadak (seperti es batu tambahan atau plastik kemasan) sering hanya diingat secara lisan atau ditulis di kertas lepas, sehingga memicu selisih saat perhitungan uang kas di akhir *shift*.
+*Sumber: Hasil observasi dan wawancara Pembimbing Lapangan Kedai Istana Teh Raja (2026).*
 
-## 2.3 Konsep dan Teknologi Pendukung
+## 2.2 Proses Bisnis atau Kondisi Sistem Berjalan
+Sebelum aplikasi POS dan BOM dibangun, aktivitas harian di Kedai Teh Raja berjalan manual sepenuhnya memakai nota kertas, kalkulator saku, dan buku catatan biasa. Alurnya selalu berulang sama: pengunjung menyebut pilihan minuman, petugas konter menghitung harga dan menerima bayar, lalu petugas yang sama pindah ke meja bar untuk menyeduh minuman sesuai pesanan. Menjelang malam, pengelola memeriksa laci uang dan menaksir sisa bahan baku secara kira-kira di ruang penyimpanan.
 
-### 2.3.1 Sistem *Point of Sale* (POS) Terpadu untuk Operasional Gerai Ramping
-Sistem *Point of Sale* (POS) merupakan perangkat lunak terminal kasir yang memfasilitasi perhitungan transaksi penjualan, pencatatan metode pembayaran, pencetakan bukti pembayaran, serta perekaman data penjualan secara terstruktur [1], [3]. Pada gerai kuliner UMKM di mana kasir merangkap sebagai *barista*, desain antarmuka POS harus menggabungkan fungsi **katalog transaksi kasir** dan fungsi **manajemen antrean racikan** di dalam satu layar yang sama (`/pos`). Dengan demikian, staf tidak perlu berpindah perangkat untuk melihat daftar pesanan yang masuk dari pelanggan maupun mengubah status pesanan yang sudah selesai diracik.
+Setelah mengamati meja konter selama minggu orientasi dan mewawancarai Pembimbing Lapangan [4], [5], cara kerja manual tersebut memicu tiga masalah nyata. Masalah pertama muncul karena kasir juga merangkap sebagai peracik. Saat pembeli berdatangan bersamaan, satu petugas harus mengingat ukuran gelas (`M`/`L`), kondisi panas atau es, takaran gula, hingga porsi es batu sambil menata urutan antrean—pekerjaan yang mudah melambat dan rawan salah racik. Temuan lapangan ini sejalan dengan catatan Arman dan Maberur [5] maupun Prayudha dkk. [2] bahwa arsip nota tulis tangan kerap menghambat pelayanan dan menyulitkan pengecekan transaksi.
 
-### 2.3.2 Manajemen Inventori Berbasis *Bill of Materials* (BOM) Dinamis
-*Bill of Materials* (BOM) adalah daftar terstruktur yang mendefinisikan komponen bahan baku beserta kuantitas takaran yang diperlukan untuk memproduksi satu unit produk akhir [5]. Penerapan konsep BOM pada sistem POS minuman memungkinkan pengendalian persediaan tingkat bahan baku (*ingredient-level inventory control*). Setiap produk minuman $i$ memiliki himpunan resep yang menghubungkannya dengan bahan baku $k$ sebesar takaran dasar $R_{i,k}$ (dalam satuan `ml`, `gram`, atau `pcs`), yang dikalikan secara dinamis terhadap faktor varian $f_{i,k}(v)$ (`calculateRecipeIngredientQty`):
-- **Faktor Ukuran (*Size*):** Bahan cair maupun bubuk perasa pada varian *Large* (`L`) dikalikan $1{,}5\times$, sedangkan bahan kemasan sekali pakai (seperti *Cup Plastik*, *Sedotan*, *Tutup/Lid*, dan *Kresek*) tetap bernilai $1\times$ per *item*.
-- **Faktor Gula & Es Batu:** Bahan pemanis (*Gula Cair* / *gula pasir*) menyesuaikan proporsi persentase pilihan pembeli ($0\%$ s.d. $100\%$), sementara *Es Batu* bernilai $0$ untuk varian panas/*no-ice*, $0{,}5\times$ untuk *less ice*, $1\times$ untuk *normal ice*, dan $1{,}5\times$ untuk *extra ice*.
-- **Alokasi Kemasan Kresek Bertingkat:** Untuk setiap pesanan yang memuat kemasan *cup* minuman ($C_{\text{total}}$), sistem otomatis mengurangi stok kantong plastik pengantaran (`calculateKresekForCupCount`: 1 *cup* $\rightarrow$ *Plastik Kresek 1 Cup*; 2–4 *cup* $\rightarrow$ *Plastik Kresek 21*; 5–7 *cup* $\rightarrow$ *Plastik Kresek 28*, atau kombinasinya), sekaligus mengecualikan produk camilan non-*cup*.
+Masalah kedua berkaitan dengan bahan baku. Satu gelas minuman mencampurkan beberapa bahan seperti daun teh, bubuk *matcha*, gula cair, susu, sirup, es batu, *cup* plastik, sedotan, dan kresek pembungkus. Petugas yang sendirian jelas tidak sempat menulis pengurangan gram atau mililiter bahan setiap kali selesai menyeduh pesanan. Akibatnya catatan gudang sering tidak cocok dengan jumlah barang fisik, dan bahan pokok bisa habis mendadak ketika toko masih buka [1]. Masalah ketiga timbul saat toko tutup malam hari, karena modal awal, catatan kas kecil (*petty cash*), dan hitung omzet kotor masih dijumlahkan manual di buku tulis yang rentan salah hitung dan menyita waktu [2], [4].
 
-Ketika terjadi transaksi penjualan sejumlah $Q_i$ porsi, sistem secara otomatis memperbarui stok bahan baku menurut persamaan:
+## 2.3 Konsep, Standar, dan Teknologi Pendukung
 
-$$\text{Stok Akhir Bahan } k = \text{Stok Awal Bahan } k - \sum_{i=1}^{n} \left( Q_i \times R_{i,k} \times f_{i,k}(v) \right)$$
+### 2.3.1 Sistem *Point of Sale* (POS)
+Dalam penjelasan Widiyanti dan Tisnawati [4], aplikasi *Point of Sale* (POS) bekerja sebagai pengelola transaksi langsung di meja kasir—mulai dari mencatat pesanan, menghitung belanjaan, memotong data barang, mencetak struk, sampai menyiapkan laporan pemasukan agar pekerjaan toko berjalan lebih rapi. Arman dan Maberur [5] juga menyebut bahwa penggunaan sistem POS menggantikan buku catatan manual sehingga hitungan harga dan kuantitas barang terbebas dari salah ketik dan laporan penjualan langsung terbaca oleh pemilik toko [2], [5].
 
-Sebaliknya, apabila suatu pesanan dibatalkan (*cancelled*), sistem menjalankan fungsi restorasi stok (`restoreIngredientsForOrder`) secara utuh termasuk mengembalikan alokasi kemasan kresek sehingga saldo bahan baku di dalam basis data selalu mencerminkan keadaan fisik yang sebenarnya [5].
+Khusus pada Kedai Teh Raja yang hanya dijaga satu operator di meja depan, layar kasir sengaja tidak dipisah dari layar dapur peracik. Pembayaran, catatan variasi rasa, dan antrean minuman dirangkai ke dalam **satu halaman terpadu (`/pos`)**.
 
-### 2.3.3 *Progressive Web App* (PWA) dan Arsitektur *Offline-First*
-*Progressive Web App* (PWA) adalah teknologi aplikasi web modern yang memanfaatkan *Service Worker* (`sw.js`) dan berkas manifes (`manifest.json`) agar aplikasi web dapat diinstal pada layar utama perangkat tablet atau ponsel Android maupun komputer Windows layaknya aplikasi *native* [2]. Agar operasional kasir tidak terhenti saat jaringan internet mengalami gangguan, sistem menerapkan arsitektur *Offline-First* dengan memadukan pustaka manajemen *state* **Zustand** dan penyimpanan lokal asinkron **IndexedDB** (`idb-keyval`) [4]. Setiap transaksi yang diinput kasir disimpan seketika ke dalam IndexedDB di perangkat lokal, kemudian disinkronkan secara otomatis ke **Firebase Realtime Database** ketika perangkat terhubung ke internet.
+### 2.3.2 Manajemen Inventori Bahan Baku Berbasis *Bill of Materials* (BOM)
+Pada usaha kuliner, memotong angka stok produk jadi tidak menggambarkan pemakaian bahan baku sesungguhnya di meja racik [1]. Himawan dan Kusumadewi [1] menerangkan bahwa struktur **Bill of Materials (BOM)** menautkan tiap item menu dengan daftar bahan mentah penyusunnya dalam bentuk resep terukur. Begitu pembeli membayar di kasir, saldo setiap bahan baku pada resep langsung berkurang otomatis sesuai takaran gelasnya [1].
 
-### 2.3.4 Integrasi Pencetakan Struk *Web Bluetooth API* (ESC/POS)
-Untuk mencetak struk fisik secara cepat tanpa kabel dari tablet atau ponsel kasir, digunakan spesifikasi **Web Bluetooth API** yang memungkinkan peramban berkomunikasi langsung dengan perangkat *Bluetooth Low Energy* (BLE) seperti printer termal kasir 58mm/80mm [8]. Data teks rincian pesanan, total bayar, dan kembalian dikonversi menjadi rangkaian *byte* perintah standar **ESC/POS** (*Epson Standard Code for Printers*) sehingga printer dapat mencetak struk seketika dalam satu ketukan tombol.
+Kajian [1] juga menerapkan hitung *Limiting Factor Analysis* untuk mencari batas gelas maksimal yang masih sanggup diracik dari sisa bahan paling sedikit, seperti ditunjukkan pada Persamaan `(2.1)`:
+
+$$Q_{\max} = \left\lfloor \min_{i=1}^{n} \left( \frac{S_i}{R_i} \right) \right\rfloor$$ (2.1)
+
+dengan $Q_{\max}$ adalah kuantitas maksimum produk yang siap diracik, $n$ adalah jumlah bahan baku pada resep, $S_i$ adalah sisa stok bahan baku ke-$i$, dan $R_i$ adalah takaran kebutuhan bahan baku ke-$i$ per satu *cup* [1]. Apabila salah satu $S_i < R_i$ sehingga $Q_{\max} = 0$, sistem otomatis menandai menu bersangkutan berstatus **BAHAN HABIS** agar kasir tidak menerima pesanan yang bahannya kosong.
+
+Di Kedai Teh Raja, nilai kebutuhan $R_i$ diatur lebih luwes lewat fungsi `calculateRecipeIngredientQty`:
+- **Faktor Ukuran Cup:** Bahan cair dan bubuk untuk ukuran *Large* (`L`) otomatis dikali $1{,}5\times$, sedangkan barang kemasan habis pakai (*Cup Plastik*, *Sedotan*, *Tutup/Lid*, dan *Plastik Kresek*) tetap dihitung $1\times$.
+- **Faktor Takaran Gula & Es Batu:** Pemakaian *Gula Cair* mengikuti pilihan kadar kemanisan pembeli ($0\%$, $25\%$, $50\%$, $75\%$, atau $100\%$), sementara *Es Batu* menyesuaikan suhu dan takaran es (`0` untuk *Panas*/*No-Ice*, $0{,}5\times$ *Less Ice*, $1\times$ *Normal*, serta $1{,}5\times$ *Extra Ice*).
+- **Alokasi Kemasan Plastik Kresek Otomatis:** Total *cup* minuman dalam satu keranjang dipakai menghitung jenis kantong kresek lewat `calculateKresekForCupCount` ($1$ *cup* $\rightarrow$ Kresek 1 Cup; $2$–$4$ *cup* $\rightarrow$ Kresek 21; $5$–$7$ *cup* $\rightarrow$ Kresek 28), sedangkan produk *snack* non-*cup* tidak ikut dihitung.
+
+### 2.3.3 Arsitektur *Progressive Web App* (PWA) dan Pendekatan *Offline-First*
+Prayudha dkk. [2] bersama Adelin dkk. [3] menjelaskan bahwa **Progressive Web App (PWA)** membawa kemampuan aplikasi *native* ke dalam peramban web standar sehingga satu kode dapat dipakai di komputer maupun ponsel tanpa lewat toko aplikasi [2], [3]. Dua penyusun pokoknya yaitu [3]:
+1. **Web App Manifest (`manifest.json`):** Berkas JSON berisi identitas toko, ikon peluncur (`icon-192.png`, `icon-512.png`), alamat awal (`start_url`), serta mode tampilan (`display: standalone`) agar ikon aplikasi bisa dipasang langsung di layar depan perangkat kasir [2], [3].
+2. **Service Worker (`sw.js`):** Skrip latar belakang peramban yang mencegat permintaan jaringan dan menyimpan berkas halaman serta gambar ke **Cache API**, sehingga layar kasir tetap terbuka ketika internet mati [3].
+
+Agar perpindahan Kedai Teh Raja dari catatan kertas tetap aman saat sinyal melemah, PWA digabungkan dengan strategi *Offline-First* memakai **Zustand** dan basis data lokal **IndexedDB** (`idb-keyval`) serta sinkronisasi **Firebase Realtime Database** [7]. Pembelian yang masuk dan pemotongan resep BOM tetap tersimpan di perangkat seketika meski sedang luring, lalu diunggah otomatis begitu sinyal kembali tersambung.
+
+### 2.3.4 Kerangka Pengembangan Perangkat Lunak dan Pengujian
+Aplikasi dikodekan dengan **Next.js 16 (App Router)**, **TypeScript**, dan **Tailwind CSS** agar tampilannya pas di layar tablet maupun ponsel [6], lalu disambungkan ke **Web Bluetooth API** memakai perintah *byte* **ESC/POS** untuk mencetak struk pada printer termal 58mm/80mm [8]. Pengerjaan dilakukan berulang mengikuti metode **Agile / Iterative SDLC** sebagaimana dipakai dalam kasus BOM kuliner [1], didahului diagram UML (*Use Case Diagram*, *Activity Diagram*, *Flowchart*) [2], [4], serta diuji langsung dari sisi masukan dan keluaran antarmuka dengan **Black-Box Testing** [1], [2], [4].
 
 ## 2.4 Kerangka Pemecahan Masalah
-Kerangka pemecahan masalah dalam project PKL ini dirangkum pada **Tabel 2.2**, yang memetakan setiap persoalan nyata pada operasional Kedai Teh Raja (*As-Is*) ke dalam rancangan solusi sistem (*To-Be*).
+Keterkaitan antara tiga persoalan mitra pada kondisi manual (*As-Is*), rancangan solusi teknologi pada sistem (*To-Be*), dan indikator keberhasilannya dirangkum pada **Tabel 2.2**.
 
-**Tabel 2.2** Matriks Kerangka Pemecahan Masalah Operasional Kedai Teh Raja
+**Tabel 2.2** Matriks Kerangka Pemecahan Masalah PKL Kedai Istana Teh Raja
 
-| No | Kondisi Masalah di Lokasi Mitra (*As-Is*) | Solusi Sistem yang Dikembangkan (*To-Be*) | Modul Sistem | Indikator Keberhasilan Terukur |
+| No | Persoalan Nyata Mitra (*As-Is Manual*) | Rancangan Solusi (*To-Be*) | Modul & Teknologi | Indikator Keberhasilan |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | Kasir merangkap *barista* kewalahan melayani antrean pesanan sekaligus meracik minuman. | Katalog *Self-Order* pelanggan (`/menu`) dengan *promo bundling* otomatis yang terhubung langsung ke laci **Antrean & Racikan** di dalam satu layar Kasir POS (`/pos`) serta penomoran harian `Customer 1, 2, 3...`. | `/menu`, `/pos`, `OrderStatusOverlay` | Pelanggan dapat memesan dari meja dan kasir/barista dapat memproses pembayaran, panduan kresek kemasan, serta status racikan dari 1 layar POS. |
-| 2 | Pemakaian bahan baku (teh, gula, susu, es, *cup*, sedotan, kresek) tidak tercatat saat penjualan berlangsung. | Pemotongan bahan baku dinamis otomatis berbasis resep **Bill of Materials (BOM)** dan alokasi plastik kresek per total *cup*, dilengkapi *Stock Opname* dan *Restock PO*. | `/admin` (Tab Menu BOM & Bahan Baku), `lib/store.ts` | Setiap penjualan minuman otomatis mengurangi saldo ml/gram/pcs bahan penyusun dan plastik kresek sesuai takaran resep & variannya secara presisi. |
-| 3 | Pengeluaran uang laci dan belanja bahan baku sering tercampur serta memicu selisih kas akhir *shift*. | Fitur **Buka/Tutup Multi-Shift Kasir**, pencatatan **Kas Keluar (Petty Cash)**, serta **Rekening Toko Real-Time (Putaran Modal Restok)** terintegrasi laporan Laba Rugi. | `/pos`, `ShiftSummaryModal`, `/admin` (`keuangan`) | Sistem menghitung *Expected Cash* per sesi *shift*, memvalidasi kecukupan saldo Rekening Toko saat restok/beban, dan menyusun Laba Rugi P&L akurat. |
-| 4 | Pencatatan transaksi kasir terancam berhenti saat koneksi internet kedai terputus atau terganggu sinkronisasi *cloud*. | Arsitektur **Offline-First PWA** berbasis IndexedDB dengan antrean sinkronisasi penuh ke Firebase RTDB, rekonsiliasi sesi otomatis, dan *Error Boundary*. | `lib/store.ts`, `FirebaseSync.tsx`, `app/error.tsx` | Kasir tetap dapat bertransaksi dan mencetak struk saat *offline*; pesanan dengan ID acak tersinkron penuh tanpa terpotong saat kembali *online*. |
-| 5 | Pembeli tidak boleh melihat atau masuk ke halaman internal Kasir POS dan Admin, serta kedai perlu kontrol jam buka. | Isolasi antarmuka pembeli, **Autentikasi Rahasia 5x Tap Logo (`SecretStaffModal`)**, proteksi rute URL, serta **Kunci Buka/Tutup Kedai Online** *real-time*. | `SecretStaffModal.tsx`, `Navbar.tsx`, `useStoreConfigStore` | Pembeli hanya dapat mengakses menu (saat buka) & pelacakan struk; halaman POS dan Admin terkunci di balik 5x ketukan logo. |
+| 1 | **Peran Ganda Kasir = Barista:** Sulit dan lambat mencatat pesanan, kustomisasi varian (`M`/`L`, gula, es), dan antrean saat jam ramai. | **Terminal Kasir POS 1 Layar (`/pos`)** dengan pilihan varian cepat, penomoran otomatis `Customer N`, *Hold Order*, laci **Antrean Racikan**, pembayaran Tunai/QRIS, dan cetak struk Bluetooth. | `app/pos/page.tsx`, `VariantModal.tsx`, `ReceiptModal.tsx`, `lib/printer.ts` | Transaksi & kustomisasi varian tercatat cepat, kasir-barista mengelola antrean racikan tanpa pindah layar, dan struk termal tercetak otomatis. |
+| 2 | **Bahan Baku Mentah Tidak Tercatat:** Pemakaian teh, gula, susu, *cup*, sedotan, kresek tidak sempat ditulis per gelas sehingga stok selisih dan habis mendadak. | **Manajemen Inventori Berbasis BOM (`/admin`)** dengan editor resep per *cup*, pemotongan bahan baku & kresek otomatis saat transaksi, validasi *limiting factor*, *Stock Opname*, & *Restock PO*. | `app/admin/page.tsx`, `useInventoryStore` (`lib/store.ts`) | Setiap transaksi memotong stok `ml`/`gram`/`pcs` secara presisi sesuai resep; stok habis otomatis terdeteksi (*BAHAN HABIS*); *Stock Opname* & PO terdokumentasi. |
+| 3 | **Rekap Keuangan Harian Manual:** Uang modal laci, kas kecil, dan perhitungan laba kotor rawan salah hitung saat tutup toko. | **Manajemen Multi-Shift Kasir, Kas Keluar (*Petty Cash*), Rekening Toko, & Laporan Laba Rugi Otomatis** (ekspor PDF & Excel `.xlsx`). | `ShiftSummaryModal.tsx`, `useSalesStore`, `useExpenseStore`, `useStoreAccountStore` | Rekonsiliasi *Expected Cash* vs kas fisik per *shift* terhitung otomatis; laporan laba rugi harian tersusun tanpa hitung manual. |
+| 4 | *Mitigasi Gangguan Jaringan saat Digitalisasi dari Kertas ke Web* | **Arsitektur PWA** ***Offline-First*** menggunakan *Service Worker*, IndexedDB (`idb-keyval`), dan *auto-sync* Firebase RTDB. | `public/sw.js`, `manifest.json`, `FirebaseSync.tsx` | Aplikasi dapat diinstal di HP/tablet, transaksi dan pemotongan BOM tetap jalan saat internet mati, dan data tersinkron otomatis saat *online*. |
+
+*Sumber: Analisis kesesuaian solusi terhadap Formulir F-02 dan Formulir F-05 (2026).*
 
 ---
 
 # BAB III
 # PERENCANAAN DAN PELAKSANAAN PROJECT
 
-## 3.1 Jalur, Lokasi, dan Distribusi Jam Kerja PKL
-Kegiatan Praktik Kerja Lapangan ini dilaksanakan melalui **Jalur A (Reguler Berbasis Project)** sesuai Buku Pedoman PKL Fakultas Ilmu Komputer UNU Cirebon Tahun Akademik 2026/2027. Rincian lokasi pelaksanaan serta pemenuhan beban jam minimum 3 SKS (135 jam) berdasarkan Permendiktisaintek Nomor 39 Tahun 2025 Pasal 15 ayat (6) disajikan pada **Tabel 3.1**.
+## 3.1 Jalur, Lokasi, dan Periode PKL
+Kegiatan Praktik Kerja Lapangan dilaksanakan melalui **Jalur A (Reguler Berbasis Project)** di Program Studi Teknik Informatika (`MTI36`), Fakultas Ilmu Komputer Universitas Nahdlatul Ulama Cirebon Tahun Akademik 2026/2027. Penempatan mahasiswa bertempat pada Divisi Operasional **Kedai Istana Teh Raja** (`2XVC+5Q3, Siandong, Kec. Larangan, Kab. Brebes, Jawa Tengah 52262`) dengan bimbingan Pembimbing Lapangan **Ibu Lavia Rosulia, S.H.** (`085328782341`).
 
-**Tabel 3.1** Identitas Pelaksanaan dan Realisasi Beban Jam Kerja PKL
+Sesuai ketentuan Kalender Akademik pada Pedoman PKL Edisi Revisi I, kegiatan operasional langsung di lokasi mitra dilaksanakan pada **9 November hingga 30 Desember 2026** dengan penyesuaian jadwal Ujian Tengah Semester (UTS) UNU Cirebon pada **23 November – 5 Desember 2026** serta libur Hari Natal (**25 Desember 2026**), sedangkan tanggal **31 Desember 2026** ditetapkan sebagai batas administratif penyerahan Formulir F-08 dan F-09. Rincian pemenuhan beban kerja minimal 3 SKS (135 jam) disajikan pada **Tabel 3.1**.
 
-| Komponen Kegiatan | Ketentuan Minimum Juknis | Realisasi Pelaksanaan Mahasiswa | Bukti Dokumen |
+**Tabel 3.1** Identitas Pelaksanaan, Periode, dan Realisasi Distribusi Jam Kerja PKL
+
+| Komponen Kegiatan | Ketentuan Pedoman Revisi I FIKOM | Realisasi Pelaksanaan Mahasiswa | Dokumen Bukti |
 | :--- | :--- | :--- | :--- |
-| **Lokasi Mitra PKL** | UMKM / Badan Usaha yang relevan dengan bidang TI/SI | **Kedai Teh Raja** | Formulir F-04 & F-05 |
-| **Periode Pelaksanaan** | 9 November – 31 Desember 2026 | 9 November – 30 Desember 2026 (Serah terima F-08/F-09 pada 31 Desember 2026) | Formulir F-09 |
-| **1. Kegiatan di Lokasi Mitra** | Minimum **105 jam** | **112 jam** (Observasi, analisis resep BOM, pengodean, dan uji coba operasional selama 38 hari kerja) | Logbook Harian (**F-06**) |
-| **2. Pembimbingan Dosen (DPP)** | Minimum **10 jam** (paling sedikit 6 kali bimbingan) | **12 jam** (6 sesi bimbingan: F-05, analisis & rancangan, draf Bab I–III, implementasi POS/BOM, pengujian, dan laporan final) | Kartu Bimbingan (**F-07**) |
-| **3. Penyusunan Laporan & Luaran** | Minimum **20 jam** | **24 jam** (Penyusunan laporan Bab I–V, dokumentasi kode, dan pembuatan slide presentasi sidang) | Laporan Akhir & Repositori |
-| **Total Akumulasi Jam** | **Minimum 135 Jam** | **148 Jam (Melampaui batas minimum)** | Rekapitulasi F-06 & F-07 |
+| **Lokasi Mitra & Unit** | UMKM / Instansi relevan bidang TI | **Kedai Istana Teh Raja** (Divisi Operasional) | Formulir F-02, F-03, F-04 |
+| **Periode & Pola Kehadiran** | Kegiatan mitra 9 Nov – 30 Des 2026; batas F-08/F-09 pada 31 Des 2026 | 9 Nov – 30 Des 2026 · Paruh Waktu (**6 Hari/Minggu: Senin–Sabtu**; penyesuaian jam saat UTS 23 Nov–5 Des 2026) | Formulir F-05 & F-06 |
+| **1. Kehadiran & Aktivitas di Lokasi Mitra** | Bagian utama beban 3 SKS (min. **105 jam** di mitra) | **147 jam** (**44 Hari Kerja Efektif** di gerai mitra: observasi, analisis resep BOM, implementasi, pengujian langsung, pelatihan staf, & serah terima) | Logbook Harian (**F-06**) |
+| **2. Pembimbingan Dosen (DPP)** | Minimal 6 kali bimbingan (**10 jam**) | **12 jam** (6 sesi bimbingan: persetujuan F-05, rancangan UML/BOM, draf Bab I–III, progres POS/BOM, uji *Black-Box*, & finalisasi) | Kartu Bimbingan (**F-07**) |
+| **3. Penyusunan Laporan & Dokumentasi** | Penyusunan laporan & luaran (**20 jam**) | **24 jam** (Penulisan laporan Bab I–V sesuai gaya IEEE, *User Manual*, video demo 3–5 menit, & bahan seminar) | Laporan PKL & Repositori |
+| **Total Akumulasi Beban PKL** | **Minimum 135 Jam** *(Pedoman Bab II)* | **147 Jam di Mitra + 36 Jam Bimbingan & Laporan = 183 Jam** *(Melampaui syarat minimal)* | Rekapitulasi F-06 & F-07 |
 
-## 3.2 Analisis Kebutuhan Sistem
+*Sumber: Data administrasi PKL mahasiswa FIKOM UNU Cirebon TA 2026/2027 (2026).*
+
+## 3.2 Analisis Kebutuhan
+Berdasarkan hasil wawancara dengan Pembimbing Lapangan serta observasi langsung di meja kasir dan area racik Kedai Teh Raja [4], dirumuskan kebutuhan fungsional berdasarkan pembagian aktor pada sistem POS [4] serta kebutuhan non-fungsional sebagai berikut.
 
 ### 3.2.1 Kebutuhan Fungsional Berdasarkan Aktor Pengguna
-Sesuai kondisi operasional Kedai Teh Raja, sistem membagi hak akses pengguna ke dalam tiga peran:
-1. **Aktor Pelanggan / Pembeli (Akses Publik Terbatas pada `/` dan `/menu`):**
-   - Melihat katalog menu minuman dan camilan yang menampilkan status ketersediaan secara *real-time* (otomatis bertuliskan **"BAHAN HABIS"** apabila salah satu bahan baku resep BOM di gudang tidak mencukupi).
-   - Memilih kustomisasi varian minuman (Ukuran *Medium (`M`)* / *Large (`L`)*, Suhu `Es`/`Panas`, Kadar Gula `0%`–`100%`, dan Level Es Batu `Tanpa Es`–`Banyak`) serta memasukkannya ke keranjang pesanan (*Tray*).
-   - Memilih metode pembayaran (QRIS atau Tunai di Kasir) dan memantau status peracikan minuman secara langsung melalui *Live Order Tracker* (`OrderStatusOverlay`).
-   - Mencari pesanan berdasarkan ID Pesanan, Nama, atau Nomor WhatsApp serta melihat/mengunduh **Struk Digital** melalui fitur **Lacak Pesanan & Struk** (`CustomerOrderTrackerModal`).
-   - *Isolasi Keamanan & Proteksi Jam Tutup/Libur:* Pelanggan sama sekali tidak melihat tombol menuju halaman Kasir POS, Admin, maupun berkas presentasi. Selain itu, ketika kedai sedang libur atau ditutup oleh Administrator, akses katalog menu (`/menu`) otomatis terkunci dan menampilkan informasi resmi jadwal libur/operasional kedai.
-2. **Aktor Kasir Merangkap Barista (Akses via 5x Tap Logo $\rightarrow$ `/pos`):**
-   - Membuka akses login staf dengan mengetuk logo **TEH RAJA** sebanyak 5 kali berturut-turut, lalu masuk menggunakan akun kasir.
-   - Membuka *shift* kasir dengan menginput modal uang kembalian awal (*starting cash*) dan menutup *shift* dengan menginput uang tunai fisik di laci (*actual cash*).
-   - Menginput pesanan langsung di konter kasir (dengan penomoran otomatis harian `Customer 1, 2, 3...` bila nama dikosongkan, kalkulasi promo paket otomatis *Imperial Jasmine Size M*, serta panduan ukuran plastik kresek), memilih metode pembayaran (Tunai dengan hitung kembalian otomatis, QRIS, atau Transfer), serta mencetak struk termal Bluetooth 80mm/dialog cetak 58mm atau mengirim struk via WhatsApp.
-   - Mengelola pesanan yang masuk dari ponsel pelanggan sekaligus memperbarui status peracikan (*Terima & Racik* $\rightarrow$ *Tandai Selesai*) langsung dari laci **Antrean & Struk** di halaman `/pos` tanpa perlu berpindah ke layar lain.
-   - Menunda pesanan sementara (*Hold Order*) dan mencatat pengambilan uang laci untuk belanja mendadak pada fitur **Kas Keluar (Petty Cash)**.
-3. **Aktor Administrator / Pemilik Kedai (Akses via 5x Tap Logo $\rightarrow$ `/admin`):**
-   - Mengelola data master produk beserta pengaturan komposisi resep **Bill of Materials (BOM)** per gelas (jenis bahan baku dan kuantitas ml/gram/pcs yang dibutuhkan).
-   - Memantau stok bahan baku gudang & kemasan kresek secara *real-time* (dengan pencarian & urut abjad *A–Z*), menerima peringatan bahan baku menipis (*low-stock alert*), mencatat pembelian bahan baku baru (*Restock PO* & kirim pesan PO ke WhatsApp suplier), serta melakukan penyesuaian stok fisik (*Stock Opname*).
-   - Mengelola **Rekening Toko Real-Time & Putaran Modal Restok (`useStoreAccountStore`)** untuk memantau saldo modal kerja yang tersedia dari pemasukan penjualan/setoran modal serta memvalidasi kecukupan saldo sebelum mencatat belanja *Restock PO* atau pengeluaran operasional dari rekening toko.
-   - Mengatur **Kunci Buka/Tutup Kedai & Pemesanan Online Pelanggan (*Lock/Unlock Online Store*)** secara *real-time* kapan saja (misalnya saat hari libur operasional, tanggal merah, atau di luar jam buka) beserta pesan pengumuman kustom sehingga pelanggan tidak dapat mengakses katalog menu saat kedai sedang tutup.
-   - Memantau ringkasan omzet penjualan di *Dashboard* (dilengkapi filter per hari dan multi-*shift*), mengelola daftar transaksi di tab *Pesanan POS*, mengelola akun staf di tab *Karyawan*, serta melihat laporan keuangan di tab *Laba Rugi & Kas* (Pendapatan Kotor, estimasi HPP Bahan Baku, Kas Keluar, Mutasi Rekening Toko, dan Laba Bersih) beserta ekspor laporan ke **PDF, Excel (`.xlsx`), CSV, dan Backup/Restore JSON**.
+Sesuai karakteristik operasional Kedai Teh Raja, hak akses utama difokuskan pada dua peran internal pengelola gerai dan didukung satu akses publik terbatas:
+1. **Aktor Kasir Merangkap Barista (`/pos`):**
+   - Melakukan buka *shift* kasir dengan memasukkan saldo uang modal awal laci (*Starting Cash*), serta menutup *shift* dengan memasukkan uang fisik aktual di akhir sesi untuk menghitung rekonsiliasi selisih kas (*Expected Cash* vs *Actual Cash*).
+   - Memilih menu minuman/makanan, mengatur kustomisasi varian pada `VariantModal` (ukuran `M`/`L`, suhu `Es`/`Panas`, level gula `0%`–`100%`, level es `No/Less/Normal/Extra Ice`), menerapkan promo paket otomatis (*Imperial Jasmine 3M = Rp10.000*), dan memberi label pelanggan otomatis (`Customer 1, 2, 3...`).
+   - Memproses pembayaran Tunai (dengan tombol cepat uang pas/pecahan dan hitung kembalian otomatis), QRIS dinamis, atau Transfer Bank, serta menunda pesanan sementara (*Hold/Resume Order*).
+   - Memantau antrean pesanan dan mengubah status peracikan (`Masuk` $\rightarrow$ `Sedang Diracik` $\rightarrow$ `Selesai`) langsung dari Laci Antrean dalam layar `/pos`, disertai panduan ukuran kantong kresek kemasan.
+   - Mencatat pengeluaran uang kas laci untuk belanja mendadak (*Petty Cash*) dan mencetak struk transaksi via *thermal printer* Bluetooth ESC/POS (`lib/printer.ts`) maupun dialog cetak peramban [8].
+2. **Aktor Administrator / Pemilik Kedai (`/admin`):**
+   - Mengelola data master produk menu, harga ukuran `M` dan `L`, ketersediaan menu, serta menyusun daftar komposisi resep **Bill of Materials (BOM)** per *cup* (bahan baku beserta kuantitas `ml`/`gram`/`pcs`).
+   - Memantau saldo stok 12 bahan baku & kemasan bawaan beserta bahan tambahan kustom secara *real-time*, menerima indikator peringatan stok menipis (*Low-Stock Alert*), mencatat penambahan stok melalui **Restock / Purchase Order (PO)** ke suplier, dan melakukan pencocokan stok fisik gudang melalui **Audit Stock Opname**.
+   - Memantau *Dashboard* KPI omzet harian dan grafik produk terlaris (dengan filter tanggal & multi-*shift*), mengelola riwayat transaksi POS (termasuk pembatalan/void pesanan yang otomatis mengembalikan stok bahan baku BOM), mengelola akun karyawan, serta memantau **Rekening Toko (*Putaran Modal Restok*)** dan **Laporan Laba Rugi & Kas** dengan ekspor ke PDF, Excel (`.xlsx`), dan CSV.
+3. **Aktor Pendukung — Pelanggan Terbatas (`/menu` & Proteksi Akses Staf):**
+   - Sebagai fitur pelengkap, pengunjung gerai dapat melihat daftar menu yang otomatis menampilkan label **"BAHAN HABIS"** apabila bahan penyusun BOM tidak mencukupi. Seluruh halaman internal (`/pos` dan `/admin`) terlindungi autentikasi staf melalui pemicu rahasia ketukan 5x pada logo (`SecretStaffModal`) dan *route guard* sehingga tidak dapat dibuka oleh pengunjung tanpa hak akses.
 
 ### 3.2.2 Kebutuhan Non-Fungsional
-1. **Keandalan Luring (*Offline-First Reliability*):** Seluruh proses transaksi di `/pos` dan pemotongan stok BOM tetap berjalan lancar tanpa koneksi internet berkat penyimpanan lokal IndexedDB serta antrean tunda (*offline queue*), dan disinkronkan secara penuh tanpa pemotongan ID `nanoid` saat kembali daring.
-2. **Proteksi Akses dan Rute (*Route Guard*):** Akses manual melalui URL browser ke `/pos` atau `/admin` oleh pengguna yang belum login melalui mekanisme *5x Tap Logo* akan langsung dialihkan (*redirect*) ke `/menu`.
-3. **Kemudahan Penggunaan (*Single-Screen Ergonomics*):** Antarmuka `/pos` dirancang *responsive* anti-*overflow* agar kasir yang merangkap *barista* dapat menyelesaikan transaksi, memilih varian, memberi label kemasan kresek, dan memantau antrean racikan dengan minimal ketukan di layar tablet maupun ponsel.
-4. **Ketahanan Runtime PWA & Pemulihan Galat (*Error Recovery*):** Dilengkapi penjagaan API browser (seperti pemeriksaan `typeof Notification !== "undefined"`) serta komponen *Error Boundary* (`app/error.tsx` dan `app/global-error.tsx`) yang membersihkan *cache* *Service Worker* usang otomatis jika terjadi *mismatch* versi saat pembaruan *deployment* di ponsel mode PWA.
+1. **Ketahanan *Offline-First* (PWA):** Halaman aplikasi harus tetap dapat dimuat melalui *Service Worker* (`public/sw.js`) saat koneksi internet gerai mati/lambat [3], dan seluruh transaksi kasir maupun pemotongan bahan baku BOM tetap tercatat di **IndexedDB** sebelum dikirimkan ke Firebase Realtime Database saat sinyal pulih [7].
+2. **Keamanan & Isolasi Rute:** Perubahan data operasional hanya boleh diakses oleh akun ber-role `cashier` (`/pos`) atau `admin` (`/pos` & `/admin`) yang telah lolos autentikasi.
+3. **Ergonomi Satu Layar (*Single-Screen Ergonomics*):** Tata letak `/pos` harus responsif pada tablet maupun smartphone kasir tanpa pergeseran horizontal berlebih, meminimalkan jumlah ketukan bagi staf kasir yang merangkap *barista*.
+4. **Kesesuaian Cetak Termal Nirkabel:** Struk penjualan harus terformat rapi sesuai lebar kertas termal kasir 58mm/80mm dengan pengiriman paket data bertahap (*chunking*) ke printer Bluetooth [8].
 
-## 3.3 Rencana Kerja dan Jadwal Pelaksanaan
-Pelaksanaan project berlangsung selama 38 hari kerja efektif mulai tanggal 9 November hingga 31 Desember 2026 sebagaimana dirinci pada **Tabel 3.2**.
+## 3.3 Rencana Kerja dan Jadwal
+Pelaksanaan project dilakukan secara iteratif mengikuti siklus *Agile* [1] selama **8 minggu (44 hari kerja efektif di lokasi mitra, 9 November – 30 Desember 2026, diikuti batas administratif serah terima F-08/F-09 pada 31 Desember 2026)** sebagaimana dirangkum pada **Tabel 3.2**. Visualisasi tahapan kerja berbasis *Gantt chart* disajikan pada **Tabel 3.3**, sedangkan kesesuaian linimasa terhadap target akademik Fakultas Ilmu Komputer ditunjukkan pada **Tabel 3.4**.
 
-**Tabel 3.2** Jadwal Pelaksanaan Project PKL di Kedai Teh Raja (9 November – 31 Desember 2026)
+**Tabel 3.2** Jadwal Pelaksanaan Project PKL di Kedai Istana Teh Raja (9 November – 30 Desember 2026)
 
-| Minggu Ke- | Rentang Tanggal (2026) | Fokus Tahapan & Aktivitas Kerja | Luaran / Bukti Administratif |
-| :---: | :--- | :--- | :--- |
-| **I** | 9 – 13 November | Orientasi lapangan di Kedai Teh Raja, observasi alur kerja kasir merangkap *barista*, serta pendataan daftar menu dan takaran resep bahan baku (BOM) per *cup*. | Logbook F-06 Minggu I, Draf Kesepakatan F-05. |
-| **II** | 16 – 20 November | Penandatanganan Lembar Kesepakatan Project (**F-05**), analisis kebutuhan sistem, perancangan skema database Firebase & relasi BOM. | **F-04 & F-05 Disahkan**, Bimbingan I–II (F-07), Laporan Kemajuan 1. |
-| **III – IV** | 23 Nov – 5 Desember | Pembangunan fondasi Next.js 16, `lib/store.ts` (Zustand + IndexedDB + Firebase Sync), halaman Katalog Pelanggan (`/menu`), dan pengecekan stok BOM otomatis. | Kode modul pelanggan & *state management* inti, Logbook F-06 Minggu III–IV. |
-| **V** | 7 – 11 Desember | Implementasi modul Kasir POS (`/pos`) terpadu untuk kasir merangkap *barista*, fitur Buka/Tutup *Shift*, Kas Kecil, QRIS, dan cetak struk *Web Bluetooth*. | Modul `/pos` selesai, Bimbingan III (F-07). |
-| **VI** | 14 – 18 Desember | Implementasi panel Admin & Bahan Baku BOM (`/admin` — editor resep BOM, *Restock PO*, *Stock Opname*, Laba Rugi) serta penyerahan **Draf Bab I–III**. | **Tenggat 18 Des: Draf Bab I–III masuk ke DPP**, Bimbingan IV (F-07), Laporan Kemajuan 2. |
-| **VII** | 21 – 25 Desember | Implementasi isolasi akses pembeli, fitur **Tap Logo 5x (`SecretStaffModal`)**, fitur **Lacak Pesanan & Struk (`CustomerOrderTrackerModal`)**, dan pengujian *Black-Box*. | Hasil uji fungsional 100% valid, Bimbingan V (F-07). |
-| **VIII** | 28 – 31 Desember | Uji coba operasional langsung di gerai Teh Raja, pendampingan penggunaan sistem, serah terima hasil project, dan penilaian Pembimbing Lapangan. | **Penyerahan F-08 & F-09 (31 Des)**, Bimbingan VI (F-07). |
+| Minggu | Rentang Tanggal | Hari Kerja / Jam | Fokus Tahapan *Agile* & Aktivitas di Mitra | Luaran / Bukti Administratif |
+| :---: | :--- | :---: | :--- | :--- |
+| **I** | 9 – 14 Nov 2026 | 6 Hari / 20 Jam | Orientasi mitra, observasi alur kerja kasir merangkap *barista*, pengukuran takaran resep bahan baku (BOM) per *cup*, dan identifikasi kendala kas harian [4], [5]. | Logbook F-06 Minggu I, Tabel master menu & takaran resep BOM. |
+| **II** | 16 – 21 Nov 2026 | 6 Hari / 20 Jam | Diskusi penyelarasan **F-05** (tanda tangan ≤ 20 Nov), perancangan UML (*Use Case*, *Activity Diagram*, *Flowchart*), skema JSON Firebase RTDB, serta *Wireframe* POS 1 layar [2]. | **F-05 Disahkan PL & DPP**, Diagram UML & *Wireframe*, Bimbingan 1–2 (F-07). |
+| **III** | 23 – 28 Nov 2026 *(UTS)* | 6 Hari / 20 Jam | Iterasi 1 (jadwal disesuaikan jam UTS): Inisialisasi Next.js 16 + TypeScript, arsitektur state `lib/store.ts` (Zustand + IndexedDB), otentikasi staf, `VariantModal`, dan promo bundling. | Fondasi aplikasi *Offline-First* & modul katalog/varian berjalan. |
+| **IV** | 30 Nov – 5 Des 2026 *(UTS)* | 6 Hari / 20 Jam | Iterasi 2 (jadwal disesuaikan jam UTS): Implementasi inti *Bill of Materials* (`useInventoryStore`), rumus variasi ukuran/gula/es, aturan kresek bertingkat, *rollback*, dan *limiting factor* [1]. | Mesin pemotongan & pengembalian stok bahan baku BOM terverifikasi. |
+| **V** | 7 – 12 Des 2026 | 6 Hari / 20 Jam | Iterasi 3: Pembangunan Terminal Kasir POS (`/pos`), pembayaran Tunai/QRIS, laci antrean racikan, Buka/Tutup *Shift*, Kas Keluar, dan cetak struk Bluetooth [8]. | Modul `/pos` siap uji & hasil cetak struk fisik printer termal; Bimbingan 3 (F-07). |
+| **VI** | 14 – 19 Des 2026 | 6 Hari / 20 Jam | Iterasi 4: Pembangunan Panel Admin (`/admin`), `FirebaseSync`, PWA `sw.js`, dan penyerahan wajib **Draf Bab I–III** (18 Des 2026). | Modul `/admin` & PWA terpasang di gerai; **Draf Bab I–III**; Bimbingan 4 (F-07). |
+| **VII** | 21 – 26 Des 2026 *(Libur 25 Des)* | 5 Hari / 17 Jam | Pengujian fungsional *Black-Box Testing* modul POS & BOM bersama kasir mitra [1], [2], [4], serta pelatihan staf (*User Training*) dan pendampingan akhir pekan. | Lembar uji *Black-Box* 100% valid & kesiapan operasional kasir mitra. |
+| **VIII** | 28 – 30 Des 2026 *(F-08/F-09 ≤ 31 Des)* | 3 Hari / 10 Jam | Penyusunan *User Manual*, evaluasi bersama Ibu Lavia Rosulia, S.H., penutupan aktivitas di mitra (30 Des), serta penyerahan **F-08 & F-09** (≤ 31 Des 2026). | **F-06 Disahkan (44 Hari / 147 Jam)**, **F-08 & F-09**, Bimbingan 5 (F-07). |
 
-## 3.4 Perancangan Sistem dan Basis Data
+*Sumber: Realisasi rencana kerja Formulir F-05 dan Logbook F-06 Kedai Istana Teh Raja (2026).*
 
-### 3.4.1 Arsitektur Sistem *Offline-First* dan Alur Kerja Terpadu
-Arsitektur aplikasi Web POS Teh Raja menggunakan pendekatan *Dual-Layer Persistence* yang menghubungkan penyimpanan lokal peramban (**IndexedDB**) dengan basis data awan (**Firebase Realtime Database**). Diagram arsitektur sistem diilustrasikan pada **Gambar 3.1**.
+**Tabel 3.3** *Gantt Chart* Pelaksanaan Project PKL di Kedai Istana Teh Raja (Minggu I – VIII)
+
+| Tahapan Kerja (*Agile SDLC*) | M1 (9–14 Nov) | M2 (16–21 Nov) | M3 (23–28 Nov) | M4 (30 Nov–5 Des) | M5 (7–12 Des) | M6 (14–19 Des) | M7 (21–26 Des) | M8 (28–30 Des) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1. Orientasi & Observasi Mitra | █ | | | | | | | |
+| 2. Analisis Kebutuhan & TTD F-05 | █ | █ | | | | | | |
+| 3. Perancangan UML, JSON & Wireframe | | █ | | | | | | |
+| 4. Iterasi 1: PWA, Auth & Varian | | | █ | | | | | |
+| 5. Iterasi 2: Mesin Inventori BOM | | | | █ | | | | |
+| 6. Iterasi 3: Terminal Kasir POS | | | | | █ | | | |
+| 7. Iterasi 4: Admin, Sync & Bab I–III | | | | | | █ | | |
+| 8. *Black-Box Testing* & Pelatihan | | | | | | █ | █ | |
+| 9. *User Manual* & Serah Terima | | | | | | | | █ |
+
+*Sumber: Dokumen perencanaan jadwal project PKL Formulir F-05 (2026).*
+
+**Tabel 3.4** Kesesuaian Linimasa Pelaksanaan Mahasiswa dengan Jadwal Resmi Pedoman Revisi I FIKOM UNU Cirebon
+
+| Tanggal / Periode Resmi | Agenda / Target Resmi Pedoman Revisi I | Realisasi / Status Mahasiswa |
+| :--- | :--- | :--- |
+| 5 November 2026 | Sosialisasi Pedoman & Prosedur PKL | Mengikuti sosialisasi dan menyiapkan F-01 s.d. F-03 |
+| 9 November 2026 | Awal pelaksanaan PKL Berbasis Project | Mulai orientasi lapangan Hari ke-1 di Kedai Istana Teh Raja |
+| Paling lambat 20 November 2026 | Penandatanganan Formulir Kesepakatan Project (`F-05`) | F-05 disepakati bersama PL & DPP (Minggu II, 16 Nov 2026) |
+| 23 November – 5 Desember 2026 | Periode Ujian Tengah Semester (UTS) UNU Cirebon | Jam kehadiran PKL disesuaikan fleksibel di luar jadwal ujian UTS |
+| Paling lambat 18 Desember 2026 | Penyerahan **Draf Bab I–III** kepada Dosen Pembimbing | Diserahkan & dievaluasi pada Bimbingan ke-4 (18 Des 2026) |
+| 30 Desember 2026 | Akhir kegiatan aktif PKL di lokasi mitra | Penutupan operasional mitra & verifikasi F-06 (44 Hari / 147 Jam) |
+| 21 – 31 Desember 2026 | Serah terima hasil & penyerahan nilai PL (`F-08` & `F-09`) | Penyerahan F-08 (tertutup) dan F-09 selesai tepat waktu 31 Des 2026 |
+| Paling lambat 11 Januari 2027 | Draf laporan lengkap + bukti cek kemiripan (≤ 25%) | Disiapkan pasca Bimbingan ke-6 (9 Jan 2027) |
+| 12 – 14 Jan & 21 Jan 2027 | Pendaftaran seminar (`F-10`) dan **Sidang Seminar Hasil PKL** | Siap dipresentasikan sesuai jadwal seminar Prodi Teknik Informatika |
+| Paling lambat 5 Februari 2027 | Penyerahan laporan final, salindia, video demo (3–5 menit), & repo | Paket luaran lengkap disiapkan untuk pengunggahan final (`F-13`) |
+
+*Sumber: Tabel 4.2 Buku Pedoman PKL Edisi Revisi I FIKOM UNU Cirebon (2026).*
+
+## 3.4 Pelaksanaan Project
+
+### 3.4.1 Perancangan
+Tahap perancangan mencakup pemodelan arsitektur aplikasi luring-daring, interaksi aktor pengguna, alur pemotongan bahan baku, serta skema struktur data JSON tanpa relasi SQL tradisional.
+
+**a. Arsitektur Aplikasi *Offline-First* PWA**
+Sesuai konsep *Progressive Web App* [2], [3], aplikasi menggunakan arsitektur berlapis (*client-storage-cloud*) yang menjamin operasional kasir dan pemotongan stok tetap berjalan di gerai meskipun koneksi internet terputus (**Gambar 3.1**).
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                     LAPISAN ANTARMUKA PENGGUNA (NEXT.JS 16)                  │
+│                 ANTARMUKA PENGGUNA PWA (NEXT.JS 16 + TAILWIND)               │
 │                                                                              │
-│  ┌─────────────────────────┐          ┌───────────────────────────────────┐  │
-│  │   MODE PELANGGAN PUBLIK │          │  MODE INTERNAL STAF (TAP LOGO 5X) │  │
-│  │  • Beranda (/)          │          │  • Kasir POS & Antrean Racikan    │  │
-│  │  • Katalog Menu (/menu) │          │    (/pos — Kasir Rangkap Barista) │  │
-│  │  • Lacak Pesanan & Struk│          │  • Admin & Bahan Baku BOM (/admin)│  │
-│  └────────────┬────────────┘          └─────────────────┬─────────────────┘  │
-└───────────────┼─────────────────────────────────────────┼────────────────────┘
-                │                                         │
-                ▼                                         ▼
+│  ┌────────────────────────────────────┐   ┌───────────────────────────────┐  │
+│  │  MODUL KASIR POS 1 LAYAR (/pos)    │   │ MODUL ADMIN & BOM (/admin)    │  │
+│  │  • Input Transaksi & Varian M/L    │   │ • Editor Resep BOM per Cup    │  │
+│  │  • Laci Antrean Racikan 3 Tab      │   │ • Restock PO & Stock Opname   │  │
+│  │  • Shift Kasir & Petty Cash        │   │ • Rekening Toko & Laba Rugi   │  │
+│  │  • Cetak Struk Web Bluetooth       │   │ • Ekspor PDF & Excel (.xlsx)  │  │
+│  └─────────────────┬──────────────────┘   └──────────────┬────────────────┘  │
+└────────────────────┼─────────────────────────────────────┼───────────────────┘
+                     │    (Aksi State & Validasi BOM)      │
+                     ▼                                     ▼
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│           PUSAT LOGIKA BISNIS & STATE MANAGEMENT (lib/store.ts)              │
-│   useAuthStore · useCartStore · useProductStore · useSalesStore              │
-│   useInventoryStore (BOM + Kresek) · useExpenseStore                         │
-│   useStoreAccountStore (Rekening Toko) · useStoreConfigStore (Buka/Tutup)    │
-└───────────────┬─────────────────────────────────────────┬────────────────────┘
-                │ (Tulis/Baca Lokal Instan)               │ (Sinkronisasi WebSocket)
-                ▼                                         ▼
-┌───────────────────────────────────┐     ┌────────────────────────────────────┐
-│   PENYIMPANAN LOKAL (OFFLINE)     │     │   CLOUD REALTIME DATABASE          │
-│   • IndexedDB (idb-keyval)        │◄───►│   • Firebase RTDB (JSON Tree)      │
-│   • Offline & Pending Sync Queue  │     │   • Sinkronisasi Penuh Real-Time   │
-└───────────────────────────────────┘     └────────────────────────────────────┘
+│           MANAJEMEN STATE & LOGIKA BISNIS (ZUSTAND — lib/store.ts)           │
+│    useAuthStore · useProductStore · useSalesStore · useInventoryStore        │
+│    useExpenseStore · useStoreAccountStore · useSupplierStore                 │
+└────────────────────┬─────────────────────────────────────┬───────────────────┘
+                     │ Persistensi Lokal Instan            │ Sync WebSocket
+                     ▼                                     ▼
+┌────────────────────────────────────┐   ┌─────────────────────────────────────┐
+│   PENYIMPANAN LOKAL (OFFLINE)      │   │    CLOUD REALTIME DATABASE          │
+│   • IndexedDB (idb-keyval)         │◄─►│    • Firebase RTDB (JSON Tree)      │
+│   • Service Worker Cache (sw.js)   │   │    • Auto-Flush Antrean Online      │
+│   • Antrean offlineOrders/Logs     │   │    • Sinkronisasi Lintas Perangkat  │
+└────────────────────────────────────┘   └─────────────────────────────────────┘
 ```
-**Gambar 3.1** Diagram Arsitektur *Offline-First* pada Sistem POS dan Manajemen Bahan Baku BOM Kedai Teh Raja
+**Gambar 3.1** Diagram Arsitektur *Offline-First* PWA Sistem POS dan Inventori BOM Kedai Teh Raja
 
-### 3.4.2 Perancangan Skema Basis Data NoSQL dan Relasi BOM
-Basis data disusun menggunakan struktur pohon JSON pada Firebase Realtime Database yang disinkronkan secara dua arah oleh komponen [`components/FirebaseSync.tsx`](file:///d:/TEHRAJA/teh-raja/components/FirebaseSync.tsx) (termasuk rekonsiliasi otomatis *shift* tertutup via `tryReconcileClosedSessions`). Spesifikasi koleksi data (*node*) utama disajikan pada **Tabel 3.3**.
+*Sumber: Perancangan arsitektur perangkat lunak project PKL (2026).*
 
-**Tabel 3.3** Spesifikasi Struktur *Node* pada Firebase Realtime Database dan IndexedDB
+**b. Pemodelan Proses (*Use Case*, *Activity Diagram*, dan *Flowchart*)**
+Mengacu pada standar pemodelan sistem POS menggunakan UML [2], [4], interaksi aktor pada sistem diringkas dalam pemetaan *Use Case* pada **Tabel 3.5**, sedangkan alur eksekusi transaksi dan pemotongan bahan baku BOM ditunjukkan pada **Gambar 3.2**.
 
-| Nama *Node* | Kunci Utama (*Primary Key*) | Atribut Penting di Dalam Entitas | Fungsi Data dalam Sistem POS & BOM |
+**Tabel 3.5** Pemetaan Aktor dan Daftar *Use Case* Sistem POS & BOM Kedai Teh Raja
+
+| Aktor | Kode & Nama *Use Case* | Deskripsi Fungsional dalam Sistem |
+| :--- | :--- | :--- |
+| **Kasir / Barista** | `UC-01` Autentikasi & Buka/Tutup Shift | Login staf via modal akses (`SecretStaffModal`), input modal awal uang laci saat buka toko, dan rekonsiliasi uang fisik saat tutup *shift*. |
+| **Kasir / Barista** | `UC-02` Proses Transaksi POS & Varian | Memilih menu, menentukan ukuran (`M`/`L`), suhu, level gula/es, memilih pembayaran Tunai/QRIS/Transfer, dan mencetak struk Bluetooth ESC/POS. |
+| **Kasir / Barista** | `UC-03` Kelola Antrean Racikan & Kas Keluar | Memperbarui status pesanan pada laci antrean (`Masuk` $\rightarrow$ `Diracik` $\rightarrow$ `Selesai`) dalam 1 layar dan mencatat pengeluaran kas kecil (*Petty Cash*). |
+| **Administrator** | `UC-04` Kelola Produk & Resep BOM | Melakukan CRUD daftar menu, harga `M`/`L`, serta menyusun komposisi resep bahan baku mentah per *cup*. |
+| **Administrator** | `UC-05` Kelola Bahan Baku, Opname & PO | Memantau stok kritis, mencatat penambahan stok (*Restock PO* suplier), melakukan *Stock Opname* fisik, dan melihat log selisih gudang. |
+| **Administrator** | `UC-06` Laporan Laba Rugi, Rekening & Akun | Mengelola Rekening Toko (*putar modal*), meninjau laporan Laba Rugi per hari/per *shift*, ekspor PDF/Excel, serta manajemen akun staf. |
+
+*Sumber: Pemodelan UML Use Case sistem POS & BOM Kedai Teh Raja (2026).*
+
+```text
+  [Kasir/Barista]                [Aplikasi POS /pos]               [BOM & Database]
+         │                                │                                │
+         ├──► Pilih Menu & Varian ───────►│                                │
+         │    (Size M/L, Gula, Es)        ├──► Cek Kecukupan Bahan BOM ───►│
+         │                                │◄── Validasi Limiting Factor ───┤
+         ├──► Klik Bayar & Proses ───────►│                                │
+         │                                ├──► Simpan Order (IndexedDB) ──►│
+         │                                ├──► Potong Stok Bahan & Kresek ►│
+         │                                │    (decrementIngredients)      │
+         │◄── Tampil & Cetak Struk ───────┤                                │
+         │    (Bluetooth ESC/POS / Print) │    [Jika Online: Sync RTDB] ──►│
+         ▼                                ▼                                ▼
+```
+**Gambar 3.2** *Activity Flow* Transaksi Kasir POS Terintegrasi Pemotongan Bahan Baku BOM
+
+*Sumber: Perancangan alur kerja sistem POS & BOM Kedai Teh Raja (2026).*
+
+**c. Perancangan Struktur Basis Data JSON Tree**
+Karena sistem menggunakan **Firebase Realtime Database** (basis data NoSQL berstruktur pohon JSON) yang dipadukan penyimpanan lokal **IndexedDB**, relasi antar entitas seperti relasi tabel pada sistem BOM konvensional (`products`, `stocks`/`ingredients`, dan `product_recipes`) [1] dimodelkan menggunakan referensi ID dokumen (`ingredientId`, `sessionId`, `id`). Spesifikasi struktur *node* utama ditunjukkan pada **Tabel 3.6**.
+
+**Tabel 3.6** Spesifikasi Struktur *Node* Basis Data pada Firebase RTDB dan IndexedDB
+
+| Nama *Node* | Kunci Utama | Atribut Utama | Fungsi & Relasi Data |
 | :--- | :--- | :--- | :--- |
-| `products` | `id` (`string`) | `name`, `price`, `largePrice`, `category`, `stock`, `minStockThreshold`, `isAvailable`, `recipe[]` (`ingredientId`, `quantity`) | Menyimpan daftar menu penjualan beserta harga ukuran M/L dan daftar komposisi bahan baku (`recipe` BOM) untuk 1 porsi produk. |
-| `ingredients` | `id` (`string`) | `name`, `stock`, `unit` (`ml`, `gram`, `pcs`), `minStockThreshold` | Menyimpan saldo persediaan bahan baku gudang dan kemasan (teh, gula, susu, bubuk rasa, *cup*, sedotan, dan plastik kresek `ing-kresek-1/21/28`) yang terpotong otomatis saat transaksi. |
-| `opnameLogs` | `id` (`string`) | `date`, `ingredientId`, `ingredientName`, `systemStock`, `actualStock`, `difference`, `notes` | Menyimpan riwayat penyesuaian stok fisik bahan baku (*stock opname*) di gudang. |
-| `suppliers` | `id` (`string`) | `name`, `contactPerson`, `phone`, `address`, `itemsSupplied[]` | Menyimpan informasi pemasok bahan baku untuk pengiriman pesan *Purchase Order* (PO) via WhatsApp. |
-| `orders` | `id` (`nanoid`) | `date`, `sessionId`, `items[]`, `subtotal`, `discount`, `promoName`, `total`, `customerName`, `cashierName`, `status` (`pending`, `awaiting_payment`, `processing`, `completed`, `cancelled`), `paymentMethod`, `orderType`, `tableNumber` | Menyimpan seluruh rekaman transaksi penjualan beserta relasi sesi *shift* kasir (`sessionId`), label `Customer N`, rincian promo paket, dan status racikannya. |
-| `sessions` | `id` (`string`) | `cashierName`, `startTime`, `endTime`, `startingCash`, `totalSales`, `cashSales`, `nonCashSales`, `expectedCash`, `actualCash`, `cashExpenses`, `status` | Menyimpan rekaman pembukaan dan penutupan *shift* kasir (mendukung multi-sesi seperti **Shift 1** & **Shift 2** dalam satu hari) untuk rekonsiliasi uang fisik di laci. |
-| `expenses` | `id` (`string`) | `date`, `sessionId`, `amount`, `description`, `category`, `paidVia`, `cashierName` | Menyimpan catatan pengeluaran kas kecil (*petty cash*) dari laci kasir per sesi *shift* maupun rekening toko. |
-| `storeAccountMovements` | `id` (`string`) | `date`, `type` (`deposit`, `restock`, `expense`, `adjustment`), `amount`, `description`, `referenceId`, `actor` | Menyimpan catatan arus mutasi modal kerja **Rekening Toko Real-Time** (setoran modal awal, potongan otomatis saat *Restock PO*, atau pengeluaran non-laci). |
-| `storeConfig` | Tunggal (*Singleton*) | `isStoreOpen`, `closedMessage`, `closedScheduleNote`, `updatedAt`, `updatedBy` | Menyimpan status buka/tutup toko online secara *real-time* agar halaman `/menu` otomatis terkunci saat hari libur atau di luar jam operasional. |
-| `deletedIngredients` / `deletedExpenses` / `deletedStoreAccountMovements` | `id` (`string`) | Boolean *tombstone* (`true`) | Mekanisme penanda hapus (*tombstone*) lintas perangkat agar bahan bawaan, pengeluaran, atau mutasi rekening yang sudah dihapus tidak muncul kembali saat sinkronisasi. |
-| `users` | `id` (`string`) | `username`, `password`, `role` (`admin` / `cashier`), `name` | Menyimpan kredensial staf kasir dan administrator untuk autentikasi *5x Tap Logo*. |
+| `products` | `id` (`string`) | `name`, `price`, `largePrice`, `category`, `stock`, `minStockThreshold`, `isAvailable`, `recipe[]` (`ingredientId`, `quantity`) | Menyimpan data menu serta relasi komposisi resep BOM (`recipe[]`) menuju koleksi `ingredients`. |
+| `ingredients` | `id` (`string`) | `name`, `stock`, `unit` (`ml`, `gram`, `pcs`), `minStockThreshold` | Menyimpan stok aktual 12 bahan baku & kemasan kresek bawaan maupun bahan kustom dalam satuan dasar. |
+| `orders` | `id` (`nanoid`) | `date`, `sessionId`, `items[]`, `subtotal`, `discount`, `promoName`, `total`, `customerName`, `cashierName`, `status`, `paymentMethod` | Merekam setiap transaksi penjualan, detail varian item, promo paket, dan keterkaitannya ke sesi *shift*. |
+| `sessions` | `id` (`string`) | `cashierName`, `startTime`, `endTime`, `startingCash`, `totalSales`, `expectedCash`, `actualCash`, `cashExpenses`, `status` | Mengelola catatan buka/tutup *shift* kasir beserta rekonsiliasi kas laci. |
+| `expenses` | `id` (`string`) | `date`, `sessionId`, `amount`, `description`, `category`, `paidVia`, `cashierName` | Mencatat pengeluaran kas kecil laci kasir (`kas_laci`) maupun belanja restok dari rekening toko. |
+| `opnameLogs` | `id` (`string`) | `date`, `ingredientId`, `ingredientName`, `systemStock`, `actualStock`, `difference`, `reason`, `notes` | Menyimpan histori audit *Stock Opname* fisik dan selisih stok sistem vs aktual. |
+| `suppliers` | `id` (`string`) | `name`, `contactPerson`, `phone`, `address`, `itemsSupplied[]` | Menyimpan data pemasok bahan baku untuk kebutuhan pemesanan ulang (*Restock PO*). |
+| `storeAccountMovements` | `id` (`string`) | `date`, `type`, `amount`, `description`, `recordedBy` | Mencatat mutasi setoran modal dan penarikan dana pada fitur Rekening Toko. |
+| `users` & `pklLogbook` | `id` (`string`) | `username`, `password`, `role` / `dayNumber`, `date`, `checkIn`, `checkOut`, `activity` | Menyimpan akun akses Kasir/Admin serta data logbook kehadiran harian PKL (Formulir F-06). |
 
-## 3.5 Implementasi Sistem Project
+*Sumber: Skema perancangan basis data NoSQL Firebase RTDB & IndexedDB (2026).*
 
-### 3.5.1 Implementasi Katalog Pelanggan dan Pelacakan Struk (`/menu`)
-Halaman katalog pelanggan pada [`app/menu/page.tsx`](file:///d:/TEHRAJA/teh-raja/app/menu/page.tsx) menampilkan daftar menu yang terhubung langsung dengan ketersediaan stok bahan baku di gudang. Sebelum mengizinkan pelanggan menekan tombol **"Tambah ke Tray"**, sistem mengevaluasi apakah seluruh bahan baku pada resep BOM produk tersebut masih mencukupi untuk diracik (`isBomDepleted`). Apabila terdapat satu saja bahan baku penyusun yang habis (misalnya kemasan *cup* atau konsentrat teh kurang dari takaran 1 porsi), kartu produk secara otomatis menampilkan lencana merah **"BAHAN HABIS"** sehingga pelanggan tidak dapat memesan menu yang bahannya sedang kosong.
+### 3.4.2 Implementasi
 
-Setelah pelanggan mengirim pesanan melalui [`components/CartDrawer.tsx`](file:///d:/TEHRAJA/teh-raja/components/CartDrawer.tsx), layar ponsel pelanggan menampilkan [`components/OrderStatusOverlay.tsx`](file:///d:/TEHRAJA/teh-raja/components/OrderStatusOverlay.tsx) untuk memilih metode pembayaran (QRIS atau Tunai di Kasir) dan memantau tahapan peracikan minuman secara *real-time*. Pelanggan juga dapat membuka fitur **Lacak Pesanan & Struk** ([`components/CustomerOrderTrackerModal.tsx`](file:///d:/TEHRAJA/teh-raja/components/CustomerOrderTrackerModal.tsx)) kapan saja untuk mencari pesanannya serta melihat atau mengunduh **Struk Digital** ([`components/ReceiptModal.tsx`](file:///d:/TEHRAJA/teh-raja/components/ReceiptModal.tsx)).
+**a. Implementasi Konfigurasi PWA *Offline-First* (`public/manifest.json` & `public/sw.js`)**
+Mengacu pada komponen inti PWA pada kajian Adelin dkk. [3], berkas `public/manifest.json` mengatur identitas aplikasi (`short_name: "Teh Raja POS"`, `display: "standalone"`, `start_url: "/"`, dan ikon aplikasi 192px/512px). Sementara itu, berkas [`public/sw.js`](file:///d:/TEHRAJA/teh-raja/public/sw.js) mendaftarkan *event* `install`, `activate`, dan `fetch` untuk meng-*cache* rute inti (`/`, `/pos`, `/admin`, `/manifest.json`, aset gambar), dengan strategi *Network-First with Cache Fallback* pada navigasi halaman dan mengecualikan lalu lintas API Firebase Realtime Database agar koneksi WebSocket tetap berjalan langsung secara *real-time*.
 
-### 3.5.2 Implementasi Proteksi Akses Rahasia Staf (*5x Tap Logo Authentication*)
-Untuk memastikan pelanggan hanya dapat mengakses katalog menu serta pelacakan pesanan dan struk, seluruh tautan menuju halaman Kasir POS dan Admin disembunyikan dari tampilan publik pada [`app/page.tsx`](file:///d:/TEHRAJA/teh-raja/app/page.tsx) dan [`components/Navbar.tsx`](file:///d:/TEHRAJA/teh-raja/components/Navbar.tsx). Akses bagi staf dan admin diimplementasikan melalui komponen [`components/SecretStaffModal.tsx`](file:///d:/TEHRAJA/teh-raja/components/SecretStaffModal.tsx) yang mendeteksi lima ketukan cepat pada logo **TEH RAJA** dalam durasi 2,5 detik:
+Untuk penyimpanan data operasional saat luring, berkas [`lib/store.ts`](file:///d:/TEHRAJA/teh-raja/lib/store.ts) membungkus seluruh *store* Zustand menggunakan *middleware* `persist` ke dalam `idbStorage` berbasis pustaka `idb-keyval` (IndexedDB). Ketika perangkat kasir dalam kondisi *offline*, transaksi masuk ke daftar `offlineOrders` dan komponen [`components/FirebaseSync.tsx`](file:///d:/TEHRAJA/teh-raja/components/FirebaseSync.tsx) otomatis mengosongkan antrean tersebut ke Firebase RTDB (`flushOfflineQueue`) sesaat setelah koneksi kembali terdeteksi (*online*).
 
-```typescript
-// Potongan kode: components/SecretStaffModal.tsx
-export function useSecretLogoTap(onUnlock: () => void) {
-    const tapCountRef = useRef(0);
-    const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+**b. Implementasi Terminal Kasir POS Terpadu (`/pos`)**
+Antarmuka Terminal Kasir pada [`app/pos/page.tsx`](file:///d:/TEHRAJA/teh-raja/app/pos/page.tsx) menggabungkan katalog produk cepat, filter kategori, keranjang pesanan, pemilihan varian (`VariantModal.tsx`), penomoran pelanggan otomatis harian (`Customer 1, 2, 3...`), *Hold Order*, pembayaran Tunai/QRIS/Transfer, pencatatan *Kas Keluar*, manajemen Buka/Tutup *Shift* (`ShiftSummaryModal.tsx`), dan Laci Antrean Racikan 3 tab (`Masuk`, `Sedang Diracik`, `Selesai`) dalam satu layar tunggal.
 
-    const handleLogoTap = useCallback(() => {
-        tapCountRef.current += 1;
-        if (timerRef.current) clearTimeout(timerRef.current);
+Untuk kebutuhan bukti pembayaran fisik tanpa komputer desktop besar, modul [`lib/printer.ts`](file:///d:/TEHRAJA/teh-raja/lib/printer.ts) menyediakan kelas `ThermalPrinter` yang menyusun rangkaian *byte* standar **ESC/POS** (`ESC @` inisialisasi, `ESC a` perataan teks, `ESC E` cetak tebal, `GS !` ukuran huruf) serta fungsi `printViaBluetooth(payload)` yang memanfaatkan **Web Bluetooth API** [8] dengan mekanisme pemecahan paket data (*chunking* per 100 *byte* dengan jeda 25 ms) agar buffer printer termal Bluetooth 58mm/80mm tidak mengalami macet saat mencetak struk.
 
-        if (tapCountRef.current >= 5) {
-            tapCountRef.current = 0;
-            onUnlock();
-            return;
-        }
-        timerRef.current = setTimeout(() => {
-            tapCountRef.current = 0;
-        }, 2500);
-    }, [onUnlock]);
+**c. Implementasi Manajemen Bahan Baku Berbasis *Bill of Materials* (BOM)**
+Pusat pengelolaan BOM berada pada `useInventoryStore` di [`lib/store.ts`](file:///d:/TEHRAJA/teh-raja/lib/store.ts) serta antarmuka Tab **Menu & Resep BOM** dan **Bahan Baku & Suplier** di [`app/admin/page.tsx`](file:///d:/TEHRAJA/teh-raja/app/admin/page.tsx). Sistem menyediakan 12 komponen bahan baku & kemasan awal (`DEFAULT_INGREDIENTS`: `Daun Teh Hitam`, `Bubuk Matcha Jepang`, `Gula Cair`, `Susu Segar`, `Sirup Buah Mangga/Leci`, `Es Batu`, `Cup Plastik M/L`, `Kentang Beku / Snack`, `Roti Gandum & Topping`, serta 3 jenis kantong kresek `Plastik Kresek 1 Cup`, `Plastik Kresek 21 (2-4 Cup)`, dan `Plastik Kresek 28 (5-7 Cup)`), dan admin dapat menambah bahan baku kustom baru beserta batas peringatan stok minimum (`minStockThreshold`).
 
-    return handleLogoTap;
-}
-```
-
-Setelah staf mengetuk logo 5 kali dan memasukkan *username* serta *password* yang valid, modal menampilkan **Portal Akses Admin & Staf** untuk membuka halaman **Kasir POS (`/pos`)**, **Admin & Bahan Baku BOM (`/admin`)**, serta **Slide Presentasi PKL**. Apabila pengunjung yang belum login mencoba mengetik `/pos` atau `/admin` secara langsung di bilah alamat peramban, penjaga rute (*route guard*) otomatis mengalihkan mereka kembali ke halaman `/menu`.
-
-### 3.5.3 Implementasi Terminal Kasir POS Terpadu untuk Kasir Merangkap Barista (`/pos`)
-Halaman Kasir POS pada [`app/pos/page.tsx`](file:///d:/TEHRAJA/teh-raja/app/pos/page.tsx) dirancang khusus agar satu orang staf (kasir merangkap *barista*) dapat menangani seluruh operasional gerai dari satu layar:
-1. **Buka & Tutup Multi-Shift Kasir Harian (`Shift 1` & `Shift 2`):** Saat mulai bertugas, kasir menginput modal uang kembalian di laci (*Starting Cash*). Apabila dalam satu hari gerai beroperasi dalam dua sesi pergantian staf (misalnya *Shift 1 Pagi* dan *Shift 2 Sore*), sistem secara otomatis menomori setiap sesi dan mengisolasi transaksi serta pengeluaran kas laci per sesi (`sessionId`). Saat tutup *shift*, [`components/ShiftSummaryModal.tsx`](file:///d:/TEHRAJA/teh-raja/components/ShiftSummaryModal.tsx) menyajikan rekapitulasi penjualan tunai, non-tunai, kas keluar, serta selisih kas secara terpisah untuk masing-masing *shift*, sekaligus didukung fungsi rekonsiliasi ulang otomatis (`tryReconcileClosedSessions`) jika ada transaksi *offline* yang menyusul masuk.
-2. **Transaksi Cepat, Penomoran Pelanggan Harian & Promo Paket:** Kasir memilih produk, menentukan varian ukuran/suhu/gula/es pada [`components/VariantModal.tsx`](file:///d:/TEHRAJA/teh-raja/components/VariantModal.tsx), dan memproses pembayaran (Tunai dengan nominal cepat, QRIS dinamis melalui [`app/api/payment/qris/route.ts`](file:///d:/TEHRAJA/teh-raja/app/api/payment/qris/route.ts), atau Transfer). Jika nama pembeli dikosongkan, sistem otomatis memberi label berurut per hari (`Customer 1`, `Customer 2`, dst. via `getNextCustomerLabel`), menghitung otomatis **Promo Paket *Imperial Jasmine* Size M** (`calculateBundlePromoDiscount`: 3 *cup* Rp10.000 / 6 *cup* Rp20.000), serta menampilkan rekomendasi ukuran kantong plastik kresek (`getKresekPackagingLabel`) tepat di keranjang.
-3. **Laci Antrean & Racikan dalam Satu Layar:** Pesanan mandiri dari ponsel pelanggan muncul pada tombol lonceng **Antrean & Struk** di bilah atas `/pos`. Kasir cukup membuka laci tersebut di layar yang sama, menekan **"Terima & Racik"** saat mulai membuat minuman, lalu menekan **"Tandai Selesai"** (atau **"Selesai Diracik & Tutup"** pada [`components/ReceiptModal.tsx`](file:///d:/TEHRAJA/teh-raja/components/ReceiptModal.tsx)) ketika minuman siap diserahkan.
-4. **Pencatatan Kas Keluar (*Petty Cash*) & Cetak Struk Thermal:** Pengambilan uang laci untuk membeli es batu atau galon dicatat langsung melalui modal **Kas Keluar**, sedangkan pencetakan struk dilakukan melalui dialog cetak peramban dengan layout CSS 58mm ([`app/globals.css`](file:///d:/TEHRAJA/teh-raja/app/globals.css)), pengiriman ke WhatsApp pelanggan, atau printer termal Bluetooth ESC/POS melalui [`lib/printer.ts`](file:///d:/TEHRAJA/teh-raja/lib/printer.ts) (`ThermalPrinter`, `buildReceiptPayload`, dan `printViaBluetooth`) yang juga mencantumkan jenis kemasan kresek pesanan.
-
-### 3.5.4 Implementasi Manajemen Bahan Baku Berbasis *Bill of Materials* & Rekening Toko (`/admin` & `lib/store.ts`)
-Pengelolaan bahan baku, resep minuman, dan pembukuan modal berpusat pada [`app/admin/page.tsx`](file:///d:/TEHRAJA/teh-raja/app/admin/page.tsx) dan `lib/store.ts`. Pada tab **Menu & Resep BOM**, admin dapat mengatur komposisi bahan baku untuk setiap produk (misalnya menambahkan 15 ml Konsentrat Teh, 25 ml Gula Cair, 1 takar Es Batu, dan 1 pcs Cup Plastik), lengkap dengan pengurutan daftar abjad *A–Z*.
-
-Setiap kali terjadi checkout pesanan di `/pos` maupun `/menu`, fungsi `decrementIngredientsForOrder` pada `useInventoryStore` di [`lib/store.ts`](file:///d:/TEHRAJA/teh-raja/lib/store.ts) secara otomatis menghitung penyesuaian varian resep BOM melalui `calculateRecipeIngredientQty`, memotong alokasi kantong plastik kresek otomatis berdasarkan total *cup* (`countOrderCupQuantity` & `calculateKresekForCupCount`), menandai ID yang berubah pada `pendingIngredientIds`, serta menyinkronkannya ke Firebase:
+Berikut adalah potongan kode aktual fungsi perhitungan takaran varian (`calculateRecipeIngredientQty`) dan pemotongan otomatis BOM beserta kemasan kresek (`decrementIngredientsForOrder`) pada [`lib/store.ts`](file:///d:/TEHRAJA/teh-raja/lib/store.ts):
 
 ```typescript
-// Potongan kode asli: lib/store.ts (Pemotongan Bahan Baku BOM Dinamis & Plastik Kresek)
-decrementIngredientsForOrder: (items, products) => {
-    const changedIds = new Set<string>();
-    const updates: Record<string, unknown> = {};
-    set((state) => {
-        const newIngredients = [...state.ingredients];
-        
-        // 1. Potong bahan baku sesuai resep BOM produk (teh, bubuk, susu, sirup, gula, es, cup kemasan)
-        items.forEach(cartItem => {
-            const product = products.find(p => p.id === cartItem.id);
-            const recipe = product?.recipe || cartItem.recipe;
-            if (!recipe || recipe.length === 0) return;
+// Potongan kode asli: lib/store.ts (Kalkulasi Resep BOM per Varian Minuman)
+export function calculateRecipeIngredientQty(
+    recipeItem: RecipeItem,
+    cartItem: CartItem,
+    ingredients: Ingredient[] = []
+): number {
+    const matchedIng = ingredients.find(i => i.id === recipeItem.ingredientId);
+    const ingName = matchedIng?.name || '';
 
-            recipe.forEach(recipeItem => {
-                const ingIndex = newIngredients.findIndex(i => i.id === recipeItem.ingredientId);
-                if (ingIndex !== -1) {
-                    const qtyToDeduct = calculateRecipeIngredientQty(recipeItem, cartItem, state.ingredients);
-                    if (qtyToDeduct > 0) {
-                        newIngredients[ingIndex] = {
-                            ...newIngredients[ingIndex],
-                            stock: Math.max(0, Math.round((newIngredients[ingIndex].stock - qtyToDeduct) * 100) / 100)
-                        };
-                        changedIds.add(newIngredients[ingIndex].id);
-                    }
-                }
-            });
-        });
+    // Kemasan habis pakai (cup, sedotan, tutup, kresek) tetap 1x meski ukuran Large (L)
+    const isDisposablePackaging =
+        recipeItem.ingredientId === 'ing-cup' ||
+        recipeItem.ingredientId.startsWith('ing-kresek') ||
+        /\b(cup|sedotan|kresek|tutup|lid|botol|kemasan|plastik)\b/i.test(ingName);
+    const sizeMultiplier = !isDisposablePackaging && cartItem.variants?.size === 'L' ? 1.5 : 1;
 
-        // 2. Potong bahan baku plastik kresek otomatis berdasarkan akumulasi cup dalam pesanan:
-        //    - 1 cup       -> Plastik Kresek 1 Cup (-1 pcs)
-        //    - 2 s/d 4 cup -> Plastik Kresek 21 (-1 pcs)
-        //    - 5 s/d 7 cup -> Plastik Kresek 28 (-1 pcs)
-        const totalCups = countOrderCupQuantity(items, products, state.ingredients);
-        if (totalCups > 0) {
-            const kresekDeductions = calculateKresekForCupCount(totalCups);
-            kresekDeductions.forEach(({ ingredientId, quantity }) => {
-                const ingIndex = newIngredients.findIndex(i => i.id === ingredientId);
-                if (ingIndex !== -1) {
-                    newIngredients[ingIndex] = {
-                        ...newIngredients[ingIndex],
-                        stock: Math.max(0, Math.round((newIngredients[ingIndex].stock - quantity) * 100) / 100)
-                    };
-                    changedIds.add(newIngredients[ingIndex].id);
-                }
-            });
-        }
-        
-        newIngredients.forEach(ing => {
-            if (changedIds.has(ing.id)) {
-                updates[`ingredients/${ing.id}`] = ing;
-            }
-        });
-        
-        return {
-            ingredients: newIngredients,
-            pendingIngredientIds: Array.from(new Set([...(state.pendingIngredientIds || []), ...Array.from(changedIds)])),
-        };
-    });
+    let qty = recipeItem.quantity * sizeMultiplier * cartItem.quantity;
 
-    const idList = Array.from(changedIds);
-    if (Object.keys(updates).length > 0) {
-        try {
-            firebaseUpdate(ref(rtdb), JSON.parse(JSON.stringify(updates)))
-                .then(() => get().clearPendingIngredientIds(idList))
-                .catch(err => console.warn("Firebase BOM Update Error:", err));
-        } catch (err) {
-            console.warn("Firebase BOM Sync Update Error:", err);
+    const isSugarIngredient =
+        recipeItem.ingredientId === 'ing-sugar' || /\bgula\b/i.test(ingName);
+    if (isSugarIngredient && cartItem.variants?.sugar) {
+        const sugarLvl = parseInt(cartItem.variants.sugar.replace('%', ''));
+        if (!isNaN(sugarLvl)) qty = qty * (sugarLvl / 100);
+    }
+
+    const isIceIngredient =
+        recipeItem.ingredientId === 'ing-ice' || /\bes\s*batu\b/i.test(ingName);
+    if (isIceIngredient) {
+        if (cartItem.variants?.temperature === 'panas' || cartItem.variants?.ice === 'no-ice') {
+            qty = 0;
+        } else if (cartItem.variants?.ice === 'less') {
+            qty = Math.ceil(qty * 0.5);
+        } else if (cartItem.variants?.ice === 'extra') {
+            qty = Math.ceil(qty * 1.5);
         }
     }
+
+    return Math.round(qty * 100) / 100;
 }
 ```
 
-Selain itu, halaman Admin dilengkapi komponen **Filter Per Hari & Per Sesi Shift (`DayShiftFilterBar`)** pada tab *Dashboard*, *Pesanan POS*, serta *Laba Rugi & Kas*, sehingga pemilik kedai dapat memfilter dan mengekspor laporan (**PDF** melalui [`components/ReportGenerator.tsx`](file:///d:/TEHRAJA/teh-raja/components/ReportGenerator.tsx), **Excel `.xlsx`** via pustaka `xlsx`, **CSV**, maupun **Backup JSON**) berdasarkan tanggal tertentu maupun sesi *shift* spesifik (`Shift 1` atau `Shift 2`).
+Ketika transaksi kasir diselesaikan, sistem mengeksekusi `decrementIngredientsForOrder(items, products)` untuk memotong setiap bahan baku pada resep produk sekaligus memotong alokasi kantong plastik kresek berdasarkan jumlah total *cup* minuman (`countOrderCupQuantity` & `calculateKresekForCupCount`), dan apabila pesanan dibatalkan (*cancelled*), sistem memanggil `restoreIngredientsForOrder` untuk mengembalikan seluruh bahan baku dan plastik kresek tersebut ke gudang. Untuk mencegah penjualan menu yang bahan bakunya kosong, fungsi `getInsufficientBomIngredients` mengevaluasi kecukupan seluruh akumulasi bahan baku keranjang sebelum transaksi dapat dibayar.
 
-Selanjutnya, pada tab **Bahan Baku & Suplier** dan **Laba Rugi & Kas** di halaman Admin, pemilik dapat:
-1. Memantau bar persentase sisa stok setiap bahan baku (dengan pencarian & urutan *A–Z*) beserta lencana peringatan **Stok Menipis** apabila saldo berada di bawah batas aman (`minStockThreshold`).
-2. Mencatat penambahan stok bahan baku baru melalui modal **Restock / Belanja Bahan (PO)** yang otomatis menambah saldo gudang, memvalidasi saldo **Rekening Toko Real-Time (`useStoreAccountStore`)** apabila dibayar menggunakan kas rekening toko agar modal kerja putaran restok tetap seimbang, mencatat mutasi keuangan, dan menyediakan tombol kirim pesan pesanan (*Purchase Order*) langsung ke WhatsApp suplier.
-3. Melakukan pencocokan stok fisik gudang melalui modal **Stock Opname** yang menghitung selisih antara stok sistem dan stok fisik aktual beserta riwayat audit opname.
-4. Menampilkan identitas kredit akademik resmi mahasiswa PKL pada bagian kaki halaman melalui [`components/Footer.tsx`](file:///d:/TEHRAJA/teh-raja/components/Footer.tsx).
+**d. Implementasi Pembukuan Keuangan, Rekening Toko & Bukti Kehadiran PKL**
+Pada tab **Laba Rugi & Kas** di [`app/admin/page.tsx`](file:///d:/TEHRAJA/teh-raja/app/admin/page.tsx), sistem memadukan data pemasukan transaksi valid, pengeluaran kas kecil laci (`kas_laci`), pengeluaran belanja bahan (`Restock PO`), serta fitur **Rekening Toko** (`useStoreAccountStore`) untuk memantau saldo modal kerja tersedia dan memblokir pencatatan restok dari rekening apabila saldo tidak mencukupi. Seluruh laporan dapat disaring berdasarkan tanggal maupun nomor *shift* (`Shift 1`, `Shift 2`, dst.) dan diekspor menjadi dokumen PDF ([`components/ReportGenerator.tsx`](file:///d:/TEHRAJA/teh-raja/components/ReportGenerator.tsx)) atau Excel (`.xlsx`). Selain itu, tab **Logbook PKL** ([`components/PklLogbookPanel.tsx`](file:///d:/TEHRAJA/teh-raja/components/PklLogbookPanel.tsx)) turut terintegrasi untuk mendokumentasikan catatan presensi dan aktivitas harian PKL sesuai Formulir F-06.
 
-## 3.6 Pengujian Sistem
-Pengujian dilakukan menggunakan metode *Black-Box Testing* terhadap seluruh skenario utama sistem. Ringkasan hasil pengujian disajikan pada **Tabel 3.4**.
+### 3.4.3 Pengujian
+Mengacu pada metode evaluasi perangkat lunak POS dan BOM dalam referensi jurnal [1], [2], [4], pengujian dilakukan menggunakan **Black-Box Testing** dengan sepuluh skenario uji (*test case*) yang berfokus pada kesesuaian input dan output antarmuka di gerai mitra. Hasil pengujian dirangkum pada **Tabel 3.7**.
 
-**Tabel 3.4** Hasil Pengujian Fungsional Sistem POS dan Manajemen Bahan Baku BOM (*Black-Box Testing*)
+**Tabel 3.7** Hasil Pengujian Fungsional Sistem POS dan Inventori BOM (*Black-Box Testing*)
 
-| Kode Uji | Modul & Skenario Pengujian | Prosedur Uji | Hasil yang Diharapkan | Hasil Aktual | Status |
+| Kode Uji | Fitur / Skenario Uji | Prosedur Pengujian | Hasil yang Diharapkan | Hasil Aktual | Kesimpulan |
 | :---: | :--- | :--- | :--- | :--- | :---: |
-| **TC-01** | **Isolasi Akses Pelanggan & Proteksi Rute URL** | Membuka `/` dan `/menu` sebagai pembeli, lalu mencoba mengakses `/pos` dan `/admin` lewat URL browser tanpa login. | Tombol POS & Admin tidak terlihat di layar pembeli; akses URL langsung otomatis dialihkan (*redirect*) ke `/menu`. | Seluruh navigasi staf tersembunyi; akses URL tanpa izin otomatis dialihkan ke `/menu`. | **Valid (Lulus)** |
-| **TC-02** | **Autentikasi Rahasia 5x Tap Logo** | Mengetuk logo **TEH RAJA** 5 kali berturut-turut dalam $< 2,5$ detik, lalu login dengan akun staf (`admin` / `123`). | Muncul modal login rahasia; setelah login sukses, terbuka Portal Akses menuju Kasir POS, Admin BOM, dan Slide Presentasi. | Modal terbuka tepat pada ketukan ke-5 dan memberikan akses penuh setelah verifikasi password. | **Valid (Lulus)** |
-| **TC-03** | **Pemesanan Pelanggan & Lacak Struk Digital** | Memilih minuman + varian di `/menu`, mengirim pesanan, memilih bayar QRIS, lalu membuka tombol **Lacak Pesanan & Struk**. | Pesanan masuk ke sistem, progres racikan tampil *real-time*, dan pembeli dapat membuka serta mencetak struk digital. | Alur pemesanan mandiri, pelacakan status, dan tampilan struk berjalan akurat. | **Valid (Lulus)** |
-| **TC-04** | **Transaksi Kasir Merangkap Barista (`/pos`)** | Membuka *shift* kasir, memproses transaksi tunai/QRIS, serta memperbarui status pesanan masuk (*Terima & Racik* $\rightarrow$ *Selesai*) dari laci antrean `/pos`. | Transaksi terekam, kembalian dihitung tepat, struk tercetak, dan status pesanan pelanggan berubah menjadi *Siap Diambil* dari 1 layar POS. | Seluruh fungsi transaksi dan manajemen antrean racikan berjalan lancar dalam 1 layar `/pos`. | **Valid (Lulus)** |
-| **TC-05** | **Pemotongan & Pengembalian Stok Resep BOM + Varian** | Membeli 2 *cup Royale Milk Tea* ukuran Medium gula 100% di POS (komposisi standar $10\text{ ml}$ teh, $100\text{ ml}$ susu, $30\text{ ml}$ gula, $1$ es, $1$ *cup*), memeriksa saldo bahan di `/admin`, lalu membatalkan pesanan tersebut. | Saldo Konsentrat Teh berkurang $20\text{ ml}$, Susu $200\text{ ml}$, Gula Cair $60\text{ ml}$, Es & Cup berkurang $2\text{ pcs}$, serta Plastik Kresek 21 berkurang $1\text{ pcs}$; seluruh saldo kembali utuh saat pesanan dibatalkan. | Pemotongan dan pengembalian stok bahan baku beserta kresek bekerja 100% presisi sesuai rasio resep BOM. | **Valid (Lulus)** |
-| **TC-06** | **Deteksi Otomatis "Bahan Habis" pada Menu** | Mengubah stok salah satu bahan baku penyusun di bawah takaran 1 porsi, lalu membuka halaman `/menu` dan `/pos`. | Produk yang menggunakan bahan baku tersebut otomatis berstatus **BAHAN HABIS** dan tidak dapat dipesan. | Kartu produk langsung menampilkan lencana *HABIS* dan tombol tambah dinonaktifkan. | **Valid (Lulus)** |
-| **TC-07** | **Multi-Shift Harian (`Shift 1` & `Shift 2`), Opname & Filter Laporan** | Membuka & menutup 2 sesi *shift* dalam 1 hari, mencatat *Kas Keluar* dan *Stock Opname*, lalu memfilter laporan Admin per hari & per sesi *shift*. | Setiap transaksi & kas laci terisolasi akurat antara *Shift 1* dan *Shift 2*; filter per hari & per *shift* menampilkan serta mengekspor data yang sesuai (PDF/`.xlsx`). | Rekonsiliasi uang kas antar *shift* terpisah presisi dan filter laporan berjalan akurat. | **Valid (Lulus)** |
-| **TC-08** | **Ketahanan Mode Luring (*Offline-First*) & Sinkronisasi RTDB** | Mematikan koneksi Wi-Fi pada perangkat kasir, memproses 3 transaksi di `/pos`, lalu menyalakan kembali Wi-Fi pada basis data dengan $>100$ histori pesanan. | Transaksi tetap tersimpan di IndexedDB saat *offline*, antrean *pending* terkirim tanpa menimpa status lokal, dan seluruh ID acak `nanoid` masuk ke RTDB serta rekap *shift*. | Tidak ada transaksi yang hilang; seluruh pesanan ID `nanoid` dan saldo *shift* tersinkronisasi penuh. | **Valid (Lulus)** |
-| **TC-09** | **Kemasan Kresek Otomatis, Pengecualian Snack & Bahan Kustom** | Memproses pesanan campuran 2 *cup* minuman (1 ukuran *Large* + sedotan) dan 1 *snack* non-*cup*, lalu memeriksa pengurangan kemasan. | Minuman *Large* memotong bahan cair $1{,}5\times$ namun *Cup* dan *Sedotan* tetap $1\times$; item *snack* tidak terhitung *cup*; sistem memotong tepat $1\text{ pcs}$ Plastik Kresek 21 sesuai $2$ *cup* minuman. | Hitungan *cup*, sedotan, bahan cair $1{,}5\times$, dan alokasi Plastik Kresek berjalan akurat tanpa salah hitung *snack*. | **Valid (Lulus)** |
-| **TC-10** | **Rekening Toko, Kunci Toko Online & Keandalan PWA Ponsel** | Menguji input belanja *Restock PO* melebihi saldo Rekening Toko, mengunci status buka toko online, serta membuka aplikasi via PWA di ponsel Android. | Restok ditolak otomatis saat saldo kurang; `/menu` terkunci menampilkan pengumuman libur; tampilan seluler bebas *horizontal overflow* dan tanpa galat *client-side exception*. | Proteksi saldo modal, kunci toko *real-time*, dan eksekusi mode PWA di peramban ponsel berjalan stabil. | **Valid (Lulus)** |
+| **TC-01** | **Autentikasi Staf & Proteksi Rute** | Mengetuk logo 5x (`SecretStaffModal`) dan login akun kasir/admin, serta menguji akses URL `/pos` atau `/admin` tanpa login. | Staf masuk ke modul sesuai hak akses; akses langsung tanpa login dialihkan (*redirect*) keluar dari rute staf. | Login sukses sesuai peran dan rute tanpa sesi otomatis terlindungi. | **Valid** |
+| **TC-02** | **Buka Shift & Rekap Tutup Shift Kasir** | Membuka *shift* kasir di `/pos` dengan modal awal Rp100.000, mencatat beberapa transaksi + kas keluar Rp15.000, lalu menutup *shift*. | `ShiftSummaryModal` menghitung tepat *Expected Cash* (Modal + Penjualan Tunai − Kas Keluar) serta selisih kas aktual. | Rekonsiliasi *Expected Cash* dan isolasi antar sesi *shift* tampil akurat. | **Valid** |
+| **TC-03** | **Transaksi POS 1 Layar & Varian Minuman** | Memilih menu *Royale Milk Tea* ukuran `L`, level gula `50%`, *Less Ice*, lalu membayar tunai di `/pos` dan mengubah status antrean racikan. | Harga `L` terhitung benar, kembalian tampil tepat, dan status antrean dapat diproses hingga *Selesai* di layar `/pos`. | Kalkulasi harga, kembalian, dan pengelolaan antrean berjalan lancar dalam 1 layar. | **Valid** |
+| **TC-04** | **Cetak Struk Termal Bluetooth ESC/POS** | Menyelesaikan pembayaran di `/pos`, lalu menekan tombol cetak struk Bluetooth pada `ReceiptModal` dan cetak browser 58mm. | Printer termal mencetak struk lengkap berisi daftar item, varian, label kemasan kresek, total, dan kembalian. | Data terkirim via *Web Bluetooth* chunking 100 *byte* dan struk tercetak terbaca jelas. | **Valid** |
+| **TC-05** | **Pengaturan Resep Produk BOM & Pembatasan Stok** | Menambahkan/mengubah resep *Royale Milk Tea* di tab Menu & Resep BOM `/admin`, lalu menurunkan stok salah satu bahan di bawah takaran 1 porsi. | Relasi resep tersimpan ke produk dan produk otomatis berstatus **BAHAN HABIS** sehingga tidak dapat dipesan. | Kartu menu menampilkan penanda habis dan checkout terblokir otomatis. | **Valid** |
+| **TC-06** | **Pemotongan Stok Bahan Baku BOM Otomatis** | Membeli 2 *cup Royale Milk Tea* ukuran Medium gula 100% (resep: 10g teh, 100ml susu, 30ml gula, 1 es, 1 *cup*), lalu memeriksa saldo di `/admin`. | Saldo `Daun Teh Hitam` berkurang $20\text{ gram}$, `Susu Segar` $-200\text{ ml}$, `Gula Cair` $-60\text{ ml}$, `Es Batu` & `Cup` $-2\text{ pcs}$, dan `Kresek 21` $-1\text{ pcs}$. | Seluruh pengurangan bahan mentah dan plastik kresek cocok 100% dengan hitungan manual. | **Valid** |
+| **TC-07** | **Faktor Pengali Large (L) & *Rollback* Pembatalan** | Membeli 1 *cup* minuman ukuran `L` (dengan sedotan) dan 1 *snack*, kemudian membatalkan (*cancel*) pesanan tersebut di tab Pesanan POS `/admin`. | Bahan cair/bubuk *Large* dikali $1{,}5\times$ sedangkan *cup* & sedotan tetap $1\times$; *snack* tidak dihitung *cup*; saat dibatalkan seluruh stok kembali utuh. | Pengali varian dan restorasi saldo BOM (`restoreIngredientsForOrder`) bekerja presisi. | **Valid** |
+| **TC-08** | **Restock PO Suplier & Audit Stock Opname** | Menginput pembelian stok baru di `/admin` dibayar via Rekening Toko (termasuk uji saldo kurang), lalu mencatat penyesuaian *Stock Opname* fisik. | Restok ditolak saat saldo rekening kurang; saat valid, saldo bahan bertambah dan *Stock Opname* merekam selisih di `opnameLogs`. | Proteksi saldo modal, penambahan stok PO, dan log selisih *opname* berfungsi benar. | **Valid** |
+| **TC-09** | **Ketahanan Mode *Offline-First* & Sinkronisasi** | Memutus koneksi internet perangkat kasir, memproses 3 transaksi di `/pos`, lalu mengaktifkan internet kembali pada database $>100$ transaksi. | Pesanan tetap tersimpan di IndexedDB saat *offline*, struk tetap tercetak, dan antrean terkirim lengkap ke Firebase RTDB saat *online*. | Nol pesanan hilang; seluruh pesanan dan pengurangan BOM tersinkron ke cloud. | **Valid** |
+| **TC-10** | **Laporan Laba Rugi, Filter Shift & Ekspor File** | Memfilter tab *Dashboard* & *Laba Rugi & Kas* per tanggal dan per sesi *shift*, lalu mengekspor laporan PDF dan Excel (`.xlsx`). | Angka omzet, pengeluaran, dan laba bersih terfilter akurat per *shift*, serta berkas PDF dan `.xlsx` terunduh rapi. | Filter multi-*shift* serta hasil unduhan PDF dan Excel sesuai data transaksi. | **Valid** |
 
-## 3.7 Kendala Pelaksanaan dan Solusi Teknis
-Selama pelaksanaan hingga tahap finalisasi sistem di lokasi mitra Kedai Teh Raja, ditemukan lima kendala teknis yang berhasil dianalisis dan diselesaikan tuntas:
-1. **Penyesuaian Antarmuka untuk Peran Ganda Kasir Merangkap Barista:**
-   Pada rancangan awal, pemantauan antrean racikan diletakkan pada halaman terpisah. Namun karena di Kedai Teh Raja staf kasir merangkap sebagai *barista*, berpindah-pindah halaman justru memperlambat kerja. Solusi yang diterapkan adalah mengintegrasikan laci **Antrean & Struk** secara langsung di dalam halaman Kasir POS (`/pos`) sehingga kasir dapat menerima pembayaran sekaligus memperbarui status racikan dari satu layar yang sama.
-2. **Sinkronisasi Status Ketersediaan Menu terhadap Stok Bahan Baku BOM:**
-   Sebelumnya status ketersediaan menu hanya memeriksa atribut stok produk jadi (`product.stock`), sehingga ketika bahan baku seperti susu atau *cup* habis di gudang, menu masih tampak tersedia di layar pembeli. Solusi yang diterapkan adalah menambahkan pengecekan silang (`isBomDepleted`) terhadap seluruh item `recipe` pada `useInventoryStore` baik di halaman `/menu` maupun `/pos`.
-3. **Pencegahan Akses Pelanggan ke Halaman Operasional Staf:**
-   Agar pembeli yang membuka web menu tidak dapat masuk ke halaman Kasir POS dan Admin, seluruh tombol navigasi staf dihapus dari tampilan publik dan dipindahkan ke dalam modal rahasia **Tap Logo 5x (`SecretStaffModal`)**, disertai penjaga rute pasca-hidrasi IndexedDB (`useAuthStore.persist.hasHydrated()`).
-4. **Pemotongan Pesanan Baru pada Kueri `limitToLast(100)` Firebase RTDB dengan ID Acak (`nanoid`) & Rekonsiliasi *Shift*:**
-   Setelah jumlah transaksi historis mitra melampaui 100 pesanan, kueri `limitToLast(100)` tanpa indeks kronologis menyebabkan Firebase mengurutkan *node* `orders` berdasarkan alfabetis acak ID `nanoid`. Dampaknya, sebagian pesanan baru dengan karakter awal ID tertentu kadang terpotong oleh *listener* saat pembaruan, sehingga status pesanan tidak masuk ke rekap uang laci dan memicu kerancuan seusai pencetakan struk. Solusi teknis yang diterapkan pada [`components/FirebaseSync.tsx`](file:///d:/TEHRAJA/teh-raja/components/FirebaseSync.tsx), [`lib/store.ts`](file:///d:/TEHRAJA/teh-raja/lib/store.ts), dan [`app/globals.css`](file:///d:/TEHRAJA/teh-raja/app/globals.css) adalah: (a) membaca *node* `orders` secara penuh tanpa batasan `limitToLast(100)` yang keliru, (b) menerapkan *anti-regress merge* dan antrean sinkronisasi tunda (`pendingOrders` / `pendingOrderIds`), (c) menjalankan rekonsiliasi otomatis laporan *shift* tertutup (`tryReconcileClosedSessions`), serta (d) merapikan aturan cetak `@media print` agar modal konfirmasi selesai pesan tidak terganggu saat pencetakan struk kasir.
-5. **Galat Runtime API Browser pada Mode PWA Ponsel & Konsistensi Bahan Kustom BOM:**
-   Pada pengujian menggunakan ponsel mode *Standalone PWA*, pemanggilan langsung objek `Notification` memicu layar putih *client-side exception* pada peramban yang tidak mengekspos konstruktor notifikasi tersebut; di sisi lain, penambahan bahan baku kustom di lapangan (seperti *Sedotan*, *gula pasir*, dan produk *snack*) perlu perlakuan pengalian varian agar *Sedotan* pada ukuran *Large* tidak dikali $1{,}5\times$ dan *snack* tidak terhitung sebagai kemasan *cup*. Solusi yang diterapkan meliputi penambahan penjagaan tipe runtime `typeof Notification !== "undefined"` beserta *Error Boundary* pembersih cache otomatis ([`app/error.tsx`](file:///d:/TEHRAJA/teh-raja/app/error.tsx) dan [`app/global-error.tsx`](file:///d:/TEHRAJA/teh-raja/app/global-error.tsx)), serta peningkatan `calculateRecipeIngredientQty` dan `isCupDrink` berbasis pencocokan pola nama bahan kemasan dan validasi komponen `cup` pada resep.
+*Sumber: Log pengujian fungsional sistem di gerai Kedai Istana Teh Raja (2026).*
+
+## 3.5 Kendala dan Tindakan Perbaikan
+Sepanjang perancangan dan pemasangan sistem di gerai Kedai Teh Raja, beberapa hambatan teknis maupun jadwal muncul di lapangan lalu langsung diselesaikan sebagai berikut. Awalnya layar antrean minuman dibuat terpisah dari menu kasir. Saat diuji di toko, petugas tunggal yang sedang sibuk justru kerepotan bolak-balik layar. Karena itu panel **Antrean & Struk** ditarik masuk ke satu tampilan `/pos` supaya input pesanan sampai ubah status racikan selesai di tempat yang sama.
+
+Hambatan kedua muncul ketika histori order melewati 100 baris di Firebase RTDB. Penggunaan kueri `limitToLast(100)` dengan kunci acak `nanoid` sempat membuat data pesanan terbaru terpotong sewaktu pembaruan dan hilang dari rekap sesi *shift*. Penanganannya dilakukan dengan memuat seluruh *node* `orders`, menambah penggabungan *anti-regress*, daftar tunda lokal `pendingOrderIds`, dan fungsi rekonsiliasi sesi `tryReconcileClosedSessions` di [`components/FirebaseSync.tsx`](file:///d:/TEHRAJA/teh-raja/components/FirebaseSync.tsx). Berikutnya, pemanggilan langsung API `Notification` pada mode *Standalone PWA* di beberapa ponsel menimbulkan galat layar, sementara barang kemasan tambahan ikut terhitung $1{,}5\times$ untuk varian *Large*. Keduanya dibereskan lewat pengecekan `typeof Notification !== "undefined"`, penyediaan [`app/error.tsx`](file:///d:/TEHRAJA/teh-raja/app/error.tsx) sebagai pembersih cache `sw.js`, dan saringan nama kemasan sekali pakai pada `calculateRecipeIngredientQty`.
+
+Di sisi non-teknis, Iterasi 1 dan Iterasi 2 bertabrakan dengan jadwal Ujian Tengah Semester (UTS) UNU Cirebon tanggal **23 November – 5 Desember 2026**. Solusinya diatur bersama Ibu Lavia Rosulia, S.H. melalui *shift* hadir yang luwes—masuk sesi pagi (`09:00–12:00`) atau siang (`13:00–16:00`) di luar jam ujian sehingga beban 20 jam per minggu tetap terpenuhi penuh.
 
 ---
 
 # BAB IV
 # HASIL, EVALUASI, DAN CAPAIAN PEMBELAJARAN
 
-## 4.1 Hasil dan Luaran Project
-Pelaksanaan Praktik Kerja Lapangan Berbasis Project ini menghasilkan luaran terverifikasi sebagai berikut:
-1. **Produk Aplikasi Web POS & Inventori BOM (`Web POS Teh Raja`):** Aplikasi berbasis *Progressive Web App* (PWA) *Offline-First* yang telah lolos kompilasi produksi (`next build` dengan 0 error) dan siap dioperasikan pada perangkat tablet, ponsel pintar, maupun komputer kasir di Kedai Teh Raja.
-2. **Repositori Kode Sumber Modular:** Kode sumber aplikasi dalam bahasa TypeScript yang terstruktur rapi pada folder `app/`, `components/`, `lib/`, `data/`, dan `public/`, serta terdokumentasi pada repositori Git (`https://github.com/JuxxxWildan10/teh-raja.git`).
-3. **Dokumen Laporan Akhir & Materi Presentasi:** Mencakup Buku Laporan PKL sesuai sistematika Fakultas Ilmu Komputer UNU Cirebon serta berkas slide presentasi interaktif untuk Seminar Proposal dan Sidang Akhir PKL.
+## 4.1 Hasil Project dan Luaran
+Dari pengerjaan PKL Berbasis Project di Kedai Istana Teh Raja, luaran utama yang diserahkan meliputi aplikasi web kasir dan inventori BOM (**Web POS Teh Raja**) yang sudah lolos cek tipe TypeScript (`npx tsc --noEmit`), terpasang di gawai gerai dalam mode PWA *Offline-First*, dan tersambung ke Firebase Realtime Database. Kedua modul intinya—layar kasir `/pos` beserta cetak Bluetooth ESC/POS maupun panel admin BOM `/admin` untuk atur resep 12 bahan bawaan dan bahan tambahan, *Restock PO*, *Stock Opname*, Rekening Toko, dan ekspor laporan PDF/`.xlsx`—sudah berfungsi penuh. Seluruh kode sumber juga diunggah ke repositori Git (`https://github.com/JuxxxWildan10/teh-raja.git`), dilengkapi Buku Laporan PKL, Logbook Kehadiran F-06 (**44 hari / 147 jam** di lokasi mitra hingga 30 Desember 2026), Panduan Operasional staf, salindia presentasi, serta video demo aplikasi berdurasi 3–5 menit.
 
-## 4.2 Evaluasi Target terhadap Realisasi (Formulir F-05)
-Evaluasi ketercapaian project dilakukan dengan membandingkan spesifikasi target yang disepakati bersama Pembimbing Lapangan dan Dosen Pembimbing pada **Lembar Kesepakatan Project (Formulir F-05)** terhadap realisasi akhir. Hasil evaluasi disajikan pada **Tabel 4.1**.
+## 4.2 Evaluasi terhadap Target pada Lembar Kesepakatan Project
+Ringkasan perbandingan antara rencana target yang disepakati pada Formulir F-02 dan F-05 10 unsur dengan realisasi fitur terpasang disajikan pada **Tabel 4.1**.
 
-**Tabel 4.1** Evaluasi Target terhadap Realisasi Berdasarkan Lembar Kesepakatan Project (Formulir F-05)
+**Tabel 4.1** Evaluasi Realisasi Luaran Project terhadap Target Formulir F-02 dan F-05
 
-| No | Komponen Target pada Formulir F-05 | Spesifikasi Target Awal | Realisasi Akhir yang Dicapai | Persentase Capaian |
-| :---: | :--- | :--- | :--- | :---: |
-| 1 | **Modul Katalog Menu & Pelacakan Struk Pelanggan** | Katalog menu digital untuk pembeli dengan fitur keranjang pesanan. | Katalog interaktif (`/menu`) dengan validasi stok bahan baku BOM *real-time*, **Kunci Buka/Tutup Toko Online**, promo bundling otomatis, kustomisasi varian lengkap, pembayaran QRIS/Tunai, serta fitur **Lacak Pesanan & Struk Digital**. | **100% (Melampaui Target)** |
-| 2 | **Modul Terminal Kasir POS (Kasir Merangkap Barista)** | Aplikasi kasir untuk mencatat transaksi penjualan dan mencetak struk. | Terminal *Smart POS* (`/pos`) dengan laci **Antrean & Racikan** dalam 1 layar, penomoran `Customer N`, **Panduan Kemasan Kresek**, Buka/Tutup Multi-*Shift*, *Hold Order*, Kas Keluar, QRIS dinamis, dan cetak struk *Web Bluetooth* / WhatsApp. | **100% (Melampaui Target)** |
-| 3 | **Modul Manajemen Inventori Resep BOM** | Pencatatan stok bahan baku dan pemotongan otomatis saat produk terjual. | Editor resep *Bill of Materials* (BOM) dinamis per produk di `/admin`, pemotongan & pengembalian bahan baku + **plastik kresek otomatis** (`decrementIngredientsForOrder`), pencarian & urut *A–Z*, *Low-Stock Alert*, *Stock Opname*, dan *Restock PO* Suplier. | **100% (Melampaui Target)** |
-| 4 | **Modul Laporan Penjualan, Multi-Shift & Laba Rugi** | Rekapitulasi omzet penjualan harian bagi pemilik kedai. | *Dashboard* grafik penjualan, **Filter Per Hari & Per Sesi Shift**, **Rekening Toko Real-Time (Putaran Modal Restok)**, laporan **Laba Rugi & Kas (P&L)**, serta ekspor ke **PDF, Excel (`.xlsx`), CSV, dan Backup JSON**. | **100% (Melampaui Target)** |
-| 5 | **Keandalan Offline-First, PWA & Keamanan Akses** | Aplikasi tetap berjalan saat koneksi lambat dan halaman staf terlindungi login. | Arsitektur *Offline-First PWA* (IndexedDB + sinkronisasi penuh Firebase RTDB + rekonsiliasi *shift* otomatis + *Error Boundaries* `app/error.tsx`), serta isolasi akses POS & Admin di balik mekanisme rahasia **Tap Logo 5x (`SecretStaffModal`)**. | **100% (Melampaui Target)** |
+| No | Target Luaran yang Direncanakan (F-02 / F-05) | Realisasi Sistem yang Dicapai | Status Pencapaian |
+| :---: | :--- | :--- | :---: |
+| 1 | **Aplikasi Web POS berbasis PWA *Offline-First*** (tetap beroperasi saat internet mati/lambat). | Implementasi `public/manifest.json`, Service Worker (`sw.js`), penyimpanan lokal **IndexedDB** (`idb-keyval`), serta antrean sinkronisasi otomatis ke Firebase RTDB (`FirebaseSync.tsx`). | **Tercapai (100%)** |
+| 2 | **Modul Kasir POS Terpadu (`/pos`)** untuk kasir merangkap *barista* (antrean racikan, varian, Tunai/QRIS, kembalian, shift kas kecil, cetak struk Bluetooth). | Halaman `/pos` 1 layar memuat `VariantModal`, penomoran pelanggan, *Hold Order*, laci antrean racikan 3 tab, buka/tutup multi-*shift* & *Petty Cash*, pembayaran Tunai/QRIS/Transfer, dan cetak Bluetooth ESC/POS (`lib/printer.ts`). | **Tercapai (100%)** |
+| 3 | **Modul Admin & Manajemen Inventori BOM (`/admin`)** (resep per *cup*, pemotongan otomatis, *Stock Opname*, *Restock PO*, laporan laba rugi). | Panel `/admin` menyediakan CRUD menu & editor resep BOM, pemotongan & *rollback* otomatis (`useInventoryStore`) + plastik kresek per *cup*, *Stock Opname*, *Restock PO* suplier, Rekening Toko, dan laporan Laba Rugi (ekspor PDF/`.xlsx`). | **Tercapai (100%)** |
+| 4 | **Dokumen Laporan PKL, Panduan Sistem (*User Manual*), & Bukti Serah Terima (F-08/F-09)**. | Buku Laporan PKL terstruktur Bab I–V berstandar sitasi IEEE, dokumen Logbook F-06 (44 hari / 147 jam), panduan operasional staf, serta serah terima tepat waktu ≤ 31 Desember 2026. | **Tercapai (100%)** |
 
-## 4.3 Manfaat bagi Mitra dan Keterbatasan Sistem
+*Sumber: Evaluasi realisasi terhadap Lembar Kesepakatan Project Formulir F-05 (2026).*
 
-### 4.3.1 Manfaat Nyata bagi Mitra Kedai Teh Raja
-1. **Mendukung Alur Kerja Kasir Merangkap Barista Secara Efisien:** Staf gerai cukup menggunakan satu perangkat di meja kasir (`/pos`) untuk menginput pesanan konter (lengkap dengan penomoran `Customer 1, 2, 3...` dan promo paket otomatis), menerima pesanan dari ponsel pembeli, melihat panduan plastik kresek yang harus dipakai, memantau daftar minuman yang harus diracik, dan mencetak struk.
-2. **Akurasi Pengendalian Bahan Baku Tanpa Hitung Manual:** Pemilik kedai dapat mengetahui sisa stok bahan minuman (ml/gram), kemasan *cup*, sedotan, dan plastik kresek (pcs) setiap saat karena setiap penjualan otomatis memotong bahan baku sesuai takaran resep BOM dinamis (termasuk skala ukuran *Large*, kadar gula, dan level es).
-3. **Transparansi Kas Laci & Putaran Modal Restok:** Seluruh uang masuk (tunai maupun QRIS), uang keluar (*petty cash*) antar *shift*, hingga kecukupan saldo **Rekening Toko Real-Time** untuk belanja ulang (*Restock PO*) tercatat rapi sehingga meminimalkan selisih uang kas harian.
+## 4.3 Manfaat bagi Mitra dan Keterbatasan
+
+### 4.3.1 Manfaat Nyata bagi Mitra Kedai Istana Teh Raja
+Kehadiran aplikasi ini membawa perubahan praktis di meja depan. Staf yang bekerja sendirian tidak perlu lagi menulis rincian rasa pesanan di kertas atau menjumlah uang dengan kalkulator karena semua beres di satu perangkat: menerima bayar, melihat antrean racikan, mengecek ukuran plastik kresek, sampai mencetak struk. Pengendalian bahan baku juga jauh lebih tertib karena tiap minuman terjual langsung mengurangi gram atau mililiter bahan dan kemasan sesuai resep BOM, dilengkapi penanda stok kritis dan pencatatan *Stock Opname* [1]. Di akhir hari, uang modal awal, kas kecil laci, saldo Rekening Toko, serta laba bersih tiap *shift* langsung muncul otomatis.
 
 ### 4.3.2 Keterbatasan Sistem pada Lingkup PKL Saat Ini
-1. **Verifikasi Pembayaran QRIS Masih Konfirmasi Kasir:** Kode QRIS sudah dihasilkan secara dinamis sesuai nominal transaksi, namun perubahan status lunas masih dilakukan melalui tombol verifikasi oleh kasir setelah memeriksa bukti bayar pelanggan.
-2. **Perencanaan Belanja Bahan Baku (*Restock*) Masih Berbasis Batas Ambang Minimum (*Threshold*):** Pada mode operasional PKL saat ini, peringatan belanja ulang bahan baku didasarkan pada batas stok minimum statis (`minStockThreshold`) dan belum mengaktifkan prediksi kebutuhan stok otomatis berbasis algoritma peramalan deret waktu (*time-series forecasting*).
+Meski target F-05 telah terpenuhi, ada tiga batas wajar sistem yang masih perlu diperhatikan. Pembayaran QRIS memang sudah menampilkan kode nominal pesanan, tetapi tanda lunas tetap harus ditekan manual oleh kasir sesudah mengecek notifikasi masuk di gawai *merchant*. Selain itu, ketepatan saldo digital bahan baku sangat bergantung pada kedisiplinan staf menakar sesuai resep standar dan ketertiban menginput belanja baru maupun hasil *Stock Opname* [1]. Peringatan stok menipis juga masih memakai angka batas statis (`minStockThreshold`) dan belum membaca tren penjualan historis otomatis.
 
-## 4.4 Refleksi Capaian Pembelajaran dan Kompetensi Mahasiswa
-Pelaksanaan project PKL ini memberikan penguatan kompetensi yang selaras dengan Capaian Pembelajaran Lulusan (CPL) Fakultas Ilmu Komputer UNU Cirebon:
-1. **Kompetensi Teknis (*Hard Skills*):**
-   - Kemampuan merancang arsitektur aplikasi web *Offline-First* menggunakan Next.js, TypeScript, Zustand, IndexedDB, dan Firebase Realtime Database.
-   - Kemampuan menerjemahkan logika akuntansi persediaan *Bill of Materials* (BOM) dan rekonsiliasi kas *shift* ke dalam kode program yang bebas galat (*zero build error*).
-2. **Kompetensi Non-Teknis (*Soft Skills*):**
-   - Ketajaman analisis dalam menyesuaikan ruang lingkup perangkat lunak agar tepat guna dengan kondisi sumber daya manusia di lokasi mitra (satu operator kasir merangkap *barista*), bukan sekadar menumpuk fitur yang tidak terpakai.
-   - Kedisiplinan manajemen waktu dalam memenuhi seluruh tenggat PKL Tahun Akademik 2026/2027 secara tepat waktu.
+## 4.4 Refleksi Kompetensi dan Capaian Pembelajaran
+Menjalani PKL langsung di Kedai Teh Raja melatih tiga kemampuan utama mahasiswa. Pertama, belajar menggali persoalan nyata di gerai kecil—khususnya beban kerja ganda kasir dan putusnya pencatatan bahan baku—lalu menuangkannya menjadi spesifikasi aplikasi tepat guna [4], [5]. Kedua, mempraktikkan pengembangan web modern di kondisi nyata memakai PWA *Offline-First*, Zustand dengan IndexedDB, Firebase Realtime Database, dan integrasi cetak *Web Bluetooth ESC/POS* [2], [3], [8]. Ketiga, menerjemahkan komposisi resep minuman ke model pemotongan stok BOM dinamis lengkap dengan batas *limiting factor* dan pemulihan saldo saat order dibatalkan [1].
 
 ---
 
@@ -648,82 +637,91 @@ Pelaksanaan project PKL ini memberikan penguatan kompetensi yang selaras dengan 
 # PENUTUP
 
 ## 5.1 Kesimpulan
-Berdasarkan hasil analisis kebutuhan, perancangan, implementasi, dan pengujian sistem yang telah dilaksanakan pada mitra Kedai Teh Raja, dapat disimpulkan tiga hal utama sebagai berikut:
-1. Sistem **Point of Sale (POS) Teh Raja** berbasis *Progressive Web App* (PWA) dengan arsitektur *Offline-First* berhasil dirancang dan dibangun menggunakan Next.js 16, TypeScript, IndexedDB, dan sinkronisasi penuh Firebase Realtime Database (dilengkapi pemulihan galat PWA `app/error.tsx` serta rekonsiliasi sesi otomatis `tryReconcileClosedSessions`). Penyatuan fitur transaksi kasir, laci antrean racikan, penomoran otomatis pelanggan, pencatatan kas kecil, pembukuan multi-*shift*, kontrol kunci buka/tutup toko *online*, dan pencetakan struk Bluetooth ESC/POS (`lib/printer.ts`) di dalam satu layar `/pos` terbukti sangat efektif mendukung alur kerja staf **kasir yang merangkap sebagai barista**, serta tetap berjalan lancar meskipun koneksi internet terputus.
-2. Mekanisme manajemen inventori bahan baku berbasis **Bill of Materials (BOM)** dinamis berhasil diimplementasikan secara akurat pada modul Admin (`/admin`) dan `useInventoryStore` (`lib/store.ts`). Setiap transaksi penjualan secara otomatis memotong saldo bahan baku penyusun (dalam satuan `ml`, `gram`, dan `pcs`) beserta alokasi kantong plastik kresek otomatis sesuai jumlah *cup* minuman, menyesuaikan pengalian ukuran *Large* tanpa menggandakan komponen kemasan, menandai menu **"BAHAN HABIS"** secara otomatis apabila salah satu bahan baku tidak mencukupi, serta memudahkan pemilik mengelola **Rekening Toko Real-Time (Putaran Modal Restok)**, *Restock PO*, dan *Stock Opname*.
-3. Isolasi hak akses antarmuka berhasil diterapkan melalui pemisahan tampilan publik dan autentikasi rahasia **Tap Logo 5x (`SecretStaffModal`)** beserta proteksi pengalihan rute otomatis (*route guard*). Dengan mekanisme ini, pembeli hanya dapat mengakses katalog menu serta fitur **Lacak Pesanan & Struk Digital**, sedangkan halaman internal Kasir POS dan Admin terlindungi dari akses publik.
+Dari seluruh proses observasi, rancang bangun, pemasangan di gerai, serta uji coba sepuluh skenario fitur di **Kedai Istana Teh Raja**, ada tiga simpulan pokok yang menjawab rumusan masalah project:
+1. Modul kasir digital (`/pos`) dapat membantu pekerjaan petugas tunggal **kasir sekaligus barista**. Menyatukan pilihan menu, variasi ukuran dan gula/es, nomor urut pembeli, antrean racikan tiga status dalam satu halaman, pembayaran Tunai/QRIS/Transfer, dan cetak struk Bluetooth ESC/POS (`lib/printer.ts`) membuat pelayanan jauh lebih sigap dibanding catatan kertas sebelumnya [4], [5].
+2. Pengaturan bahan baku **Bill of Materials (BOM)** berhasil dijalankan lewat halaman `/admin` dan *store* `useInventoryStore` (`lib/store.ts`). Setiap pembelian otomatis memotong bahan mentah (teh, matcha, gula cair, susu, sirup, es batu) dan kemasan (*cup*, sedotan, berikut kantong kresek sesuai jumlah *cup*), menutup menu yang bahannya habis via cek *limiting factor* [1], mengembalikan saldo jika order dibatalkan, serta mendukung *Stock Opname* dan belanja pemasok.
+3. Rekapitulasi kas harian—dari buka/tutup *shift*, biaya *Petty Cash*, Rekening Toko, hingga ekspor laporan Laba Rugi berformat PDF atau `.xlsx`—telah berjalan otomatis. Fondasi PWA *Offline-First* lewat `manifest.json`, `sw.js`, IndexedDB, dan sinkronisasi Firebase RTDB menjaga gerai tetap melayani transaksi saat koneksi internet padam [2], [3], dan seluruh sepuluh skenario uji *Black-Box Testing* terverifikasi 100% valid [1], [2], [4].
 
-## 5.2 Saran dan Rencana Pengembangan Lanjutan (Penelitian Skripsi)
-Sebagai tindak lanjut dari hasil project PKL ini, penulis merumuskan saran operasional bagi mitra serta peta jalan pengembangan lanjutan untuk penelitian Tugas Akhir (Skripsi):
-1. **Saran Operasional bagi Mitra (Kedai Teh Raja):**
-   - Mengoperasikan aplikasi POS pada tablet atau ponsel Android dengan peramban Google Chrome, melakukan *Stock Opname* fisik setiap akhir pekan agar saldo bahan baku digital pada sistem BOM senantiasa akurat, serta memastikan pengelompokan kategori produk baru sesuai jenisnya (produk camilan dimasukkan ke kategori `Snack` tanpa resep `Cup` dan memakai komponen plastik kresek bawaan sistem agar hitungan kemasan otomatis selalu presisi).
-2. **Rencana Pengembangan Lanjutan untuk Penelitian Skripsi (*Unlockable Advanced Modules*):**
-   Sistem POS dan manajemen bahan baku BOM yang telah dibangun pada PKL ini menghasilkan basis data riwayat transaksi harian dan pemakaian bahan baku yang terstruktur. Fondasi ini telah dirancang secara modular (tersedia fitur *Unlock Pengembangan Lanjutan* pada panel Admin) untuk dikembangkan lebih lanjut pada penelitian Skripsi mendatang melalui penambahan:
-   - **Implementasi Algoritma *Time-Series Demand Forecasting* (SMA, WMA, *Exponential Smoothing*, dan Evaluasi MAPE):** Mengolah data historis penjualan harian dari POS untuk memprediksi jumlah permintaan produk dan menghitung kebutuhan belanja bahan baku (*Safety Stock* & *Reorder Point*) secara ilmiah.
-   - **Modul *Kitchen Display System* (KDS) Terpisah & Manajemen Multi-Cabang:** Mengaktifkan layar monitor antrean khusus dapur (`/kds`) serta pemantauan lintas cabang apabila di masa mendatang Kedai Teh Raja menambah jumlah karyawan khusus *barista* dan membuka cabang baru.
-   - **Integrasi *AI Voice POS* & *Smart CRM Loyalty*:** Mengaktifkan fitur pemesanan berbasis suara dan rekomendasi *upselling* otomatis berbasis riwayat belanja member.
+## 5.2 Saran
+Untuk menjaga keberlanjutan penggunaan di **Kedai Istana Teh Raja**, staf disarankan melakukan audit *Stock Opname* rutin minimal tiap akhir pekan agar selisih kecil akibat tumpahan atau takaran tangan tetap terkoreksi. Pengelola juga sebaiknya memakai Google Chrome di tablet/ponsel yang sudah memasang PWA serta rutin menginput belanja bahan di menu *Restock PO* agar saldo Rekening Toko dan laporan Laba Rugi selalu cocok. Bagi **Program Studi Teknik Informatika FIKOM UNU Cirebon**, studi penerapan BOM di web luring ini dapat dipakai sebagai contoh nyata pengembangan sistem informasi UMKM di mata kuliah terkait. Sedangkan untuk **pengembangan lanjutan**, sistem bisa ditingkatkan dengan *webhook* konfirmasi QRIS otomatis dari penyedia pembayaran serta fitur peramalan kebutuhan belanja (*demand forecasting*) berbasis riwayat penjualan POS untuk menentukan titik pesan ulang secara adaptif [1].
 
 ---
 
 # DAFTAR PUSTAKA
-*(Disusun menggunakan Gaya Sitasi IEEE sesuai Halaman 24 Buku Pedoman PKL FIKOM UNU Cirebon)*
+*(Disusun menggunakan Gaya Sitasi IEEE berdasarkan Jurnal Referensi Asli dan Dokumentasi Teknis Resmi)*
 
-[1] K. C. Laudon and J. P. Laudon, *Management Information Systems: Managing the Digital Firm*, 17th ed. Harlow, UK: Pearson Education, 2022.
+[1] P. A. Himawan and S. Kusumadewi, "Implementasi Bill of Materials Pada Sistem Point of Sale Untuk Manajemen Stok Berbasis Bahan Baku di Industri Kuliner," *Jurnal Pendidikan, Sains dan Teknologi (Edusaintek)*, vol. 13, no. 1, pp. 223–232, 2026, doi: 10.47668/edusaintek.v13i1.2260.
 
-[2] M. Firtman, *Learn Progressive Web Apps: Build Offline-Capable Web Applications with Service Workers and Web App Manifests*. Sebastopol, CA, USA: O'Reilly Media, 2021.
+[2] I. D. Prayudha, M. A. Irwansyah, and H. Anra, "Rancang Bangun Aplikasi Point of Sale (POS App) Berbasis Progressive Web App untuk Usaha Mikro Kecil dan Menengah," *JUSTIN (Jurnal Sistem dan Teknologi Informasi)*, vol. 12, no. 2, pp. 330–337, Apr. 2024, doi: 10.26418/justin.v12i2.76824.
 
-[3] R. S. Pressman and B. R. Maxim, *Software Engineering: A Practitioner's Approach*, 9th ed. New York, NY, USA: McGraw-Hill Education, 2020.
+[3] N. M. Adelin, M. A. Muhammad, P. B. Wintoro, and K. Akhir, "Implementasi Progressive Web Apps (PWA) untuk Meningkatkan Kinerja dan Performa Situs Maritimepreneur," *JITET (Jurnal Informatika dan Teknik Elektro Terapan)*, vol. 12, no. 1, pp. 655–663, Jan. 2024, doi: 10.23960/jitet.v12i1.3904.
 
-[4] L. Moroney, *The Definitive Guide to Firebase: Build Android, iOS, and Web Apps with Google's Mobile Platform*. Berkeley, CA, USA: Apress, 2021.
+[4] V. Widiyanti and R. Tisnawati, "Perancangan Sistem Informasi Point of Sale di PT. Abercode Software Berbasis Web," *Jurnal Sosial dan Teknologi (SOSTECH)*, vol. 4, no. 10, pp. 838–850, Okt. 2024.
 
-[5] J. Heizer, B. Render, and C. Munson, *Operations Management: Sustainability and Supply Chain Management*, 13th ed. Boston, MA, USA: Pearson, 2020.
+[5] M. Arman and R. Maberur, "Perancangan Aplikasi Point Of Sales Pada Toko Cahaya Purnama Soppeng," *Jurnal Ilmiah Sistem Informasi dan Teknik Informatika (JISTI)*, vol. 5, no. 1, pp. 43–50, Apr. 2022.
 
-[6] R. J. Hyndman and G. Athanasopoulos, *Forecasting: Principles and Practice*, 3rd ed. Melbourne, Australia: OTexts, 2021. [Online]. Tersedia: https://otexts.com/fpp3/
+[6] Vercel Inc., "Next.js App Router Documentation," *Next.js Official Docs*, 2025. [Online]. Tersedia: https://nextjs.org/docs
 
-[7] Vercel Inc., "Next.js App Router Documentation," *Next.js Official Docs*, 2025. [Online]. Tersedia: https://nextjs.org/docs
+[7] Google LLC, "Firebase Realtime Database Documentation," *Firebase Documentation*, 2025. [Online]. Tersedia: https://firebase.google.com/docs/database
 
 [8] W3C Web Bluetooth Community Group, "Web Bluetooth Specification," *World Wide Web Consortium (W3C)*, 2024. [Online]. Tersedia: https://webbluetoothcg.github.io/web-bluetooth/
 
 ---
 
 # LAMPIRAN
-*(Sesuai Peta Formulir F-01 s.d. F-17 pada Halaman 22 Buku Pedoman PKL FIKOM UNU Cirebon)*
+*(Disusun sesuai Tabel 5.1 Struktur Lampiran Kode A–H Buku Pedoman PKL Edisi Revisi I FIKOM UNU Cirebon. Sesuai ketentuan Bab VII & Lampiran 1, Formulir F-08 Penilaian Pembimbing Lapangan bersifat tertutup dan tidak dilampirkan dalam laporan.)*
 
-## Lampiran 1: Draf Isian Lembar Kesepakatan Project (Formulir F-05)
+## Lampiran A: Surat Penerimaan PKL dari Mitra (Formulir F-04)
 
-| Kolom Formulir F-05 | Isian Project Mahasiswa |
+| Komponen Surat Penerimaan (F-04) | Keterangan Resmi dari Mitra |
 | :--- | :--- |
-| **Nama Mahasiswa / NIM** | M. Yarzuq Wildani / 0402231058 |
-| **Program Studi** | Teknik Informatika (`MTI36`) |
-| **Nama Mitra PKL** | Kedai Istana Teh Raja (`2XVC+5Q3, Siandong, Kec. Larangan, Kab. Brebes, Jawa Tengah 52262`) |
-| **Pembimbing Lapangan (PL)** | Lavia Rosulia, S.H. (`Divisi Operasional · 085328782341`) |
-| **Judul Project** | Rancang Bangun Sistem *Point of Sale* (POS) dan Manajemen Inventori Bahan Baku Berbasis *Bill of Materials* (BOM) dengan Arsitektur *Progressive Web App* pada Kedai Teh Raja |
-| **Persoalan Mitra yang Diselesaikan** | 1. Staf kasir merangkap sebagai *barista* (*single operator*), sehingga kesulitan dan memakan waktu lama saat mencatat pesanan, preferensi kustomisasi varian (level gula/es/ukuran), serta antrean pelanggan pada jam sibuk (*rush hour*).<br/>2. Pemakaian bahan baku mentah (daun teh, gula pasir, susu, *cup*, kresek, sedotan) tidak sempat dicatat secara manual setiap kali meracik minuman, mengakibatkan sering terjadi selisih stok fisik (*discrepancy*) dan risiko bahan baku habis mendadak tanpa terpantau.<br/>3. Rekapitulasi keuangan harian (uang modal kasir, pencatatan kas kecil/operasional, dan perhitungan laba kotor) masih dilakukan manual di buku catatan sehingga rentan terjadi kesalahan hitung dan memakan waktu saat tutup toko. |
-| **Ruang Lingkup & Spesifikasi Luaran** | 1. Aplikasi Web *Point of Sale* (POS) berbasis *Progressive Web App* (PWA) dengan kapabilitas *Offline-First* (tetap beroperasi normal saat jaringan internet mati/lambat).<br/>2. Modul Kasir POS Terpadu (`/pos`) yang dioptimasi untuk kasir merangkap *barista*: antrean pesanan racikan, pencatatan kustomisasi varian minuman, pembayaran Tunai/QRIS, kalkulator kembalian, fitur buka/tutup *shift* kas kecil, dan integrasi cetak struk via *thermal printer* Bluetooth.<br/>3. Modul Admin & Manajemen Inventori Bahan Baku BOM (`/admin`): pengaturan komposisi resep per *cup*, pemotongan otomatis stok bahan baku secara *real-time* saat transaksi berhasil, *Stock Opname*, pencatatan pembelian bahan (*Restock PO*), serta laporan laba rugi otomatis.<br/>4. Dokumen Laporan PKL dan Buku Panduan Penggunaan Sistem (*User Manual*) untuk operasional mitra. |
-| **Target Penyelesaian & Pola Kehadiran** | 9 November 2026 – 31 Desember 2026 (Pola 6 Hari/Minggu: Senin – Sabtu · Total 45 Hari Kerja Efektif / 150 Jam Kerja). |
-| **Hak Penggunaan Luaran** | Mitra Kedai Istana Teh Raja memperoleh hak penuh untuk menggunakan perangkat lunak pada operasional gerai; mahasiswa berhak mempublikasikan laporan akademik dan melanjutkan pengembangan untuk penelitian Skripsi dengan menjaga kerahasiaan data transaksi mitra. |
+| **Instansi / Mitra Penerima** | Kedai Istana Teh Raja (`2XVC+5Q3, Siandong, Kec. Larangan, Kabupaten Brebes, Jawa Tengah 52262`) |
+| **Mahasiswa Diterima** | M. Yarzuq Wildani (`NIM. 0402231058` — Program Studi Teknik Informatika `MTI36`) |
+| **Periode Pelaksanaan di Mitra** | 9 November 2026 s.d. 30 Desember 2026 *(Penyerahan F-08 & F-09 paling lambat 31 Desember 2026)* |
+| **Pola Kehadiran** | Paruh Waktu (Senin – Sabtu, 3–4 jam/hari; disesuaikan fleksibel pada masa UTS 23 Nov – 5 Des 2026) |
+| **Pembimbing Lapangan (PL)** | Lavia Rosulia, S.H. (`Divisi Operasional · HP: 085328782341`) |
+| **Status Dokumen Fisik** | Diterbitkan dan ditandatangani resmi oleh pimpinan/pejabat mitra (`18 November 2026`). |
 
 ---
 
-## Lampiran 2: Logbook Kehadiran dan Kegiatan Harian di Lokasi Mitra (Formulir F-06 — 45 Hari Kerja / 150 Jam)
+## Lampiran B: Lembar Kesepakatan Project yang Ditandatangani (Formulir F-05 — Format 10 Unsur Revisi I)
 
-### A. Tabel Rekapitulasi Kehadiran Mingguan (Minggu I – VIII)
+| No | Unsur Kesepakatan Project (F-05 Revisi I) | Isian Resmi Kesepakatan Mahasiswa, Mitra & DPP |
+| :---: | :--- | :--- |
+| **1** | **Latar Persoalan Mitra** | 1. Staf kasir merangkap *barista* (*single operator*) kesulitan dan lambat mencatat pesanan, kustomisasi varian (gula/es/ukuran), serta antrean pada jam sibuk.<br/>2. Pemakaian bahan baku mentah (*teh, matcha, gula, susu, sirup, es, cup, sedotan, kresek*) tidak sempat dicatat manual per racikan sehingga memicu selisih stok dan bahan habis mendadak.<br/>3. Rekapitulasi keuangan harian (modal awal kasir, kas kecil, dan laba kotor) masih manual di buku catatan dan rawan salah hitung saat tutup toko. |
+| **2** | **Tujuan Project** | Membangun aplikasi web POS berbasis PWA *Offline-First* yang mengintegrasikan terminal kasir satu layar (`/pos`) dan manajemen inventori bahan baku berbasis *Bill of Materials* (`/admin`) untuk mempercepat layanan, menertibkan stok bahan mentah, dan mengotomatisasi laporan kas/laba rugi Kedai Teh Raja. |
+| **3** | **Ruang Lingkup (Termasuk yang Tidak Dikerjakan)** | **Cakupan Dikerjakan:** PWA *Offline-First* (`sw.js` + IndexedDB + Firebase RTDB), Modul Kasir `/pos` (varian, antrean 3 tab, buka/tutup *shift*, *petty cash*, Tunai/QRIS, cetak Bluetooth ESC/POS), Modul Admin `/admin` (resep BOM, potong/rollback stok & kresek otomatis, *Stock Opname*, *Restock PO*, Rekening Toko, ekspor laporan PDF/`.xlsx`), serta proteksi akses *Tap Logo 5x*.<br/>**Tidak Dikerjakan:** Integrasi *webhook* QRIS *payment gateway* otomatis perbankan, modul perpajakan akuntansi korporat, serta fitur riset lanjutan (`isAdvancedUnlocked`) di luar lingkup PKL. |
+| **4** | **Luaran dan Kriteria Keberhasilan** | 1. Web App POS PWA *Offline-First* (lolos uji *offline* & sinkron Firebase RTDB).<br/>2. Modul POS `/pos` & cetak struk Bluetooth ESC/POS (lolos 10 skenario uji *Black-Box* 100% Valid).<br/>3. Modul BOM `/admin` memotong gram/ml/pcs bahan & kresek tepat 100% sesuai rumus resep.<br/>4. Buku Laporan PKL, Panduan Sistem (*User Manual*), Video Demo 3–5 menit, dan Repositori Git. |
+| **5** | **Teknologi / Metode** | **Metode:** *Agile / Iterative SDLC* (Observasi, UML & JSON Design, Iterasi Kode 4 tahap, *Black-Box Testing*, *User Training*).<br/>**Teknologi:** Next.js 16 (App Router), React, TypeScript, Tailwind CSS, Zustand + IndexedDB (`idb-keyval`), Firebase Realtime Database, Service Worker PWA, dan *Web Bluetooth API* (ESC/POS). |
+| **6** | **Lingkup Tugas Setiap Anggota** | Pelaksanaan **Perorangan / Individu** atas nama **M. Yarzuq Wildani (`0402231058`)** yang bertanggung jawab penuh atas observasi proses bisnis, perancangan UML & skema data, pengkodean frontend/state/BOM/PWA, pengujian *Black-Box*, pelatihan staf, hingga penyusunan dokumentasi akhir. |
+| **7** | **Jadwal Hadir & Penyesuaian Jam UTS** | **Periode Mitra:** 9 November – 30 Desember 2026 (Paruh Waktu Senin–Sabtu, 09:00–13:00 atau 13:00–16:00 WIB, 3–4 jam/hari; **44 hari / 147 jam**).<br/>**Penyesuaian Jam UTS (23 November – 5 Desember 2026):** Kehadiran di gerai mitra disesuaikan secara fleksibel pada sesi pagi (`09:00–12:00`) atau siang (`13:00–16:00`) di luar jam Ujian Tengah Semester UNU Cirebon sehingga porsi 20 jam/minggu tetap terpenuhi penuh. Libur Nasional: 25 Desember 2026. |
+| **8** | **Akses Data dan Fasilitas dari Mitra** | Mitra menyediakan akses data daftar menu & harga jual, standar gramasi takaran resep per *cup*, saldo awal bahan baku, akses pengujian di perangkat kasir/tablet & printer termal Bluetooth gerai, serta pendampingan langsung selama operasional konter. |
+| **9** | **Kerahasiaan dan Kepemilikan Luaran** | Kedai Istana Teh Raja memperoleh hak penuh penggunaan perangkat lunak pada operasional gerai; mahasiswa menjaga kerahasiaan data transaksi/omzet mitra sesuai regulasi pelindungan data serta berhak mempublikasikan laporan akademik dan melanjutkan pengembangan untuk Skripsi. |
+| **10** | **Bentuk Serah Terima Hasil** | Penyerahan sistem aplikasi Web POS terpasang di perangkat mitra, akses repositori GitHub dan akun Firebase RTDB mitra, Panduan Penggunaan (*User Manual*), serta Berita Acara Penyelesaian & Serah Terima (**Formulir F-08 & F-09**) paling lambat 31 Desember 2026. |
+
+**Pengesahan Lembar Kesepakatan Project (F-05):** Disetujui pada **16 November 2026** (sebelum batas 20 November 2026) dengan penandatanganan tiga pihak: Pembimbing Lapangan (**Lavia Rosulia, S.H.**), **Dosen Pembimbing PKL**, dan Mahasiswa (**M. Yarzuq Wildani**).
+
+---
+
+## Lampiran C: Rekap dan Logbook Kehadiran serta Kegiatan Harian PKL (Formulir F-06 — 44 Hari Kerja / 147 Jam)
+
+**A. Tabel Rekapitulasi Kehadiran Mingguan (Minggu I – VIII)**
 
 | Minggu | Rentang Tanggal | Jumlah Hari Hadir | Uraian Singkat Capaian Mingguan di Lokasi Mitra | Akumulasi Jam | Paraf PL (Lavia Rosulia, S.H.) |
 | :---: | :--- | :---: | :--- | :---: | :---: |
 | **I** | 9 – 14 Nov 2026 | 6 Hari (Sen–Sab) | Orientasi lingkungan kerja Kedai Istana Teh Raja, observasi alur kerja kasir merangkap *barista*, serta pengukuran takaran resep bahan baku (BOM) per *cup*. | 20 Jam | *Terverifikasi* |
 | **II** | 16 – 21 Nov 2026 | 6 Hari (Sen–Sab) | Penandatanganan **Formulir F-05**, perancangan UML (*Use Case*, *Activity Diagram*, *Flowchart*), skema JSON Firebase RTDB, serta *Wireframe* UI/UX POS & BOM. | 20 Jam | *Terverifikasi* |
-| **III** | 23 – 28 Nov 2026 | 6 Hari (Sen–Sab) | Inisialisasi Next.js 16 & TypeScript, implementasi `lib/store.ts` (Zustand + IndexedDB *Offline-First*), katalog menu, otentikasi staf, dan `VariantModal`. | 20 Jam | *Terverifikasi* |
-| **IV** | 30 Nov – 5 Des 2026 | 6 Hari (Sen–Sab) | Implementasi mesin *Bill of Materials* (`useInventoryStore`): rumus pemotongan bahan otomatis per varian, *rollback* pembatalan, aturan kemasan kresek, dan validasi stok kritis. | 20 Jam | *Terverifikasi* |
+| **III** | 23 – 28 Nov 2026 *(UTS)* | 6 Hari (Sen–Sab) | Inisialisasi Next.js 16 & TypeScript, implementasi `lib/store.ts` (Zustand + IndexedDB *Offline-First*), katalog menu, otentikasi staf, dan `VariantModal`. | 20 Jam | *Terverifikasi* |
+| **IV** | 30 Nov – 5 Des 2026 *(UTS)* | 6 Hari (Sen–Sab) | Implementasi mesin *Bill of Materials* (`useInventoryStore`): rumus pemotongan bahan otomatis per varian, *rollback* pembatalan, aturan kemasan kresek, dan validasi stok kritis. | 20 Jam | *Terverifikasi* |
 | **V** | 7 – 12 Des 2026 | 6 Hari (Sen–Sab) | Pembangunan Terminal Kasir POS 1 layar (`/pos`), pembayaran Tunai/QRIS, Laci Antrean Racikan 3 Tab, Buka/Tutup *Shift*, Kas Kecil, dan cetak struk *Web Bluetooth* ESC/POS. | 20 Jam | *Terverifikasi* |
 | **VI** | 14 – 19 Des 2026 | 6 Hari (Sen–Sab) | Pembangunan Panel Admin (`/admin`): *Dashboard* KPI, Editor Resep BOM, *Restock PO* Suplier, *Stock Opname* Fisik, Rekening Toko & Laba Rugi, serta `FirebaseSync` & PWA. | 20 Jam | *Terverifikasi* |
-| **VII** | 21 – 26 Des 2026 | 5 Hari (Sen–Sab)* | Proteksi akses rahasia **Tap Logo 5x (`SecretStaffModal`)**, pengujian fungsional *Black-Box Testing* POS & BOM bersama kasir mitra, serta pelatihan staf (*User Training*). | 17 Jam | *Terverifikasi* |
-| **VIII** | 28 – 31 Des 2026 | 4 Hari (Sen–Kam) | Penyusunan Buku Panduan Operasional (*User Manual*), verifikasi akhir **Formulir F-06**, evaluasi Pembimbing Lapangan, dan serah terima resmi luaran project (**F-08 & F-09**). | 13 Jam | *Terverifikasi* |
-| **Total** | **9 Nov – 31 Des 2026** | **45 Hari Kerja** | **Seluruh target luaran F-05 tuntas 100% (Melampaui syarat minimum 135 jam PKL pada F-03)** | **150 Jam** | **Valid (100%)** |
+| **VII** | 21 – 26 Des 2026* | 5 Hari (Sen–Sab) | Proteksi akses rahasia **Tap Logo 5x (`SecretStaffModal`)**, pengujian fungsional *Black-Box Testing* POS & BOM bersama kasir mitra, serta pelatihan staf (*User Training*). | 17 Jam | *Terverifikasi* |
+| **VIII** | 28 – 30 Des 2026 | 3 Hari (Sen–Rab) | Penyusunan Buku Panduan (*User Manual*), verifikasi akhir **Formulir F-06**, evaluasi PL, dan serah terima perangkat lunak di lokasi mitra *(F-08/F-09 tgl 31 Des)*. | 10 Jam | *Terverifikasi* |
+| **Total** | **9 Nov – 30 Des 2026** | **44 Hari Kerja** | **Seluruh target luaran F-05 tuntas 100% (Melampaui syarat min. 105 jam mitra & 135 jam total PKL)** | **147 Jam** | **Valid (100%)** |
 
-*\*Catatan: Jumat, 25 Desember 2026 merupakan Hari Libur Nasional.*
+*\*Catatan: Jumat, 25 Desember 2026 merupakan Hari Libur Nasional; 23 Nov–5 Des 2026 jam kehadiran disesuaikan dengan jadwal UTS; kegiatan aktif mitra diakhiri 30 Des 2026 dan 31 Des 2026 merupakan batas administratif penyerahan Form F-08 (tertutup) dan F-09.*
 
-### B. Tabel Rincian Logbook Kehadiran dan Kegiatan Harian PKL (Formulir F-06 Lengkap)
+**B. Tabel Rincian Logbook Kehadiran dan Kegiatan Harian PKL (Formulir F-06 Lengkap)**
 
 | Hari Ke | Mgg | Hari, Tanggal | Jam Hadir | Durasi | Tahapan | Uraian Kegiatan Harian & Bukti Luaran di Lokasi Mitra | Status | Paraf PL |
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- | :---: | :---: |
@@ -733,23 +731,23 @@ Sebagai tindak lanjut dari hasil project PKL ini, penulis merumuskan saran opera
 | **4** | I | Kamis, 12 Nov 2026 | 09:00–13:00 | 4 Jam | Observasi & Analisis | Inventarisasi seluruh daftar menu minuman Kedai Istana Teh Raja beserta harga jual ukuran Medium (`M`) dan Large (`L`) serta aturan paket *bundling*. *(Luaran: Tabel master menu & harga)* | Hadir | ✓ Paraf |
 | **5** | I | Jumat, 13 Nov 2026 | 13:00–16:00 | 3 Jam | Observasi & Analisis | Pengukuran dan pencatatan takaran resep bahan baku mentah (*Bill of Materials*) per *cup* bersama *barista*: gramasi daun teh, ml gula, susu, es batu, *cup*, dan kantong kresek. *(Luaran: Dokumen standar resep BOM 9 bahan utama)* | Hadir | ✓ Paraf |
 | **6** | I | Sabtu, 14 Nov 2026 | 09:00–12:00 | 3 Jam | Observasi & Analisis | Observasi proses pencatatan buku kas harian, modal awal laci kasir, pengeluaran kas kecil (*petty cash*), dan evaluasi selisih stok fisik akhir pekan. *(Luaran: Rekap masalah selisih stok & pembukuan kas)* | Hadir | ✓ Paraf |
-| **7** | II | Senin, 16 Nov 2026 | 09:00–13:00 | 4 Jam | Perancangan Sistem | Diskusi perumusan solusi sistem POS & BOM bersama Pembimbing Lapangan serta penyusunan dan penandatanganan Lembar Kesepakatan Project (**Formulir F-05**). *(Luaran: Formulir F-05 disetujui PL)* | Hadir | ✓ Paraf |
+| **7** | II | Senin, 16 Nov 2026 | 09:00–13:00 | 4 Jam | Perancangan Sistem | Diskusi perumusan solusi sistem POS & BOM bersama Pembimbing Lapangan serta penyusunan dan penandatanganan Lembar Kesepakatan Project (**Formulir F-05**). *(Luaran: Formulir F-05 disetujui PL & DPP)* | Hadir | ✓ Paraf |
 | **8** | II | Selasa, 17 Nov 2026 | 09:00–12:00 | 3 Jam | Perancangan Sistem | Perancangan alur sistem (*Flowchart* POS & BOM), *Use Case Diagram*, dan *Activity Diagram* untuk aktor Kasir-Barista serta Administrator. *(Luaran: Diagram UML & Flowchart sistem)* | Hadir | ✓ Paraf |
 | **9** | II | Rabu, 18 Nov 2026 | 13:00–16:00 | 3 Jam | Perancangan Sistem | Perancangan struktur basis data JSON NoSQL pada Firebase Realtime Database dan skema penyimpanan lokal IndexedDB untuk arsitektur *Offline-First*. *(Luaran: Skema struktur node JSON Firebase RTDB)* | Hadir | ✓ Paraf |
 | **10** | II | Kamis, 19 Nov 2026 | 09:00–13:00 | 4 Jam | Perancangan Sistem | Pembuatan desain antarmuka (*Wireframe* UI/UX) terminal Kasir POS 1 layar dan panel Admin Inventori BOM yang ergonomis untuk layar tablet/smartphone kasir. *(Luaran: Desain Wireframe POS & Admin)* | Hadir | ✓ Paraf |
 | **11** | II | Jumat, 20 Nov 2026 | 13:00–16:00 | 3 Jam | Perancangan Sistem | *Review* desain *Wireframe* bersama Pembimbing Lapangan dan staf kasir Kedai Teh Raja untuk memastikan tata letak tombol mudah dioperasikan saat meracik. *(Luaran: Persetujuan desain UI POS 1 layar)* | Hadir | ✓ Paraf |
 | **12** | II | Sabtu, 21 Nov 2026 | 09:00–12:00 | 3 Jam | Perancangan Sistem | Pendampingan operasional akhir pekan di gerai sekaligus pengambilan foto produk minuman asli untuk aset visual katalog menu POS. *(Luaran: Aset foto produk teroptimasi)* | Hadir | ✓ Paraf |
-| **13** | III | Senin, 23 Nov 2026 | 09:00–13:00 | 4 Jam | Implementasi POS | Inisialisasi project aplikasi menggunakan Next.js 16 (App Router), TypeScript, dan Tailwind CSS beserta konfigurasi koneksi Firebase Realtime Database (`lib/firebase.ts`). *(Luaran: Repositori project Next.js 16 aktif)* | Hadir | ✓ Paraf |
-| **14** | III | Selasa, 24 Nov 2026 | 09:00–12:00 | 3 Jam | Implementasi POS | Implementasi arsitektur Global State Management Zustand (`lib/store.ts`) yang diintegrasikan dengan penyimpanan lokal IndexedDB (`idb-keyval`). *(Luaran: Modul Zustand Store Offline-First)* | Hadir | ✓ Paraf |
-| **15** | III | Rabu, 25 Nov 2026 | 13:00–16:00 | 3 Jam | Implementasi POS | Penyusunan data master menu dan komposisi resep awal (`data/menu.ts`) sesuai hasil observasi takaran bahan baku di Kedai Istana Teh Raja. *(Luaran: File data master produk & resep BOM)* | Hadir | ✓ Paraf |
-| **16** | III | Kamis, 26 Nov 2026 | 09:00–12:00 | 3 Jam | Implementasi POS | Pembangunan modul otentikasi staf (`useAuthStore`) dengan pembagian hak akses *role* Kasir serta Administrator. *(Luaran: Sistem login & proteksi hak akses)* | Hadir | ✓ Paraf |
-| **17** | III | Jumat, 27 Nov 2026 | 13:00–16:00 | 3 Jam | Implementasi POS | Implementasi modal kustomisasi varian minuman (`VariantModal.tsx`): pilihan Ukuran Cup (`M`/`L`), Suhu (`Es`/`Panas`), Tingkat Gula (`0%`–`100%`), dan Level Es. *(Luaran: Komponen VariantModal dinamis)* | Hadir | ✓ Paraf |
+| **13** | III | Senin, 23 Nov 2026 | 09:00–13:00 | 4 Jam | Implementasi POS | *(Penyesuaian UTS)* Inisialisasi project aplikasi menggunakan Next.js 16 (App Router), TypeScript, dan Tailwind CSS beserta konfigurasi koneksi Firebase Realtime Database (`lib/firebase.ts`). *(Luaran: Repositori project Next.js 16 aktif)* | Hadir | ✓ Paraf |
+| **14** | III | Selasa, 24 Nov 2026 | 09:00–12:00 | 3 Jam | Implementasi POS | *(Penyesuaian UTS)* Implementasi arsitektur Global State Management Zustand (`lib/store.ts`) yang diintegrasikan dengan penyimpanan lokal IndexedDB (`idb-keyval`). *(Luaran: Modul Zustand Store Offline-First)* | Hadir | ✓ Paraf |
+| **15** | III | Rabu, 25 Nov 2026 | 13:00–16:00 | 3 Jam | Implementasi POS | *(Penyesuaian UTS)* Penyusunan data master menu dan komposisi resep awal (`data/menu.ts`) sesuai hasil observasi takaran bahan baku di Kedai Istana Teh Raja. *(Luaran: File data master produk & resep BOM)* | Hadir | ✓ Paraf |
+| **16** | III | Kamis, 26 Nov 2026 | 09:00–12:00 | 3 Jam | Implementasi POS | *(Penyesuaian UTS)* Pembangunan modul otentikasi staf (`useAuthStore`) dengan pembagian hak akses *role* Kasir serta Administrator. *(Luaran: Sistem login & proteksi hak akses)* | Hadir | ✓ Paraf |
+| **17** | III | Jumat, 27 Nov 2026 | 13:00–16:00 | 3 Jam | Implementasi POS | *(Penyesuaian UTS)* Implementasi modal kustomisasi varian minuman (`VariantModal.tsx`): pilihan Ukuran Cup (`M`/`L`), Suhu (`Es`/`Panas`), Tingkat Gula (`0%`–`100%`), dan Level Es. *(Luaran: Komponen VariantModal dinamis)* | Hadir | ✓ Paraf |
 | **18** | III | Sabtu, 28 Nov 2026 | 09:00–13:00 | 4 Jam | Implementasi POS | Uji coba awal pemilihan menu dan kustomisasi varian bersama staf kasir di gerai serta penyesuaian aturan promo paket *bundling* (3 Cup Medium Rp 10.000). *(Luaran: Kalkulasi otomatis paket bundling)* | Hadir | ✓ Paraf |
-| **19** | IV | Senin, 30 Nov 2026 | 09:00–13:00 | 4 Jam | Implementasi BOM | Implementasi algoritma inti *Bill of Materials* (`useInventoryStore`): fungsi `calculateRecipeIngredientQty` untuk menghitung takaran bahan per varian ukuran dan level gula. *(Luaran: Fungsi kalkulasi gram/ml/pcs bahan)* | Hadir | ✓ Paraf |
-| **20** | IV | Selasa, 1 Des 2026 | 09:00–12:00 | 3 Jam | Implementasi BOM | Implementasi fungsi `decrementIngredientsForOrder` dan `restoreIngredientsForOrder` untuk pemotongan stok bahan otomatis saat transaksi dan *rollback* saat batal. *(Luaran: Mekanisme potong & rollback stok BOM)* | Hadir | ✓ Paraf |
-| **21** | IV | Rabu, 2 Des 2026 | 13:00–16:00 | 3 Jam | Implementasi BOM | Implementasi algoritma pemotongan kemasan kantong kresek otomatis berdasarkan jumlah *cup* dalam pesanan (kresek kecil kapasitas 1–2 *cup* & kresek sedang 3–4 *cup*). *(Luaran: Logika potong stok kresek otomatis)* | Hadir | ✓ Paraf |
-| **22** | IV | Kamis, 3 Des 2026 | 09:00–12:00 | 3 Jam | Implementasi BOM | Pembuatan fungsi *Limiting Factor Validation* (`getInsufficientBomIngredients`) untuk mencegah kasir memproses pesanan apabila salah satu bahan baku penyusun habis. *(Luaran: Validasi pengaman stok bahan kritis)* | Hadir | ✓ Paraf |
-| **23** | IV | Jumat, 4 Des 2026 | 13:00–16:00 | 3 Jam | Implementasi BOM | Pengembangan antarmuka halaman katalog (`/menu`) dan keranjang belanja (`CartDrawer.tsx`) dengan indikator ketersediaan stok bahan baku secara langsung. *(Luaran: Katalog terintegrasi status stok BOM)* | Hadir | ✓ Paraf |
+| **19** | IV | Senin, 30 Nov 2026 | 09:00–13:00 | 4 Jam | Implementasi BOM | *(Penyesuaian UTS)* Implementasi algoritma inti *Bill of Materials* (`useInventoryStore`): fungsi `calculateRecipeIngredientQty` untuk menghitung takaran bahan per varian ukuran dan level gula. *(Luaran: Fungsi kalkulasi gram/ml/pcs bahan)* | Hadir | ✓ Paraf |
+| **20** | IV | Selasa, 1 Des 2026 | 09:00–12:00 | 3 Jam | Implementasi BOM | *(Penyesuaian UTS)* Implementasi fungsi `decrementIngredientsForOrder` dan `restoreIngredientsForOrder` untuk pemotongan stok bahan otomatis saat transaksi dan *rollback* saat batal. *(Luaran: Mekanisme potong & rollback stok BOM)* | Hadir | ✓ Paraf |
+| **21** | IV | Rabu, 2 Des 2026 | 13:00–16:00 | 3 Jam | Implementasi BOM | *(Penyesuaian UTS)* Implementasi algoritma pemotongan kemasan kantong kresek otomatis berdasarkan jumlah *cup* dalam pesanan (`Kresek 1 Cup`, `Kresek 21`, & `Kresek 28`). *(Luaran: Logika potong stok kresek otomatis)* | Hadir | ✓ Paraf |
+| **22** | IV | Kamis, 3 Des 2026 | 09:00–12:00 | 3 Jam | Implementasi BOM | *(Penyesuaian UTS)* Pembuatan fungsi *Limiting Factor Validation* (`getInsufficientBomIngredients`) untuk mencegah kasir memproses pesanan apabila salah satu bahan baku penyusun habis. *(Luaran: Validasi pengaman stok bahan kritis)* | Hadir | ✓ Paraf |
+| **23** | IV | Jumat, 4 Des 2026 | 13:00–16:00 | 3 Jam | Implementasi BOM | *(Penyesuaian UTS)* Pengembangan antarmuka halaman katalog (`/menu`) dan keranjang belanja (`CartDrawer.tsx`) dengan indikator ketersediaan stok bahan baku secara langsung. *(Luaran: Katalog terintegrasi status stok BOM)* | Hadir | ✓ Paraf |
 | **24** | IV | Sabtu, 5 Des 2026 | 09:00–13:00 | 4 Jam | Implementasi BOM | Simulasi dan verifikasi kesesuaian pemotongan gramasi bahan baku di sistem dengan pemakaian fisik bahan baku di bar Kedai Istana Teh Raja. *(Luaran: Verifikasi akurasi rumus pemotongan BOM)* | Hadir | ✓ Paraf |
 | **25** | V | Senin, 7 Des 2026 | 09:00–13:00 | 4 Jam | Implementasi POS | Pembangunan halaman utama Terminal Kasir POS (`app/pos/page.tsx`) dengan tata letak 1 layar terpadu untuk meminimalkan perpindahan halaman bagi kasir-barista. *(Luaran: Antarmuka Terminal Kasir POS /pos)* | Hadir | ✓ Paraf |
 | **26** | V | Selasa, 8 Des 2026 | 09:00–12:00 | 3 Jam | Implementasi POS | Implementasi modul pembayaran multi-metode (Tunai dengan tombol nominal cepat/*Quick Cash*, kalkulator uang kembalian otomatis, QRIS, dan Transfer). *(Luaran: Modul checkout & kalkulator kembalian)* | Hadir | ✓ Paraf |
@@ -769,14 +767,13 @@ Sebagai tindak lanjut dari hasil project PKL ini, penulis merumuskan saran opera
 | **40** | VII | Kamis, 24 Des 2026 | 09:00–12:00 | 3 Jam | Pengujian & Evaluasi | Pelatihan penggunaan sistem (*User Training*) kepada kasir-barista dan pengelola Kedai Istana Teh Raja untuk operasional harian dan tutup *shift*. *(Luaran: Staf mitra mahir mengoperasikan POS & BOM)* | Hadir | ✓ Paraf |
 | **41** | VII | Sabtu, 26 Des 2026 | 09:00–13:00 | 4 Jam | Pengujian & Evaluasi | Pendampingan penuh penggunaan sistem POS & BOM pada transaksi riil akhir pekan serta evaluasi performa sinkronisasi Firebase RTDB. *(Luaran: Rekap transaksi operasional riil akurat)* | Hadir | ✓ Paraf |
 | **42** | VIII | Senin, 28 Des 2026 | 09:00–13:00 | 4 Jam | Dokumentasi & Serah Terima | Penyusunan Buku Panduan Penggunaan Sistem (*User Manual*) untuk kasir dan admin mitra serta finalisasi dokumentasi teknis laporan PKL. *(Luaran: Buku Panduan Operasional POS & BOM)* | Hadir | ✓ Paraf |
-| **43** | VIII | Selasa, 29 Des 2026 | 09:00–12:00 | 3 Jam | Dokumentasi & Serah Terima | Presentasi hasil akhir sistem dan evaluasi capaian luaran project bersama Pembimbing Lapangan (Ibu Lavia Rosulia, S.H.). *(Luaran: Evaluasi kepuasan mitra & verifikasi F-05)* | Hadir | ✓ Paraf |
-| **44** | VIII | Rabu, 30 Des 2026 | 13:00–16:00 | 3 Jam | Dokumentasi & Serah Terima | Verifikasi akhir dan penandatanganan rekapitulasi Logbook Kehadiran & Kegiatan Harian PKL (**Formulir F-06**) serta penilaian Pembimbing Lapangan. *(Luaran: Dokumen Formulir F-06 disahkan 45 Hari / 150 Jam)* | Hadir | ✓ Paraf |
-| **45** | VIII | Kamis, 31 Des 2026 | 09:00–12:00 | 3 Jam | Dokumentasi & Serah Terima | Serah terima resmi perangkat lunak Sistem POS & Inventori BOM, akun database, dan buku panduan kepada pihak mitra Kedai Istana Teh Raja (**Formulir F-08 & F-09**). *(Luaran: Berita Acara Serah Terima Project PKL)* | Hadir | ✓ Paraf |
-| **Total** | **I–VIII** | **45 Hari Kerja Efektif** | **Senin – Sabtu** | **150 Jam** | **Seluruh Tahapan Tuntas** | **Memenuhi & Melampaui Syarat Minimal 135 Jam PKL (Capaian: 150 Jam / 100% Valid)** | **100% Hadir** | **Disahkan PL** |
+| **43** | VIII | Selasa, 29 Des 2026 | 09:00–12:00 | 3 Jam | Dokumentasi & Serah Terima | Presentasi hasil akhir sistem, evaluasi capaian luaran F-05, serta verifikasi rekapitulasi Logbook Kehadiran (**Formulir F-06**) bersama Ibu Lavia Rosulia, S.H. *(Luaran: Verifikasi F-05 & Draf F-06)* | Hadir | ✓ Paraf |
+| **44** | VIII | Rabu, 30 Des 2026 | 13:00–16:00 | 3 Jam | Dokumentasi & Serah Terima | Penandatanganan pengesahan **Formulir F-06** (44 Hari / 147 Jam), serah terima perangkat lunak Sistem POS & BOM, akun Firebase, dan *User Manual* sekaligus penutupan kegiatan aktif di lokasi mitra *(disusul penyerahan administratif F-08 & F-09 pada 31 Des 2026)*. *(Luaran: Berita Acara Serah Terima & F-06 Disahkan)* | Hadir | ✓ Paraf |
+| **Total** | **I–VIII** | **44 Hari Kerja Efektif** | **Senin – Sabtu** | **147 Jam** | **Seluruh Tahapan Tuntas** | **Melampaui Syarat Minimal 105 Jam Mitra & 135 Jam Total PKL (147 Jam + 36 Jam Bimbingan/Laporan = 183 Jam)** | **100% Hadir** | **Disahkan PL** |
 
 ---
 
-## Lampiran 3: Ringkasan Kartu Bimbingan Dosen Pembimbing PKL (Formulir F-07 — 6 Kali Bimbingan)
+## Lampiran D: Kartu Bimbingan PKL oleh Dosen Pembimbing (Formulir F-07 — 6 Kali Bimbingan)
 
 | Bimbingan Ke- | Tanggal | Materi Konsultasi & Arahan Dosen Pembimbing | Tanda Tangan DPP |
 | :---: | :--- | :--- | :---: |
@@ -785,4 +782,41 @@ Sebagai tindak lanjut dari hasil project PKL ini, penulis merumuskan saran opera
 | **3** | 8 Desember 2026 | Konsultasi progres implementasi modul Kasir POS (`/pos`) satu layar dan fungsi pemotongan bahan baku otomatis (`decrementIngredientsForOrder`). | *(Paraf DPP)* |
 | **4** | 18 Desember 2026 | Penyerahan dan evaluasi **Draf Bab I–III** (sesuai tenggat wajib 18 Desember 2026) serta pemeriksaan Laporan Kemajuan 2. | *(Paraf DPP)* |
 | **5** | 29 Desember 2026 | Evaluasi hasil pengujian *Black-Box*, mekanisme keamanan akses *5x Tap Logo*, serta penyusunan Bab IV dan Bab V (termasuk peta pengembangan lanjutan untuk Skripsi). | *(Paraf DPP)* |
-| **6** | 9 Januari 2027 | Pemeriksaan draf lengkap Bab I–V, verifikasi sitasi gaya IEEE, cek tingkat kemiripan (*similarity* $< 25\%$), dan persetujuan pendaftaran sidang (**F-10**). | *(Paraf DPP)* |
+| **6** | 9 Januari 2027 | Pemeriksaan draf lengkap Bab I–V, verifikasi sitasi gaya IEEE, cek tingkat kemiripan (*similarity* ≤ 25%), dan persetujuan pendaftaran sidang (**F-10**). | *(Paraf DPP)* |
+
+---
+
+## Lampiran E: Surat Keterangan Selesai PKL dari Mitra (Formulir F-09)
+
+- **Nomor Surat Mitra:** `[Sesuai registrasi mitra, tertanggal 31 Desember 2026]`
+- **Isi Keterangan:** Kedai Istana Teh Raja menerangkan bahwa mahasiswa **M. Yarzuq Wildani** (`NIM. 0402231058`, Teknik Informatika `MTI36` FIKOM UNU Cirebon) telah menyelesaikan kegiatan PKL Berbasis Project pada Divisi Operasional pada **9 November – 30 Desember 2026** (**44 hari kerja / 147 jam**) dengan predikat baik dan menyelesaikan luaran *Web POS & Inventori BOM PWA*.
+- **Penandatangan:** Pembimbing Lapangan (**Lavia Rosulia, S.H.**) / Pimpinan Kedai Istana Teh Raja.
+
+---
+
+## Lampiran F: Dokumentasi Kegiatan PKL di Lokasi Mitra
+
+| Kode Foto | Nama Dokumentasi | Deskripsi Bukti Lapangan / Sistem | Lokasi Berkas Referensi |
+| :---: | :--- | :--- | :--- |
+| **DOK-01** | Tampilan Antarmuka Login & Akses Rahasia | Layar login staf (`/login` & `SecretStaffModal`) untuk isolasi peran Kasir dan Administrator. | `DOKUMENTASI/LOGINpng.png` |
+| **DOK-02** | Buka Toko & Manajemen Shift Kasir | Tangkapan layar alur input modal awal uang tunai laci sebelum memulai operasional kasir. | `DOKUMENTASI/BUKA TOKO.png` |
+| **DOK-03** | Terminal Kasir POS (`/pos`) & Struk | Antarmuka POS 1 layar, laci antrean racikan, serta hasil cetak struk penjualan termal. | `DOKUMENTASI/POS.png`, `STRUK .png` |
+| **DOK-04** | Panel Admin Dashboard & CRUD Stok BOM | Ringkasan KPI penjualan harian, peringatan stok kritis, editor resep BOM, dan kelola stok bahan baku. | `DOKUMENTASI/DASHBOARD.png`, `TAMPILAN CRUD STOKpng.png` |
+| **DOK-05** | Riwayat Tutup Shift & Ekspor Laporan | Catatan rekonsiliasi akhir shift (*logout*) serta bukti ekspor rekapitulasi PDF harian. | `DOKUMENTASI/RIWAYAT LOGOUT.png`, `Laporan_Harian_2026-03-11.pdf` |
+
+---
+
+## Lampiran G: Daftar Artefak Project, Spesifikasi Teknis, dan Hasil Pengujian
+
+1. **Repositori Kode Sumber:** `https://github.com/JuxxxWildan10/teh-raja.git` (`Next.js 16 + TypeScript + Tailwind CSS + Zustand + IndexedDB + Firebase RTDB`).
+2. **Panduan Penggunaan Sistem (*User Manual*):** Tersedia pada dokumen `README.md` / panduan operasional kasir-admin gerai Kedai Teh Raja.
+3. **Salindia Seminar & Video Demo Aplikasi:** Disiapkan untuk kebutuhan presentasi Sidang PKL (21 Januari 2027) beserta video demonstrasi alur `/pos`, `/admin`, *Offline-First*, dan pemotongan stok BOM berdurasi **3–5 menit** untuk pengunggahan paket final (**F-13**, paling lambat 5 Februari 2027).
+
+---
+
+## Lampiran H: Bukti Serah Terima Hasil Project kepada Mitra
+
+- **Tanggal Serah Terima:** 30 Desember 2026 *(pengesahan administratif F-08 & F-09 selesai 31 Desember 2026)*.
+- **Pihak Menyerahkan:** M. Yarzuq Wildani (`NIM. 0402231058`).
+- **Pihak Menerima:** Ibu Lavia Rosulia, S.H. (`Pembimbing Lapangan — Kedai Istana Teh Raja`).
+- **Daftar Barang / Luaran Diserahkan:** (1) Aplikasi Web POS & Inventori BOM terpasang (*PWA Offline-First*) pada perangkat kasir mitra; (2) Akses akun administrator & konfigurasi Firebase RTDB; (3) Panduan operasional sistem (*User Manual*) bagi staf kasir-barista.
