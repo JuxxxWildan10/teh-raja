@@ -9,7 +9,7 @@
 | **NIM** | `0402231058` |
 | **Program Studi** | Teknik Informatika (`MTI36`) |
 | **Fakultas / Universitas** | Fakultas Ilmu Komputer — Universitas Nahdlatul Ulama Cirebon |
-| **Dekan FIKOM** | Teguh Arlovin, S.Kom., M.Kom. (`NUPTK. 7839776677130182`) |
+| **Dekan FIKOM & Dosen Pembimbing PKL (DPP)** | Teguh Arlovin, S.Kom., M.Kom. (`NUPTK. 7839776677130182`) |
 | **Ketua Program Studi (TI)** | H. Sukarsa, S.T., M.Kom. (`NIDN. 0418117605`) |
 | **Nama Mitra PKL** | Kedai Istana Teh Raja |
 | **Bidang Usaha & Unit Penempatan** | UMKM Kuliner & Minuman — Divisi Operasional |
@@ -45,10 +45,10 @@
 | :---: | :---: | :--- | :---: | :---: | :--- | :--- | :---: | :---: |
 | **1** | I | Senin, 9 Nov 2026 | 09:00–13:00 | 4 Jam | Observasi & Analisis | Penerimaan resmi mahasiswa PKL oleh Pembimbing Lapangan (Ibu Lavia Rosulia, S.H.), pengenalan profil Kedai Istana Teh Raja, serta orientasi SOP operasional gerai. *(Luaran: Berita acara orientasi mitra)* | Hadir | ✓ Paraf |
 | **2** | I | Selasa, 10 Nov 2026 | 09:00–12:00 | 3 Jam | Observasi & Analisis | Observasi langsung alur pelayanan staf kasir yang merangkap sebagai *barista* (*single operator*) saat melayani antrean pesanan dan peracikan minuman. *(Luaran: Catatan analisis workflow kasir-barista)* | Hadir | ✓ Paraf |
-| **3** | I | Rabu, 11 Nov 2026 | 13:00–16:00 | 3 Jam | Observasi & Analisis | Mendampingi operasional jam sibuk (*rush hour*) siang-sore untuk mengidentifikasi kendala pencatatan manual kustomisasi varian minuman (ukuran *cup*, level gula, level es). *(Luaran: Daftar kendala pencatatan manual)* | Hadir | ✓ Paraf |
+| **3** | I | Rabu, 11 Nov 2026 | 13:00–16:00 | 3 Jam | Observasi & Analisis | Mendampingi operasional jam sibuk (*rush hour*) siang-sore untuk mengidentifikasi kendala staf yang harus mengingat langsung pesanan dan kustomisasi varian minuman (ukuran *cup*, level gula, level es) tanpa catatan kertas. *(Luaran: Daftar kendala pelayanan lisan berbasis ingatan)* | Hadir | ✓ Paraf |
 | **4** | I | Kamis, 12 Nov 2026 | 09:00–13:00 | 4 Jam | Observasi & Analisis | Inventarisasi seluruh daftar menu minuman Kedai Istana Teh Raja beserta harga jual ukuran Medium (`M`) dan Large (`L`) serta aturan paket *bundling*. *(Luaran: Tabel master menu & harga)* | Hadir | ✓ Paraf |
 | **5** | I | Jumat, 13 Nov 2026 | 13:00–16:00 | 3 Jam | Observasi & Analisis | Pengukuran dan pencatatan takaran resep bahan baku mentah (*Bill of Materials*) per *cup* bersama *barista*: gramasi daun teh, ml gula, susu, es batu, *cup*, dan kantong kresek. *(Luaran: Dokumen standar resep BOM 9 bahan utama)* | Hadir | ✓ Paraf |
-| **6** | I | Sabtu, 14 Nov 2026 | 09:00–12:00 | 3 Jam | Observasi & Analisis | Observasi proses pencatatan buku kas harian, modal awal laci kasir, pengeluaran kas kecil (*petty cash*), dan evaluasi selisih stok fisik akhir pekan. *(Luaran: Rekap masalah selisih stok & pembukuan kas)* | Hadir | ✓ Paraf |
+| **6** | I | Sabtu, 14 Nov 2026 | 09:00–12:00 | 3 Jam | Observasi & Analisis | Observasi proses penghitungan uang kas harian di laci, modal awal, pengeluaran belanja (*petty cash*), dan perhitungan laba kotor memakai kalkulator serta taksiran stok kasat mata di akhir pekan. *(Luaran: Rekap masalah taksiran stok & hitung kas kalkulator)* | Hadir | ✓ Paraf |
 | **7** | II | Senin, 16 Nov 2026 | 09:00–13:00 | 4 Jam | Perancangan Sistem | Diskusi perumusan solusi sistem POS & BOM bersama Pembimbing Lapangan serta penyusunan dan penandatanganan Lembar Kesepakatan Project (**Formulir F-05**). *(Luaran: Formulir F-05 disetujui PL)* | Hadir | ✓ Paraf |
 | **8** | II | Selasa, 17 Nov 2026 | 09:00–12:00 | 3 Jam | Perancangan Sistem | Perancangan alur sistem (*Flowchart* POS & BOM), *Use Case Diagram*, dan *Activity Diagram* untuk aktor Kasir-Barista serta Administrator. *(Luaran: Diagram UML & Flowchart sistem)* | Hadir | ✓ Paraf |
 | **9** | II | Rabu, 18 Nov 2026 | 13:00–16:00 | 3 Jam | Perancangan Sistem | Perancangan struktur basis data JSON NoSQL pada Firebase Realtime Database dan skema penyimpanan lokal IndexedDB untuk arsitektur *Offline-First*. *(Luaran: Skema struktur node JSON Firebase RTDB)* | Hadir | ✓ Paraf |

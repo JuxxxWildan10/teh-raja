@@ -361,8 +361,11 @@ export default function PklLogbookPanel() {
             <td style="font-weight:bold;">Pembimbing Lapangan</td><td>:</td><td>${PKL_METADATA.fieldSupervisor} (${PKL_METADATA.fieldSupervisorPhone})</td>
         </tr>
         <tr>
-            <td style="font-weight:bold;">Periode PKL</td><td>:</td><td>${PKL_METADATA.periodLabel}</td>
+            <td style="font-weight:bold;">Dosen Pembimbing PKL</td><td>:</td><td>${PKL_METADATA.academicSupervisor} (${PKL_METADATA.academicSupervisorId})</td>
             <td style="font-weight:bold;">Pola Kehadiran</td><td>:</td><td>${PKL_METADATA.attendancePattern}</td>
+        </tr>
+        <tr>
+            <td style="font-weight:bold;">Periode PKL</td><td>:</td><td colspan="4">${PKL_METADATA.periodLabel}</td>
         </tr>
         <tr>
             <td style="font-weight:bold;">Judul Project</td><td>:</td><td colspan="4">${PKL_METADATA.projectTitle}</td>

@@ -480,6 +480,8 @@ export default function FirebaseSync() {
                 const combined = [...remainingOffline, ...loadedOpname]
                     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
                 useInventoryStore.setState({ opnameLogs: combined, offlineOpnameLogs: remainingOffline });
+            } else {
+                useInventoryStore.setState({ opnameLogs: [...offlineLogs] });
             }
         }, (err) => {
             console.debug("[FirebaseSync] opnameLogs sync paused:", err.message);
@@ -633,7 +635,7 @@ export default function FirebaseSync() {
                     currentSessionId: activeSession ? activeSession.id : null
                 });
                 tryReconcileClosedSessions();
-            } else if (offlineSess.length > 0) {
+            } else {
                 const openSessions = offlineSess.filter(s => s.status === 'open');
                 const activeSession = openSessions.length > 0 ? openSessions[openSessions.length - 1] : undefined;
                 useSalesStore.setState({
@@ -704,9 +706,9 @@ export default function FirebaseSync() {
                 );
                 useExpenseStore.setState({ expenses: loaded, offlineExpenses: remainingOfflineExp });
             } else {
-                useExpenseStore.setState((s) => ({
-                    expenses: s.expenses.filter(e => !currentDeleted.has(e.id)),
-                }));
+                useExpenseStore.setState({
+                    expenses: offlineExps.filter(e => !currentDeleted.has(e.id)),
+                });
             }
             tryReconcileClosedSessions();
         }, (err) => {
@@ -754,9 +756,9 @@ export default function FirebaseSync() {
                 );
                 useStoreAccountStore.setState({ movements: loaded, offlineMovements: remainingOfflineMov });
             } else {
-                useStoreAccountStore.setState((s) => ({
-                    movements: s.movements.filter(m => !currentDeleted.has(m.id)),
-                }));
+                useStoreAccountStore.setState({
+                    movements: offlineMovs.filter(m => !currentDeleted.has(m.id)),
+                });
             }
         }, (err) => {
             console.debug("[FirebaseSync] storeAccountMovements sync paused:", err.message);
